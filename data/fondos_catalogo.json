@@ -1,0 +1,12 @@
+{
+ "_nota": "Fondos del catálogo de Meta (decisión de Josu, 14-12). Madera: Autolica y todos los Mercedes-Benz/smart (los que coinciden con el CSV de Autolica). Concesión: el resto de QUADIS. Mientras «concesion_activo» sea false, todo sigue con madera.",
+ "concesion_activo": false,
+ "madera": {
+  "referencia": "N2Hlfqk6D9",
+  "prompt": "Place the exact car from the first reference image, unchanged in shape, color, wheels and badges, inside the exact dealership showroom of the second reference image. Keep the showroom identical to the second reference: same light oak wood slat wall with the thin yellow stripe, same curved wooden ceiling, same windows and same polished light floor, nothing added. Car centered and large, filling about two thirds of the width, with a realistic soft contact shadow under the wheels and a subtle reflection on the polished floor. Square 1:1 composition, no text."
+ },
+ "concesion": {
+  "referencia": "1lh85s2r4r",
+  "prompt": "Place the exact car from the first reference image, unchanged in shape, color, wheels and badges, on the floor in the foreground of the exact car dealership of the second reference image. Keep the dealership identical to the second reference: same dark wood and anthracite walls, same plants, same glass facade, same ceiling lights, same lightly polished satin grey floor tiles, same soft natural late afternoon light, no furniture, nothing added. Car centered and large in the foreground, filling about two thirds of the width, with a realistic soft shadow under the car and a soft, slightly blurred reflection of the car on the satin floor, subtle and natural, not a mirror. Show only this single car. Square 1:1 composition, no text."
+ }
+}
