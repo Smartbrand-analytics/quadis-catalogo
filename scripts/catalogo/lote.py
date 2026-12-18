@@ -19,7 +19,10 @@ from collections import Counter
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PILOTO = os.path.join(RAIZ, 'scripts', 'catalogo', 'piloto.py')
-ZONA = json.load(open(os.path.join(RAIZ, 'data', 'plantillas.json')))['validadores']['bunny']['storage_zone']
+# zona de almacenamiento de Bunny; plantillas.json era del repositorio del builder y no viene a este (18-12)
+_PL = os.path.join(RAIZ, 'data', 'plantillas.json')
+ZONA = (json.load(open(_PL))['validadores']['bunny']['storage_zone'] if os.path.exists(_PL)
+        else 'smartbrand-validacion-html')
 RAIZ_BUNNY = 'Quadis%20Social%20Ads%20Catalogo'
 
 

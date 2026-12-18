@@ -2,6 +2,10 @@
 
 Una entrada por sesión de trabajo, la más reciente arriba. El estado consolidado está en `CATALOGO.md`. Hasta el 26-11 esta bitácora era la común con el Ads Builder (`quadis-social-ads`): las entradas anteriores hablan también del builder.
 
+## 18-12-2026 · Josu
+- Catálogo completo (tarea diaria): 2.990 coches en el feed · 46 altas y 3 cambios de foto (9 resueltos por foto idéntica) · 42 bajas · 0 rechazados (403705 sigue dando 403). **Sin generar: el conector de Magnific está ahora en otra cuenta (ai.design), que no ve la carpeta «Catálogo QUADIS» ni el fondo de madera `N2Hlfqk6D9`** («You do not have access to this folder»). Los 29 coches nuevos (fotos revisadas, todas válidas) salen con su foto original y quedan pendientes para cuando vuelva la cuenta buena. CSV de todo QUADIS: 2.990 filas, 2.957 con imagen. CSV de Mercedes/Autolica: 892 filas, 875 con imagen; sin imagen 530172, 526733, 527487, 529272, 529780, 530086, 530090, 530167, 530179, 530188, 530191, 530196, 530198, 530200, 530205, 530207 y 530209. Los tres archivos publicados y comprobados en el CDN. 0 créditos; saldo de esa otra cuenta 1.014.160 (el de la cuenta del catálogo no se puede consultar).
+- `lote.py` fallaba al arrancar porque `data/plantillas.json` no vino al repositorio nuevo: ahora usa la zona `smartbrand-validacion-html` si no está.
+
 ## 17-12-2026 · Josu (tarde)
 - Repositorio propio `quadis-catalogo`, traído de la rama `catalogo-muestra`. La tarea diaria pasa a trabajar sobre `main` de este repositorio (prompt en `docs/TAREA_DIARIA.md`).
 
