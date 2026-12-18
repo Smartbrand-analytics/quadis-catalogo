@@ -21,7 +21,7 @@ No se tocan `vehicle_id` ni la estructura de columnas, y la URL no puede fallar 
   pendiente y se generan solos.
 - Primera actualización diaria del catálogo completo hecha a mano el 1-12 (22 altas, 3 cambios de foto, 57 bajas; saldo
   de Magnific 95.064).
-- Pendiente de Marc: repasar `revision.html` (3.044 coches). Dudas apuntadas por los operadores: Land Rover muy grandes
+- Revisión de `revision.html` (ya no es tarea pendiente desde el 18-12). Dudas que apuntaron los operadores: Land Rover muy grandes
   (489707, 523671), coches bajos y anchos con la sala sin focos (513124, 522304, 522714, 524723), Qashqai gris verdoso que
   sale gris plata (524795, 524809), BMW X1 528471 de foto oscura, T-Roc 528465 descentrado, MG4 525044 en picado. Los
   carteles de concesionario que ya traía la foto («Approved», «Seminuevos certificados»…) se aceptan como la matrícula QUADIS.
@@ -102,8 +102,16 @@ Recomendación del 26-11: empezar por la 2 y pasar a la 1 si Marc aprueba Busine
 Antes de la carga inicial: el nivel ya está decidido (135). Falta el cupo de créditos: con el saldo del 25-11 (363.738)
 la carga dejaría ~70.000, que no cubre el mes siguiente (≈120.000).
 
-## Pendientes (fuera de Claude)
-- **Fondo propio para QUADIS (14-12).** El cliente pide que Autolica y QUADIS no compartan concesionario: la madera
+## Tareas (18-12, Josu)
+Desde el 18-12 el catálogo tiene **solo dos tareas** (en Monday «Herramientas IA | Tareas»). Los dos catálogos (todo QUADIS
+y Mercedes/Autolica) ya están conectados en Meta.
+1. **Tarea diaria** (activa): actualizar los dos CSV cada día. Ver `TAREA_DIARIA.md`.
+2. **Fondo distinto para los que no son Mercedes**: pendiente del ok de finanzas para el gasto de créditos. Con el ok: subir
+   el fondo L a la cuenta nueva de Magnific (sigue en la antigua), encender el interruptor y cambiar la tarea diaria.
+   Historia de la elección del fondo, abajo.
+
+### Historia del fondo propio para QUADIS
+**Fondo propio para QUADIS (14-12).** El cliente pide que Autolica y QUADIS no compartan concesionario: la madera
   (`N2Hlfqk6D9`) se queda en Autolica. Propuestas, probadas con Tiguan, Ibiza y Formentor (`muestra/fondos_quadis_2026-12-14.jpg`):
   A estudio blanco con línea amarilla (`1lhBNi4r4r`) · B showroom grafito (`vQTzLUFa47`) · C hormigón y cristal
   (`0e97fq1TfW`) · D plaza exterior (`s7EmZV4l8e`). Josu las descarta: tiene que seguir siendo un concesionario por dentro,
@@ -137,16 +145,8 @@ la carga dejaría ~70.000, que no cubre el mes siguiente (≈120.000).
   concesión para el resto (≈2.109 coches hoy). En código: `data/fondos_catalogo.json` (referencia y prompt de cada fondo,
   interruptor `concesion_activo`), `lote.py fondo <nombre>`, `lote.py listar … --fondo <nombre>`; `cerrar` apunta el fondo
   de cada coche y las fotos repetidas solo se copian entre coches del mismo fondo. Interruptor apagado: todo sigue con
-  madera. Falta: decidir si se rehacen los ≈2.109 coches ya hechos (≈285.000 créditos reusando recortes) o solo los
-  nuevos, encender el interruptor y cambiar la tarea diaria (con permiso de Josu). Hasta entonces la tarea diaria sigue con la madera.
-- Dar de alta el catálogo piloto en Meta, a mano (nunca por API): catálogo con feed programado desde nuestra URL.
-  Debe leer después de las 11:30.
-- En la plantilla del anuncio de catálogo, poner el precio con `custom_label_1` («52.900€»; el CSV ya lo lleva).
-- La revisión de Marc y Quadis sobre `revision.html`: una imagen rechazada vuelve a la foto original.
-- Preguntas a Quadis: quién genera el CSV (Qonecta o Quadis); catálogo único o uno por cuenta; fondo corporativo (uno o
-  por marca, con Enric).
-- Control del test: la campaña de Autolica «Leads CAPI | Catálogo | ABO | 2026» (`120249129172510686`, 10 ad sets por
-  modelo). Medir 3–4 semanas CTR, CPL y coste por conversación frente al catálogo actual.
+  madera. Rehacer los ≈2.109 coches ya hechos costaría ≈285.000 créditos (reusando recortes): pendiente del ok de finanzas.
+  Hasta entonces la tarea diaria sigue con la madera.
 
 ## Reglas
 - Meta no se toca desde aquí. Nada del feed ni del catálogo actuales de Quadis: el piloto va en paralelo.
