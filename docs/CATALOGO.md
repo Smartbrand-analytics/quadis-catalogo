@@ -57,12 +57,12 @@ No se tocan `vehicle_id` ni la estructura de columnas, y la URL no puede fallar 
 | Feed de todo QUADIS | `https://www.quadis.es/meta-vehiculos.csv` (Meta lo lee a las 16:04; se regenera por la mañana) |
 | Feed del piloto | `https://www.mercedesocasion.com/meta-vehiculos.csv` (grupo Autolica): solo para regenerar el CSV de Autolica en `publicar` (enlaces a mercedesocasion.com); nunca para `preparar` |
 | Publicado en Bunny (catálogo completo) | `https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/`: `meta-vehiculos-quadis.csv` (**el que leerá Meta**), `revision.html` y `<vehicle_id>.jpg` de los coches nuevos; las imágenes de Autolica siguen en `…/piloto/autolica/<vehicle_id>.jpg` |
-| Magnific | Carpeta «Catálogo QUADIS» `e537cfbf-7fb5-4051-aca6-32167f17d287` (la del piloto, «Piloto Autolica», `0026da5f-103d-4728-b83e-fa3b122822f9`); fondo de referencia «madera D» `N2Hlfqk6D9` |
+| Magnific | Cuenta ai.design (desde el 17-12). Carpeta «Catálogo QUADIS» `7f4e6113-86a0-4be1-866c-f3a1f1d99f1d`; fondo de referencia «madera D» `u5XJ5i2QLD` (subido el 18-12 desde Bunny, `muestra/ia_calido/madera_D.jpg`, 2048 px). En la cuenta antigua (exlab): carpeta `e537cfbf-7fb5-4051-aca6-32167f17d287`, madera `N2Hlfqk6D9`, piloto «Piloto Autolica» `0026da5f-103d-4728-b83e-fa3b122822f9`, fondo de concesión `1lh85s2r4r` (no visibles desde la cuenta nueva) |
 | Muestra del 18-11 (fondos y niveles) | `…/Quadis%20Social%20Ads%20Catalogo/muestra/muestra.html` |
 
 ## Cómo se hace un coche
 1. `creations_upload_image` con la URL de la foto original → `images_remove_background` (3 créditos).
-2. `images_generate`, 1:1, con dos referencias: el recorte y `N2Hlfqk6D9`. Nivel «calidad extra» (135 créditos). El
+2. `images_generate`, 1:1, `resolution` 2k, con dos referencias: el recorte y `u5XJ5i2QLD`. Nivel «calidad extra» (135 créditos, 2048 px). El
    prompt exacto está en la tarea programada, y se copia sin cambios.
 3. Revisar con `creations_read`: fondo intacto, el mismo coche y uno solo. Si sale un segundo coche, se repite una vez
    añadiendo «Show only this single car: no other vehicles anywhere in the scene.».
