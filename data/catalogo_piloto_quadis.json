@@ -1776,7 +1776,7 @@
    "titulo": "2022 Mercedes-Benz Clase A 180 100 kW (136 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_180%20100%20kW%20%28136%20CV%29_523812/e01jpg-1.jpg",
    "foto_hash": "3fcd7bd9f0d6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "f03a8122253f",
    "magnific": {
@@ -1785,7 +1785,8 @@
     "generada": "1leEfJur4r"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/523812.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-20"
   },
   "523823": {
    "titulo": "2022 Mercedes-Benz GLA 200 120 kW (163 CV)",
@@ -4021,7 +4022,7 @@
    "titulo": "2025 Mercedes-Benz GLC Coupé GLC 300 de 4MATIC",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLC%20Coup%C3%A9_GLC%20300%20de%204MATIC_528436/1_BE320.jpg",
    "foto_hash": "37baf5cf636d",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "36027a57172b",
    "magnific": {
@@ -4030,7 +4031,8 @@
     "generada": "mERd142hJQ"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/528436.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-20"
   },
   "505858": {
    "titulo": "2025 Mercedes-Benz Clase C 220 d 145 kW (197 CV)",
@@ -4768,7 +4770,7 @@
    "titulo": "2026 Mercedes-Benz Clase A 180 100 kW (136 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_180%20100%20kW%20%28136%20CV%29_528072/e01jpg-1.jpg",
    "foto_hash": "9ba6a587567f",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "11a5fe2cd2fc",
    "magnific": {
@@ -4777,7 +4779,8 @@
     "generada": "yiEgvYnPW9"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/528072.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-20"
   },
   "528073": {
    "titulo": "2026 Mercedes-Benz Clase A 180 100 kW (136 CV)",
@@ -6374,7 +6377,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLA_GLA%20200%20d_520910/4956NNB_1.jpg",
    "foto_hash": "d585f9ada68e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "be9540be05a8",
    "magnific": {
@@ -6382,7 +6385,8 @@
     "recorte": "N2qHyC46D9",
     "generada": "4RFQ4ZM9Aa"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/520910.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/520910.jpg",
+   "baja": "2026-12-19"
   },
   "520911": {
    "titulo": "2026 Mercedes-Benz Clase A A 200 d",
@@ -7138,7 +7142,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLC%20Coup%C3%A9_GLC%20300%20de%204MATIC_526252/2E1127C1-00EA-40B3-9720-6C690CBCD4E7.png",
    "foto_hash": "8e508e1ac3f9",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "33af54063a0c",
    "magnific": {
@@ -7146,7 +7150,8 @@
     "recorte": "Syhh9fyUb8",
     "generada": "79ff2HtJAL"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/526252.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/526252.jpg",
+   "baja": "2026-12-19"
   },
   "526778": {
    "titulo": "2026 Mercedes-Benz GLC GLC 400 4MATIC con tecnología EQ",
@@ -7903,7 +7908,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_200%20d%20110%20kW%20%28150%20CV%29_513722/e01jpg-1.jpg",
    "foto_hash": "e95b44a3e93e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "eefcf7fef6fe",
    "magnific": {
@@ -7911,7 +7916,8 @@
     "recorte": "yiuuMlrPW9",
     "generada": "nVssQXQYQD"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/513722.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/513722.jpg",
+   "baja": "2026-12-20"
   },
   "513726": {
    "titulo": "2025 Mercedes-Benz CLA Shooting Brake CLA 200 d 110 kW (150 CV)",
@@ -8103,7 +8109,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_200%20d%20110%20kW%20%28150%20CV%29_513925/e01jpg-1.jpg",
    "foto_hash": "ab831f97ed44",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "3c47d7e8ca6f",
    "magnific": {
@@ -8111,7 +8117,8 @@
     "recorte": "4RFFeW39Aa",
     "generada": "UPvvM5fwny"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/513925.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/513925.jpg",
+   "baja": "2026-12-19"
   },
   "505187": {
    "titulo": "2025 Mercedes-Benz Clase E 300 de con tecnología hibrida EQ 230 kW (313 CV)",
@@ -8881,8 +8888,8 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_200%20d%20120%20kW%20%28163%20CV%29_520385/e01jpg-1.jpg",
    "foto_hash": "bf3a5d1b1b66",
-   "estado": "baja",
-   "alta": "2026-11-20",
+   "estado": "lista",
+   "alta": "2026-12-20",
    "contenido": "0e8e1adc00c1",
    "magnific": {
     "original": "s7IIhAAl8e",
@@ -9142,7 +9149,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20B_B%20200%20120%20kW%20%28163%20CV%29_520950/e01jpg-1.jpg",
    "foto_hash": "b6cae2d3e1d7",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "6c67d225d899",
    "magnific": {
@@ -9150,7 +9157,8 @@
     "recorte": "1lddIbVr4r",
     "generada": "VX77iWJMMU"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/520950.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/520950.jpg",
+   "baja": "2026-12-19"
   },
   "512617": {
    "titulo": "2025 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
@@ -9648,7 +9656,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_200%20150%20kW%20%28204%20CV%29_522747/e01jpg-1.jpg",
    "foto_hash": "fc2804ba94d5",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "4ff153883e52",
    "magnific": {
@@ -9657,7 +9665,7 @@
     "generada": "5jDDHQIKxe"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/522747.jpg",
-   "baja": "2026-11-22"
+   "baja": "2026-12-19"
   },
   "522749": {
    "titulo": "2021 Mercedes-Benz GLC Coupé 220 d 4Matic 143 kW (194 CV)",
@@ -9831,7 +9839,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLA_200%20d%20110%20kW%20%28150%20CV%29_523127/e01jpg-1.jpg",
    "foto_hash": "a74b1a96d643",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "23bb51aa2d7d",
    "magnific": {
@@ -9839,7 +9847,8 @@
     "recorte": "5jDDuG6Kxe",
     "generada": "jUoorcYLD0"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/523127.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/523127.jpg",
+   "baja": "2026-12-19"
   },
   "523129": {
    "titulo": "2022 Mercedes-Benz Clase C C Estate 200 d 120 kW (163 CV)",
@@ -9999,7 +10008,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_180%20100%20kW%20%28136%20CV%29_523648/e01jpg-1.jpg",
    "foto_hash": "8b42da4ab2f6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "2761b4702319",
    "magnific": {
@@ -10007,7 +10016,8 @@
     "recorte": "xSBBbvwjfW",
     "generada": "1lddkxZr4r"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/523648.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/523648.jpg",
+   "baja": "2026-12-19"
   },
   "523709": {
    "titulo": "2023 Mercedes-Benz EQE SUV 500 4Matic 300 kW (408 CV)",
@@ -10196,7 +10206,7 @@
    "concesion": "QUADIS Autolica - Autolica Tarragona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20E_220%20d%20145%20kW%20%28197%20CV%29_524208/e01jpg-1.jpg",
    "foto_hash": "1ef418f2f2b2",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "c1713c02cd7e",
    "magnific": {
@@ -10204,7 +10214,8 @@
     "recorte": "CqnYqxUEEy",
     "generada": "If3RQgatvE"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/524208.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/524208.jpg",
+   "baja": "2026-12-19"
   },
   "524209": {
    "titulo": "2025 Mercedes-Benz Clase B 200 d 110 kW (150 CV)",
@@ -12001,7 +12012,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLE_CLE%20300%20Coupe%204Matic%20190%20kW%20%28258%20CV%29_528039/e01jpg-1.jpg",
    "foto_hash": "72266ef03971",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "2ac65864c14e",
    "magnific": {
@@ -12009,7 +12020,8 @@
     "recorte": "xSBoIKpjfW",
     "generada": "N2qbxzl6D9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/528039.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/528039.jpg",
+   "baja": "2026-12-20"
   },
   "528408": {
    "titulo": "2022 Mercedes-Benz GLE Coupé 350e 4Matic (Híbrido Enchufable) 245 kW (333 CV)",
@@ -16203,7 +16215,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Seltos_1.6%20T-GDi%20132kW%20%28180CV%29%20Drive%204x2_522981/5001266_1.jpg",
    "foto_hash": "9e8f44a95f58",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "112be2bcb8f5",
    "magnific": {
@@ -16211,7 +16223,8 @@
     "recorte": "huzmz4WvqL",
     "generada": "nVSzONWYQD"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522981.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522981.jpg",
+   "baja": "2026-12-19"
   },
   "522982": {
    "titulo": "2026 KIA Stonic 1.0 T-GDi 85kW (115CV) MHEV Drive",
@@ -23940,7 +23953,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_CR-V_2.0%20i-MMD%20PHEV%204X2%20Elegance%20Tech_523116/7000494_01.jpg",
    "foto_hash": "2b9539efad79",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "ceb2843d660d",
    "magnific": {
@@ -23948,7 +23961,8 @@
     "recorte": "xStLRLZjfW",
     "generada": "bxdKNoP5Y2"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523116.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523116.jpg",
+   "baja": "2026-12-19"
   },
   "523150": {
    "titulo": "2026 EBRO S700 1.5 TGDI PHEV Luxury E-CVT",
@@ -28194,8 +28208,8 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_XCeed_1.0%20MHEV%20Style%20Edition%2085%20kW%20%28115%20CV%29_526052/1369nly01jpg-1.jpg",
    "foto_hash": "d410b250c874",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-20",
    "contenido": "43fe8b280d39",
    "magnific": {
     "original": "ksowKdQ16B",
@@ -29915,8 +29929,8 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.2%20DPi%20Drive%2062%20kW%20%2884%20CV%29_512654/e01jpg-1.jpg",
    "foto_hash": "f3416f3eba8c",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-20",
    "contenido": "3d313dda3837",
    "magnific": {
     "original": "6A1cpGUiJO",
@@ -30251,7 +30265,7 @@
    "concesion": "QUADIS Gallery - Motorsol Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Ferrari_Portofino_3.9%20T%20V8%20DCT%20441%20kW%20%28600%20CV%29_522709/e01jpg-1.jpg",
    "foto_hash": "c6b0dc32696f",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "ad2910d5ee6f",
    "magnific": {
@@ -30259,7 +30273,8 @@
     "recorte": "dtiEHqKXSL",
     "generada": "Do9aQN7pcl"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522709.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522709.jpg",
+   "baja": "2026-12-19"
   },
   "522714": {
    "titulo": "2024 Ferrari Roma 3.9 V8 Spider 456 kW (620 CV)",
@@ -31456,10 +31471,13 @@
    "concesion": "QUADIS British",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Jeep_Compass_1.3%20Gse%20Limited%204x2%20FWD%2096%20kW%20%28130%20CV%29_524307/e01jpg-1.jpg",
    "foto_hash": "84a50393c71b",
-   "estado": "pendiente",
+   "estado": "recortado",
    "alta": "2026-11-30",
    "contenido": "1fb94e6c2a1e",
-   "magnific": {},
+   "magnific": {
+    "original": "eIAOJnndqL",
+    "recorte": "79Kbu2IJAL"
+   },
    "bunny": null
   },
   "524325": {
@@ -31527,7 +31545,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Polo_Life%201.0%20TSI%2070%20kW%20%2895%20CV%29_524345/volkswagen-polo-1.png",
    "foto_hash": "018b50ed327a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "9ecfc16b71b0",
    "magnific": {
@@ -31535,7 +31553,8 @@
     "recorte": "ovZF4Vz829",
     "generada": "YMwosC9WeC"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524345.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524345.jpg",
+   "baja": "2026-12-20"
   },
   "524346": {
    "titulo": "2021 Volkswagen T-Roc Advance 1.5 TSI 110 kW (150 CV)",
@@ -31752,7 +31771,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Polo_Life%201.0%20TSI%2070%20kW%20%2895%20CV%29%20DSG_524775/e06jpg-1.jpg",
    "foto_hash": "b3bda60d0b5b",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "7302f98e5254",
    "magnific": {
@@ -31760,7 +31779,8 @@
     "recorte": "xStPd7fjfW",
     "generada": "lJa6IQJgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524775.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524775.jpg",
+   "baja": "2026-12-20"
   },
   "524829": {
    "titulo": "2022 Nissan Juke DIG-T N-Connecta 4x2 DCT 84 kW (114 CV)",
@@ -31797,7 +31817,7 @@
    "concesion": "QUADIS Marzá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A1%20SPORTBACK_Adrenalin%2030%20TFSI%2081%20kW%20%28110%20CV%29_525042/e01jpg-1.jpg",
    "foto_hash": "129079ee1ae9",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "0685d1950ff8",
    "magnific": {
@@ -31805,7 +31825,8 @@
     "recorte": "4R5nw3U9Aa",
     "generada": "MB4hWwdDCm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525042.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525042.jpg",
+   "baja": "2026-12-20"
   },
   "525065": {
    "titulo": "2022 KIA Picanto 1.0 T-GDi GT Line 74 kW (100 CV)",
@@ -31903,7 +31924,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Polo_Life%201.0%20TSI%2070%20kW%20%2895%20CV%29%20DSG_525158/e06jpg-1.jpg",
    "foto_hash": "bec411531196",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "fe424879ef87",
    "magnific": {
@@ -31911,7 +31932,8 @@
     "recorte": "nVUXRmkYQD",
     "generada": "8a2FezLIrU"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525158.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525158.jpg",
+   "baja": "2026-12-20"
   },
   "525196": {
    "titulo": "2025 Citroën C3 Aircross Turbo 100 Plus 74 kW (100 CV)",
@@ -33517,7 +33539,7 @@
    "concesion": "QUADIS British",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/MINI_MINI%20Clubman_Cooper%20100%20kW%20%28136%20CV%29_528517/e01jpg-1.jpg",
    "foto_hash": "1686bca50eff",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "d13c2676dca5",
    "magnific": {
@@ -33525,7 +33547,8 @@
     "recorte": "xSt4UHxjfW",
     "generada": "BhRFfDGoQR"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528517.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528517.jpg",
+   "baja": "2026-12-19"
   },
   "528519": {
    "titulo": "2025 Audi Q2 Adrenalin Edition 35 TFSI 110kW S tronic",
@@ -34004,7 +34027,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Polo_R-Line%201.0%20TSI%2081%20kW%20%28110%20CV%29%20DSG_529056/volkswagen-polo-1.jpg",
    "foto_hash": "748e5fa81ff8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "c02cd16c9081",
    "magnific": {
@@ -34012,7 +34035,8 @@
     "recorte": "9ZKWoymNYZ",
     "generada": "TdymK64VNR"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529056.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529056.jpg",
+   "baja": "2026-12-20"
   },
   "529070": {
    "titulo": "2024 Peugeot 2008 PureTech 100 S&S Allure 75 kW (100 CV)",
@@ -34169,7 +34193,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Cross_Advance%201.0%20TSI%2070%20kW%20%2895%20CV%29_529277/vw-t-cross-10-tsi-advance-1.png",
    "foto_hash": "e57ffdfcda48",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "629569b62ece",
    "magnific": {
@@ -34177,7 +34201,8 @@
     "recorte": "p8NCEE9ehw",
     "generada": "s7v63Wzl8e"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529277.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529277.jpg",
+   "baja": "2026-12-20"
   },
   "529279": {
    "titulo": "2020 Volkswagen Tiguan R-Line 1.5 TSI 110 kW (150 CV) DSG",
@@ -34491,7 +34516,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Caddy_Maxi%20Origin%202.0%20TDI%2075%20kW%20%28102%20CV%29_513717/e06jpg-1.jpg",
    "foto_hash": "820e07ffc9ef",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "85727cbff441",
    "magnific": {
@@ -34500,7 +34525,7 @@
     "generada": "8a2q1eFIrU"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/513717.jpg",
-   "baja": "2026-12-02"
+   "baja": "2026-12-20"
   },
   "508937": {
    "titulo": "2021 Peugeot 2008 BlueHDi 110 Allure Pack 81 kW (110 CV)",
@@ -35210,7 +35235,7 @@
    "concesion": "QUADIS Marzá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Tiguan_R-Line%202.0%20TDI%204Motion%20142%20kW%20%28193%20CV%29%20DSG_523280/e01jpg-1.jpg",
    "foto_hash": "879a8d79054a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "5c1af49ff52e",
    "magnific": {
@@ -35218,7 +35243,8 @@
     "recorte": "IfAqGbMtvE",
     "generada": "lJa6Cu9gv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523280.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523280.jpg",
+   "baja": "2026-12-19"
   },
   "523295": {
    "titulo": "2025 Skoda Karoq 2.0 TDI Selection 85 kW (115 CV)",
@@ -35501,7 +35527,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Multivan_Style%20Batalla%20Corta%202.0%20TDI%20110%20kW%20%28150%20CV%29%20DSG_524311/volkswagen-multivan-1.png",
    "foto_hash": "fd4a3ff0ffbd",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "dfafcf538cd1",
    "magnific": {
@@ -35509,7 +35535,8 @@
     "recorte": "w4u281q7EI",
     "generada": "4R5WCv59Aa"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524311.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524311.jpg",
+   "baja": "2026-12-19"
   },
   "524373": {
    "titulo": "2025 Skoda Kodiaq 2.0 TDI Sportline 4x2 DSG 110 kW (150 CV)",
@@ -37157,7 +37184,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_PV5_Passenger%20L2H1%20Long%20Range%20Plus%20120%20kW%20%28163%20CV%29_524002/e01jpg-1.jpg",
    "foto_hash": "fe402103949f",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-08",
    "contenido": "8d8ace05d676",
    "magnific": {
@@ -37166,7 +37193,7 @@
     "generada": "Xm3QuMeBfo"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524002.jpg",
-   "baja": "2026-12-04"
+   "baja": "2026-12-19"
   },
   "524007": {
    "titulo": "2025 KIA PV5 Passenger L2H1 Long Range Plus 120 kW (163 CV)",
@@ -37219,7 +37246,7 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_EV3_Air%20Standard%20Range%20150%20kW%20%28204%20CV%29_524021/e01jpg-1.jpg",
    "foto_hash": "422eb2886f74",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "093c3a56cae4",
    "magnific": {
@@ -37227,7 +37254,8 @@
     "recorte": "ovZquhs829",
     "generada": "gOfR6awSXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524021.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524021.jpg",
+   "baja": "2026-12-19"
   },
   "524106": {
    "titulo": "2025 Peugeot e-208 Eléctrico Allure 115 kW (156 CV)",
@@ -37841,7 +37869,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Atto%203%20EVO_Design%20RWD%20230%20kW%20%28313%20CV%29_528812/byd-atto-3-evo-1.png",
    "foto_hash": "8a22ff7134d6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "740240463b86",
    "magnific": {
@@ -37849,7 +37877,8 @@
     "recorte": "IfAbUDctvE",
     "generada": "LwhNT03swO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528812.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528812.jpg",
+   "baja": "2026-12-19"
   },
   "528813": {
    "titulo": "2026 BYD Dolphin Comfort 150 kW (204 CV)",
@@ -37932,7 +37961,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal_Design%20RWD%20230%20kW%20%28313%20CV%29_528820/byd-seal-1.png",
    "foto_hash": "c74f5a8e9da4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "da31d9cd9741",
    "magnific": {
@@ -37940,7 +37969,8 @@
     "recorte": "nVUoFRlYQD",
     "generada": "fHcx96fCDY"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528820.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528820.jpg",
+   "baja": "2026-12-20"
   },
   "528821": {
    "titulo": "2026 BYD Dolphin Comfort 150 kW (204 CV)",
@@ -38224,7 +38254,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20Drive%20102%20kW%20%28138%20CV%29_520980/e01jpg-1.jpg",
    "foto_hash": "9157aa1f0c43",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "7b0922e07b2d",
    "magnific": {
@@ -38232,7 +38262,8 @@
     "recorte": "rgIP01Jxtc",
     "generada": "lJaidexgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520980.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520980.jpg",
+   "baja": "2026-12-19"
   },
   "521124": {
    "titulo": "2025 KIA Niro 1.6 GDi HEV Drive 95 kW (129 CV)",
@@ -39158,7 +39189,7 @@
    "concesion": "QUADIS Llansá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Nissan_Juke_1.6%20Hybrid%20N-Connecta%20Auto%20105%20kW%20%28143%20CV%29_527349/e01jpg-1.jpg",
    "foto_hash": "47f696f44ad3",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "b35c81ee0614",
    "magnific": {
@@ -39166,7 +39197,8 @@
     "recorte": "BhRHJf9oQR",
     "generada": "O6HnhOHynm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527349.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527349.jpg",
+   "baja": "2026-12-20"
   },
   "527351": {
    "titulo": "2026 Nissan Juke 1.6 Hybrid N-Connecta Auto 105 kW (143 CV)",
@@ -41880,7 +41912,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Advanced%20TFSI%20e%20150kW%20S%20tronic_528452/1.png",
    "foto_hash": "08dfb7f19d8e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "78f57cc1ed02",
    "magnific": {
@@ -41888,7 +41920,8 @@
     "recorte": "bxd7nPu5Y2",
     "generada": "5jXJWeGKxe"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528452.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528452.jpg",
+   "baja": "2026-12-20"
   },
   "528544": {
    "titulo": "2026 Audi Q5 Sportback e-hybrid Black Line quattro 220 kW (299 CV) S tronic",
@@ -42033,7 +42066,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U%20DM-i_Comfort%20160%20kW%20%28218%20CV%29_529296/byd-seal-u-dm-i-1.jpg",
    "foto_hash": "19673fa1fda4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "c9bf655314ed",
    "magnific": {
@@ -42041,7 +42074,8 @@
     "recorte": "EbTL9oSuuO",
     "generada": "nVUoquMYQD"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527996.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527996.jpg",
+   "baja": "2026-12-20"
   },
   "529298": {
    "titulo": "2026 BYD ATTO 2 DM-i Boost 156 kW (212 CV)",
@@ -44804,7 +44838,7 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.0%20T-GDi%20MHEV%20Drive%2074%20kW%20%28100%20CV%29_525400/3133-0jpg-1.jpg",
    "foto_hash": "b1c4e48bc5bf",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "5f62b86f2b80",
    "magnific": {
@@ -44812,7 +44846,8 @@
     "recorte": "5jXOZ7gKxe",
     "generada": "tCGkwdLmZJ"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525400.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525400.jpg",
+   "baja": "2026-12-19"
   },
   "525401": {
    "titulo": "2025 KIA Stonic 1.0 T-GDi MHEV MT Concept 74 kW (100 CV)",
@@ -44850,7 +44885,7 @@
    "concesion": "QUADIS Llansá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Nissan_Qashqai_DIG-T%20158%20mHEV%20N-Connecta%20CVT%20116%20kW%20%28158%20CV%29_525408/nissan-qashqai-1.jpg",
    "foto_hash": "b4ca86f451c4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "b73a808c926d",
    "magnific": {
@@ -44858,7 +44893,8 @@
     "recorte": "4R50oMq9Aa",
     "generada": "KLByGrgkqp"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525408.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525408.jpg",
+   "baja": "2026-12-19"
   },
   "525411": {
    "titulo": "2025 Nissan Qashqai DIG-T 158 mHEV N-Connecta CVT 116 kW (158 CV)",
@@ -45680,7 +45716,7 @@
    "concesion": "QUADIS Marzá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_R-Line%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_526580/volkswagen-t-roc-1.jpg",
    "foto_hash": "2188b66f7c74",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "a7de27d548bf",
    "magnific": {
@@ -45688,7 +45724,8 @@
     "recorte": "Cq0s6jiEEy",
     "generada": "lJaRerWgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526408.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526408.jpg",
+   "baja": "2026-12-19"
   },
   "526758": {
    "titulo": "2026 Nissan Qashqai DIG-T 140 mHEV Acenta 4x2 103 kW (140 CV)",
@@ -46169,7 +46206,7 @@
    "concesion": "QUADIS Munich",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BMW_Serie%201_120d%20120%20kW%20%28163%20CV%29_528478/e01jpg-1.jpg",
    "foto_hash": "7d1d171d9564",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "2fe31cdfd081",
    "magnific": {
@@ -46178,14 +46215,15 @@
     "generada": "YMPZF40WeC"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528478.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-19"
   },
   "528480": {
    "titulo": "2025 BMW X1 sDrive20d 120 kW (163 CV)",
    "concesion": "QUADIS Munich",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BMW_X1_sDrive20d%20120%20kW%20%28163%20CV%29_528480/e01jpg-1.jpg",
    "foto_hash": "3fcef3478195",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "8ace790e98ca",
    "magnific": {
@@ -46193,7 +46231,8 @@
     "recorte": "vQYx0NPa47",
     "generada": "4R50rjL9Aa"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528480.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528480.jpg",
+   "baja": "2026-12-19"
   },
   "528485": {
    "titulo": "2025 Citroën C4 Hybrid 145 Plus e-DCS6 107 kW (145 CV)",
@@ -46262,7 +46301,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.0%20T-GDi%20MHEV%20MT%20Concept%2074%20kW%20%28100%20CV%29_528560/e01jpg-1.jpg",
    "foto_hash": "02a4df4a3391",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-18",
    "contenido": "bd5909351bdc",
    "magnific": {
@@ -46271,7 +46310,7 @@
     "generada": "tCGkWXhmZJ"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528560.jpg",
-   "baja": "2026-12-12"
+   "baja": "2026-12-19"
   },
   "528586": {
    "titulo": "2025 KIA Sportage 1.6 T-GDi MHEV Business 4x2 DCT 118 kW (160 CV)",
@@ -46308,7 +46347,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.0%20T-GDi%20iMT%20MHEV%20Drive%2088%20kW%20%28120%20CV%29_528595/e01jpg-1.jpg",
    "foto_hash": "c94e036c401e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "13a6696ec6b3",
    "magnific": {
@@ -46316,7 +46355,8 @@
     "recorte": "rgIodoQxtc",
     "generada": "4R5qbUX9Aa"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528595.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528595.jpg",
+   "baja": "2026-12-19"
   },
   "528602": {
    "titulo": "2026 KIA Stonic 1.0 T-GDi MHEV Style Edition 74 kW (100 CV)",
@@ -47286,7 +47326,7 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_PV5%20Passenger_L2H1%20Medium%20Range%20Essential%2089%20kW%20%28122%20CV%29_525954/50224011jpg-1.jpg",
    "foto_hash": "8d20dfac9542",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "19277d329706",
    "magnific": {
@@ -47294,7 +47334,8 @@
     "recorte": "Do9EMqwpcl",
     "generada": "P3bcPnq42C"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525954.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525954.jpg",
+   "baja": "2026-12-19"
   },
   "526509": {
    "titulo": "2023 Citroën Ë-Jumper 37 kWh 35 L2H2 Heavy",
@@ -47964,7 +48005,7 @@
    "concesion": "QUADIS Autolica - Autolica Tarragona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLA_200%20d%20110%20kW%20%28150%20CV%29_527447/e01jpg-1.jpg",
    "foto_hash": "84923d9cd49e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-01",
    "contenido": "8be4f1821784",
    "magnific": {
@@ -47972,7 +48013,8 @@
     "recorte": "0eOa3s6TfW",
     "generada": "1l89uFbr4r"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527447.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527447.jpg",
+   "baja": "2026-12-19"
   },
   "529356": {
    "titulo": "2026 Volkswagen Tiguan R-Line 2.0 TDI 110 kW (150 CV) DSG",
@@ -48725,7 +48767,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U%20DM-i_Boost%20160%20kW%20%28218%20CV%29_513889/byd-seal-u-dm-i-1.jpg",
    "foto_hash": "12d7712a41c7",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-18",
    "contenido": "c9bf655314ed",
    "magnific": {
@@ -48734,7 +48776,7 @@
     "generada": "nVUoquMYQD"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527996.jpg",
-   "baja": "2026-12-16"
+   "baja": "2026-12-19"
   },
   "511845": {
    "titulo": "2025 BYD SEAL 6 DM-i Comfort Lite 156 kW (212 CV)",
@@ -50420,7 +50462,7 @@
    "concesion": "QUADIS British",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Alfa%20Romeo_STELVIO_2.2%20Di%C3%A9sel%20Veloce%20Q4%20Auto%20154%20kW%20%28210%20CV%29_528575/e01jpg-1.jpg",
    "foto_hash": "653e3892b7be",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "704e171f8e57",
    "magnific": {
@@ -50428,7 +50470,8 @@
     "recorte": "yibm0pZPW9",
     "generada": "dt3UbwYXSL"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528575.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528575.jpg",
+   "baja": "2026-12-19"
   },
   "528913": {
    "titulo": "2026 Peugeot Traveller BlueHDi 180 Business Standard EAT8 132 kW (180 CV)",
@@ -50729,7 +50772,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U%20DM-i_Comfort%20160%20kW%20%28218%20CV%29_527952/byd-seal-u-dm-i-1.jpg",
    "foto_hash": "55a40e31867c",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "973fc39e664b",
    "magnific": {
@@ -50737,7 +50780,8 @@
     "recorte": "vQYrkpLa47",
     "generada": "Xm3FFrjBfo"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525372.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525372.jpg",
+   "baja": "2026-12-19"
   },
   "527990": {
    "titulo": "2026 BYD Seal U DM-i Comfort 160 kW (218 CV)",
@@ -51106,7 +51150,7 @@
    "concesion": "QUADIS Auto95",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Peugeot_2008_PureTech%20100%20S%26S%20Allure%2075%20kW%20%28100%20CV%29_529730/e01jpg-1.jpg",
    "foto_hash": "ab5bc2581d2f",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-05",
    "contenido": "03b5bb835a1a",
    "magnific": {
@@ -51114,7 +51158,8 @@
     "recorte": "UPu5s1zwny",
     "generada": "ks8abZ416B"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529730.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529730.jpg",
+   "baja": "2026-12-19"
   },
   "529732": {
    "titulo": "2025 KIA Ceed 1.0 T-GDI Drive 74 kW (100 CV)",
@@ -51211,7 +51256,7 @@
    "concesion": "QUADIS Munich",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BMW_iX1_eDrive20%20150%20kW%20%28204%20CV%29_529740/e01jpg-1.jpg",
    "foto_hash": "0e365c2ed52a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-05",
    "contenido": "22bccd72420d",
    "magnific": {
@@ -51219,7 +51264,8 @@
     "recorte": "hu0KJUhvqL",
     "generada": "hu0KOa2vqL"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529740.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529740.jpg",
+   "baja": "2026-12-20"
   },
   "529752": {
    "titulo": "2026 BYD Atto 2 Comfort 150 kW (204 CV)",
@@ -51289,7 +51335,7 @@
    "concesion": "QUADIS Munich",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BMW_X1_xDrive25e%20180%20kW%20%28245%20CV%29_529721/cosysec-1png-1.png",
    "foto_hash": "859142f279d6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-05",
    "contenido": "a1b1c99a2669",
    "magnific": {
@@ -51297,7 +51343,8 @@
     "recorte": "EbVXvpguuO",
     "generada": "XmRnpHvBfo"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529721.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529721.jpg",
+   "baja": "2026-12-19"
   },
   "529722": {
    "titulo": "2026 BMW X1 xDrive25e 180 kW (245 CV)",
@@ -51926,7 +51973,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLC%20Coup%C3%A9_300%20d%204Matic%20180%20kW%20%28245%20CV%29_527446/e01jpg-1.jpg",
    "foto_hash": "82f4b32a1060",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-09",
    "contenido": "50f22812e9ef",
    "magnific": {
@@ -51934,7 +51981,8 @@
     "recorte": "w4HyAHH7EI",
     "generada": "LwfSiSJswO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527446.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527446.jpg",
+   "baja": "2026-12-19"
   },
   "503028": {
    "titulo": "2026 Volkswagen Polo Match 1.0 MPI 59 kW (80 CV) 5 vel.",
@@ -52316,7 +52364,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Sportage_1.6%20T-GDi%20GT%20Line%20Essential%204x2%20130%20kW%20%28177%20CV%29_515425/e01jpg-1.jpg",
    "foto_hash": "b6b55ea1b6d9",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-10",
    "contenido": "6c574584819d",
    "magnific": {
@@ -52324,7 +52372,8 @@
     "recorte": "rghcvJrxtc",
     "generada": "eIRl27qdqL"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/515425.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/515425.jpg",
+   "baja": "2026-12-20"
   },
   "528009": {
    "titulo": "2022 Opel Crossland 1.2 Edition 81 kW (110 CV)",
@@ -52346,7 +52395,7 @@
    "concesion": "QUADIS Landmotors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Jaguar_F-Type_Coupe%205.0%20V8%20R-Dynamic%20Black%20AWD%20Auto%20331%20kW%20%28450%20CV%29_529406/e01jpg-1.jpg",
    "foto_hash": "e959c72b6a91",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-10",
    "contenido": "501070a33692",
    "magnific": {
@@ -52354,7 +52403,8 @@
     "recorte": "fHVNWE3CDY",
     "generada": "xSv0tmcjfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529406.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529406.jpg",
+   "baja": "2026-12-19"
   },
   "529461": {
    "titulo": "2021 Land Rover Defender P300 S 4WD Auto 221 kW (300 CV)",
@@ -52498,7 +52548,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Cross_Sport%201.0%20TSI%2081%20kW%20%28110%20CV%29%20DSG_529809/volkswagen-t-cross-1.png",
    "foto_hash": "121f7d8b3c16",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-10",
    "contenido": "762cbde0b197",
    "magnific": {
@@ -52506,7 +52556,8 @@
     "recorte": "4R1mr8F9Aa",
     "generada": "eIRlAB2dqL"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529809.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529809.jpg",
+   "baja": "2026-12-20"
   },
   "529812": {
    "titulo": "2025 Volkswagen Taigo ``Más`` 1.0 TSI 85 kW (115 CV) DSG",
@@ -52588,7 +52639,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_Sport%201.5%20TSI%20110%20kW%20%28150%20CV%29%20DSG_529819/volkswagen-t-roc-1.jpg",
    "foto_hash": "3028c871943d",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-10",
    "contenido": "e1c701b0cc0f",
    "magnific": {
@@ -52596,7 +52647,8 @@
     "recorte": "CqM6DicEEy",
     "generada": "w4HX5ZP7EI"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529819.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529819.jpg",
+   "baja": "2026-12-19"
   },
   "529838": {
    "titulo": "2022 Mercedes-Benz GLA GLA 45 S AMG 4Matic+ 310 kW (421 CV)",
@@ -53312,7 +53364,7 @@
    "concesion": "QUADIS Autolica - Autolica",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLE_400%20d%204Matic%20243%20kW%20%28330%20CV%29_528315/e01jpg-1.jpg",
    "foto_hash": "b71fc0d1c8ce",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-12",
    "contenido": "f69ce79ea05f",
    "magnific": {
@@ -53320,7 +53372,8 @@
     "recorte": "mEc5776hJQ",
     "generada": "0e9tKdlTfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528315.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528315.jpg",
+   "baja": "2026-12-20"
   },
   "529882": {
    "titulo": "2022 Mercedes-Benz GLC 220 d 4Matic 143 kW (194 CV)",
@@ -53599,7 +53652,7 @@
    "concesion": "QUADIS British",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Peugeot_208_Gasolina%20100%20Allure%2075%20kW%20%28100%20CV%29_530051/e01jpg-1.jpg",
    "foto_hash": "67128f31495a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-13",
    "contenido": "6480263c680f",
    "magnific": {
@@ -53607,7 +53660,8 @@
     "recorte": "SyFcrwnUb8",
     "generada": "xSaAq0TjfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530051.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530051.jpg",
+   "baja": "2026-12-19"
   },
   "530059": {
    "titulo": "2024 Audi Q8 RSQ8 441kW (600CV) quattro tiptronic",
@@ -54207,7 +54261,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U%20DM-i_Comfort%20160%20kW%20%28218%20CV%29_530088/byd-seal-u-dm-i-1.png",
    "foto_hash": "2d82bd34de87",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-15",
    "contenido": "4235b9454d06",
    "magnific": {
@@ -54216,7 +54270,8 @@
     "generada": "lJQw9qBgv9"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530088.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-19"
   },
   "530089": {
    "titulo": "2026 BYD Seal U DM-i Comfort 160 kW (218 CV)",
@@ -54319,7 +54374,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_EV3_Air%20Standard%20Range_530116/057302_1.jpg",
    "foto_hash": "767b39e882e2",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-16",
    "contenido": "ff3ef005a93c",
    "magnific": {
@@ -54328,7 +54383,8 @@
     "generada": "SyfSsVWUb8"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/506731.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-19"
   },
   "529747": {
    "titulo": "2026 Mercedes-Benz Clase GLE GLE 350 de 4MATIC",
@@ -54495,7 +54551,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Caravelle_Origin%20Batalla%20Corta%202.0%20TDI%20BMT%20110%20kW%20%28150%20CV%29%20DSG_530012/volkswagen-caravelle-1.jpg",
    "foto_hash": "ffa1d5e79ef8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-16",
    "contenido": "e92d8491806d",
    "magnific": {
@@ -54504,7 +54560,8 @@
     "generada": "DoRLk2Rpcl"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530012.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-19"
   },
   "527367": {
    "titulo": "2023 Nissan Juke 1.6 Hybrid Tekna 105 kW (143 CV)",
@@ -54591,10 +54648,12 @@
    "concesion": "QUADIS Marzá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3%20Sportback%20TFSIe_S%20line%20150%20kW%20%28204%20CV%29%20S%20tronic_529342/e01jpg-1.jpg",
    "foto_hash": "442bebc4eb16",
-   "estado": "pendiente",
+   "estado": "subido",
    "alta": "2026-12-16",
    "contenido": "8a352bd5945e",
-   "magnific": {},
+   "magnific": {
+    "original": "fHpA2BiCDY"
+   },
    "bunny": null,
    "fondo": "madera"
   },
@@ -54889,15 +54948,15 @@
   "530125": {
    "titulo": "2023 Audi Q3 Sportback Advanced 35 TFSI 110 kW (150 CV) S tronic",
    "concesion": "QUADIS Motorsol Audi",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Advanced%2035%20TFSI%20110%20kW%20%28150%20CV%29%20S%20tronic_530125/audi-q3-sportback-1.png",
-   "foto_hash": "03c96fbcb126",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Advanced%2035%20TFSI%20110%20kW%20%28150%20CV%29%20S%20tronic_530125/e01jpg-1.jpg",
+   "foto_hash": "f368ffaee7d4",
    "estado": "lista",
    "alta": "2026-12-17",
-   "contenido": "63fc8581bbc9",
+   "contenido": "8769c3a0d4bd",
    "magnific": {
-    "original": "bxIEN8j5Y2",
-    "recorte": "0eNGHwZTfW",
-    "generada": "u5dh6qOQLD"
+    "original": "1lapDQ3r4r",
+    "recorte": "MBRiPaKDCm",
+    "generada": "gOHQCJaSXO"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530125.jpg",
    "fondo": "madera"
@@ -55036,7 +55095,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A1%20SPORTBACK_Adrenalin%20edition%2030%20TFSI%2085%20kW%20%28116%20CV%29%20S%20tronic_530134/audi-a1-1.jpg",
    "foto_hash": "ba258ad98a26",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-17",
    "contenido": "dfd5b633d6db",
    "magnific": {
@@ -55045,7 +55104,8 @@
     "generada": "ovnDSUv829"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530134.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-19"
   },
   "530135": {
    "titulo": "2025 Audi A1 SPORTBACK Adrenalin edition 30 TFSI 85 kW (116 CV) S tronic",
@@ -55276,18 +55336,28 @@
    "concesion": "QUADIS Autolica - Autolica",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_C%20400%204MATIC%20el%C3%A9ctrico_530172/N001265_1.jpg",
    "foto_hash": "464669f1a353",
-   "estado": "pendiente",
+   "estado": "lista",
    "alta": "2026-12-18",
-   "contenido": "ec5627205875"
+   "contenido": "ec5627205875",
+   "magnific": {
+    "original": "79KvhLiJAL",
+    "recorte": "huV0z1FvqL",
+    "generada": "nVPOwVnYQD"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530172.jpg",
+   "fondo": "madera"
   },
   "530216": {
    "titulo": "2026 Audi Q4 Sportback e-tron S line e-tron performance 82kWh 210 kW (286 CV)",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_S%20line%20e-tron%20performance%2082kWh%20210%20kW%20%28286%20CV%29_530216/e01jpg-1.jpg",
    "foto_hash": "de7c11bea85d",
-   "estado": "pendiente",
+   "estado": "subido",
    "alta": "2026-12-18",
-   "contenido": "54aa41a67171"
+   "contenido": "54aa41a67171",
+   "magnific": {
+    "original": "huVRREXvqL"
+   }
   },
   "530086": {
    "titulo": "2021 Mercedes-Benz Clase A 180 Sedan 100 kW (136 CV)",
@@ -55303,27 +55373,42 @@
    "concesion": "QUADIS Autolica - Autolica Tarragona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_200%20120%20kW%20%28163%20CV%29_530090/e01jpg-1.jpg",
    "foto_hash": "6a616b82ee0c",
-   "estado": "pendiente",
+   "estado": "recortado",
    "alta": "2026-12-18",
-   "contenido": "7efdabf0f222"
+   "contenido": "7efdabf0f222",
+   "magnific": {
+    "original": "YM4LjRSWeC",
+    "recorte": "ksvmotm16B"
+   }
   },
   "530158": {
    "titulo": "2020 Volkswagen T-Cross Sport 1.5 TSI 110 kW (150 CV) DSG",
    "concesion": "QUADIS Marzá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Cross_Sport%201.5%20TSI%20110%20kW%20%28150%20CV%29%20DSG_530158/e01jpg-1.jpg",
    "foto_hash": "35c9bd339c39",
-   "estado": "pendiente",
+   "estado": "lista",
    "alta": "2026-12-18",
-   "contenido": "e8d3c5eaa496"
+   "contenido": "e8d3c5eaa496",
+   "magnific": {
+    "original": "4RjuEwp9Aa",
+    "recorte": "SyqFCFtUb8",
+    "generada": "1lahIc1r4r"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530158.jpg",
+   "fondo": "madera"
   },
   "530159": {
    "titulo": "2024 Opel Crossland 1.2 Elegance Pack 81 kW (110 CV)",
    "concesion": "QUADIS Auto95",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Opel_Crossland_1.2%20Elegance%20Pack%2081%20kW%20%28110%20CV%29_530159/e01jpg-1.jpg",
    "foto_hash": "0f2b8acc9926",
-   "estado": "pendiente",
+   "estado": "recortado",
    "alta": "2026-12-18",
-   "contenido": "0bfff022adf7"
+   "contenido": "0bfff022adf7",
+   "magnific": {
+    "original": "lJF8orBgv9",
+    "recorte": "WD9P74HcXe"
+   }
   },
   "530179": {
    "titulo": "2022 Mercedes-Benz Clase A 180 100 kW (136 CV)",
@@ -55348,18 +55433,23 @@
    "concesion": "QUADIS Autolica - Autolica",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLA_200%20d%20110%20kW%20%28150%20CV%29_530167/e01jpg-1.jpg",
    "foto_hash": "90e07af7dce5",
-   "estado": "pendiente",
+   "estado": "recortado",
    "alta": "2026-12-18",
-   "contenido": "628149472fde"
+   "contenido": "628149472fde",
+   "magnific": {
+    "original": "xSCddiCjfW",
+    "recorte": "1lah8a6r4r"
+   }
   },
   "530191": {
    "titulo": "2026 Mercedes-Benz EQA 250+ 140 kW (190 CV)",
    "concesion": "QUADIS Autolica - Autolica",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_EQA_250%2B%20140%20kW%20%28190%20CV%29_530191/e01jpg-1.jpg",
    "foto_hash": "b4a905754c29",
-   "estado": "pendiente",
+   "estado": "baja",
    "alta": "2026-12-18",
-   "contenido": "4cabec49ecee"
+   "contenido": "4cabec49ecee",
+   "baja": "2026-12-19"
   },
   "530200": {
    "titulo": "2026 Mercedes-Benz EQA 250+ 140 kW (190 CV)",
@@ -55375,27 +55465,41 @@
    "concesion": "QUADIS Autolica - Autolica",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_EQA_250%2B%20140%20kW%20%28190%20CV%29_530209/e01jpg-1.jpg",
    "foto_hash": "3829243a6df1",
-   "estado": "pendiente",
+   "estado": "subido",
    "alta": "2026-12-18",
-   "contenido": "c747fdf9d399"
+   "contenido": "c747fdf9d399",
+   "magnific": {
+    "original": "mET33jZhJQ"
+   }
   },
   "530211": {
    "titulo": "2025 BYD Seal U 87 kWh Design 160 kW (218 CV)",
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U_87%20kWh%20Design%20160%20kW%20%28218%20CV%29_530211/byd-seal-u-1.jpg",
    "foto_hash": "3dd0d84759f7",
-   "estado": "pendiente",
+   "estado": "lista",
    "alta": "2026-12-18",
-   "contenido": "3a60a2211076"
+   "contenido": "3a60a2211076",
+   "magnific": {
+    "original": "79KvvcmJAL",
+    "recorte": "4Rjr5LV9Aa",
+    "generada": "0e69yjvTfW"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530211.jpg",
+   "fondo": "madera"
   },
   "529250": {
    "titulo": "2026 KIA Niro 1.6 GDi HEV Drive 102 kW (138 CV)",
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20Drive%20102%20kW%20%28138%20CV%29_529250/e01jpg-1.jpg",
    "foto_hash": "b21ed0d1e0ea",
-   "estado": "pendiente",
+   "estado": "recortado",
    "alta": "2026-12-18",
-   "contenido": "5597e5eac481"
+   "contenido": "5597e5eac481",
+   "magnific": {
+    "original": "tC0iiLDmZJ",
+    "recorte": "TdiNy3WVNR"
+   }
   },
   "529780": {
    "titulo": "2024 Mercedes-Benz Clase E E 300 e 230 kW (313 CV)",
@@ -55555,9 +55659,16 @@
    "concesion": "QUADIS Autolica - Autolica",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_250%20e%20160%20kW%20%28218%20CV%29_530188/e01jpg-1.jpg",
    "foto_hash": "36fa78d15d7e",
-   "estado": "pendiente",
+   "estado": "lista",
    "alta": "2026-12-18",
-   "contenido": "f0b0f3ddf29b"
+   "contenido": "f0b0f3ddf29b",
+   "magnific": {
+    "original": "rgfeeZmxtc",
+    "recorte": "u5XeVoMQLD",
+    "generada": "P3x15a542C"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530188.jpg",
+   "fondo": "madera"
   },
   "530196": {
    "titulo": "2026 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
@@ -55569,13 +55680,15 @@
    "contenido": "04fcf7ff9662"
   },
   "530198": {
-   "titulo": "2026 Mercedes-Benz Clase C 300 de tecn. híbryd EQ 230 kW (313 CV)",
+   "titulo": "2026 Mercedes-Benz Clase C C 300 e EQ Berlina 230 kW (313 CV)",
    "concesion": "QUADIS Autolica - Autolica",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_300%20de%20tecn.%20h%C3%ADbryd%20EQ%20230%20kW%20%28313%20CV%29_530198/e01jpg-1.jpg",
-   "foto_hash": "3c77a7d37acc",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_C%20300%20e%20EQ%20Berlina%20230%20kW%20%28313%20CV%29_530198/e01jpg-1.jpg",
+   "foto_hash": "2e5ec0ccb25b",
    "estado": "pendiente",
    "alta": "2026-12-18",
-   "contenido": "c8c534ef9969"
+   "contenido": "c8c534ef9969",
+   "magnific": {},
+   "bunny": null
   },
   "530207": {
    "titulo": "2026 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
@@ -55591,9 +55704,13 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20E_220%20d%20Estate%20145%20kW%20%28197%20CV%29_527487/e01jpg-1.jpg",
    "foto_hash": "0687b7a0fcc6",
-   "estado": "pendiente",
+   "estado": "recortado",
    "alta": "2026-12-18",
-   "contenido": "6e74ed1fc5e7"
+   "contenido": "6e74ed1fc5e7",
+   "magnific": {
+    "original": "0e6gglvTfW",
+    "recorte": "9ZLxKgaNYZ"
+   }
   },
   "529272": {
    "titulo": "2026 Mercedes-Benz GLB 200 120 kW (163 CV)",
@@ -55618,9 +55735,16 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_XCeed_1.0%20MHEV%20Drive%2085%20kW%20%28115%20CV%29_530033/e01jpg-1.jpg",
    "foto_hash": "31b4897b3d70",
-   "estado": "pendiente",
+   "estado": "lista",
    "alta": "2026-12-18",
-   "contenido": "04230608d636"
+   "contenido": "04230608d636",
+   "magnific": {
+    "original": "cpNlllE0eP",
+    "recorte": "tC0WGDwmZJ",
+    "generada": "gOHQC8NSXO"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530033.jpg",
+   "fondo": "madera"
   },
   "530078": {
    "titulo": "2026 Peugeot 2008 Hybrid 145 Edition eDCS6 107 kW (145 CV)",
@@ -55648,6 +55772,384 @@
    "estado": "pendiente",
    "alta": "2026-12-18",
    "contenido": "31bf77c6cb70"
+  },
+  "530228": {
+   "titulo": "2026 KIA EV3 Air Standard Range",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_EV3_Air%20Standard%20Range_530228/6224214_01.jpg",
+   "foto_hash": "e7f35ad16d96",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "f2570329b53d"
+  },
+  "513601": {
+   "titulo": "2026 KIA Niro 1.6 GDi HEV 102kW (139CV) Concept",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Concept_513601/5357050_1.jpg",
+   "foto_hash": "6b57116616e1",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "90dfb23b84f9"
+  },
+  "522980": {
+   "titulo": "2026 KIA Niro 1.6 GDi HEV 102kW (139CV) Drive",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Drive_522980/5376267_1.jpg",
+   "foto_hash": "610cf98ca2e0",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "a6dc2a3786a0"
+  },
+  "524509": {
+   "titulo": "2026 KIA Sportage 1.6 T-GDi HEV 158kW (215CV) Tech 4x2",
+   "concesion": "QUADIS ARmotors - Garancar",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Sportage_1.6%20T-GDi%20HEV%20158kW%20%28215CV%29%20Tech%204x2_524509/L368759_1.jpg",
+   "foto_hash": "9b99c51e33c1",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "860522298d16"
+  },
+  "530229": {
+   "titulo": "2026 KIA Sportage 1.6 T-GDi HEV 176kW (239CV) Drive 4x2",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Sportage_1.6%20T-GDi%20HEV%20176kW%20%28239CV%29%20Drive%204x2_530229/L381861_01.jpg",
+   "foto_hash": "b6f5206593db",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "746d518b8222"
+  },
+  "530245": {
+   "titulo": "2026 KIA Niro 1.6 GDi HEV 102kW (139CV) Concept",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Concept_530245/5357050_1.jpg",
+   "foto_hash": "eab975bdc9a9",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "90dfb23b84f9"
+  },
+  "530246": {
+   "titulo": "2026 KIA Niro 1.6 GDi HEV 102kW (139CV) Concept",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Concept_530246/5357050_1.jpg",
+   "foto_hash": "4117e08e986d",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "90dfb23b84f9"
+  },
+  "530247": {
+   "titulo": "2026 KIA Niro 1.6 GDi HEV 102kW (139CV) Concept",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Concept_530247/5357050_1.jpg",
+   "foto_hash": "b55be97fbe35",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "90dfb23b84f9"
+  },
+  "530248": {
+   "titulo": "2026 KIA Niro 1.6 GDi HEV 102kW (139CV) Concept",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Concept_530248/5357050_1.jpg",
+   "foto_hash": "ca0de92e17c9",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "90dfb23b84f9"
+  },
+  "530250": {
+   "titulo": "2026 Honda CR-V 2.0 i-MMD PHEV 4X2 Elegance Tech",
+   "concesion": "QUADIS Ibertecno - Center Auto",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_CR-V_2.0%20i-MMD%20PHEV%204X2%20Elegance%20Tech_530250/7001056_01.jpg",
+   "foto_hash": "99cf7f6fe684",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "e35f2c2b4d5c"
+  },
+  "530254": {
+   "titulo": "2026 Honda CR-V 2.0 i-MMD PHEV 4X2 Advance Tech",
+   "concesion": "QUADIS Ibertecno - Center Auto",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_CR-V_2.0%20i-MMD%20PHEV%204X2%20Advance%20Tech_530254/9513NVW_01.jpg",
+   "foto_hash": "d1ccbfd2f091",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "7d9c3637a211"
+  },
+  "528584": {
+   "titulo": "2026 MG ZS 1.5 Comfort 85 kW (116 CV)",
+   "concesion": "QUADIS British",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/MG_ZS_1.5%20Comfort%2085%20kW%20%28116%20CV%29_528584/mg-zs-1.jpg",
+   "foto_hash": "7d1510b8bbca",
+   "estado": "rechazada",
+   "alta": "2026-12-19",
+   "contenido": "ae5f74d863ee",
+   "nota": "Foto marcador «Recién llegado, fotos próximamente» (2026-12-19)"
+  },
+  "530023": {
+   "titulo": "2026 Skoda Kamiq 1.0 TSI Monte Carlo DSG 85 kW (115 CV)",
+   "concesion": "QUADIS Marzá",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Skoda_Kamiq_1.0%20TSI%20Monte%20Carlo%20DSG%2085%20kW%20%28115%20CV%29_530023/skoda-kamiq-1.jpg",
+   "foto_hash": "107441a07e34",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "319e91be9923"
+  },
+  "530026": {
+   "titulo": "2026 Skoda Fabia 1.0 TSI Selection 70 kW (95 CV)",
+   "concesion": "QUADIS Marzá",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Skoda_Fabia_1.0%20TSI%20Selection%2070%20kW%20%2895%20CV%29_530026/skoda-fabia-1.jpg",
+   "foto_hash": "16d5890b0782",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "624e7a512e64"
+  },
+  "530138": {
+   "titulo": "2025 Volkswagen T-Roc ``Más`` 1.5 TSI 110 kW (150 CV) DSG",
+   "concesion": "QUADIS Marzá",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%60%60M%C3%A1s%60%60%201.5%20TSI%20110%20kW%20%28150%20CV%29%20DSG_530138/volkswagen-t-roc-1.jpg",
+   "foto_hash": "a692247127b8",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "292562569a89"
+  },
+  "530139": {
+   "titulo": "2025 Volkswagen T-Roc ``Más`` 1.5 TSI 110 kW (150 CV) DSG",
+   "concesion": "QUADIS Marzá",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%60%60M%C3%A1s%60%60%201.5%20TSI%20110%20kW%20%28150%20CV%29%20DSG_530139/volkswagen-t-roc-1.jpg",
+   "foto_hash": "4287d1fdc765",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "292562569a89"
+  },
+  "530225": {
+   "titulo": "2026 Volkswagen Taigo ``Más`` 1.0 TSI 85 kW (115 CV) DSG",
+   "concesion": "QUADIS Motorsol VW",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Taigo_%60%60M%C3%A1s%60%60%201.0%20TSI%2085%20kW%20%28115%20CV%29%20DSG_530225/volkswagen-taigo-1.jpg",
+   "foto_hash": "3ae9225826c0",
+   "estado": "lista",
+   "alta": "2026-12-19",
+   "contenido": "c62886942656",
+   "magnific": {
+    "original": "BhAUAP8oQR",
+    "recorte": "UPFdHYtwny",
+    "generada": "P3ktrLb42C"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529797.jpg",
+   "fondo": "madera"
+  },
+  "530227": {
+   "titulo": "2022 Volkswagen T-Roc Sport 1.5 TSI 110 kW (150 CV) DSG",
+   "concesion": "QUADIS Motorsol VW",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_Sport%201.5%20TSI%20110%20kW%20%28150%20CV%29%20DSG_530227/volkswagen-t-roc-1.png",
+   "foto_hash": "94d200b89bb0",
+   "estado": "baja",
+   "alta": "2026-12-19",
+   "contenido": "fb964de901d8",
+   "baja": "2026-12-20"
+  },
+  "529040": {
+   "titulo": "2022 Mercedes-Benz Clase A 200 d 110 kW (150 CV)",
+   "concesion": "QUADIS Autolica - MB Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_200%20d%20110%20kW%20%28150%20CV%29_529040/e01jpg-1.jpg",
+   "foto_hash": "a7cbeb823689",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "0b2095a4a679"
+  },
+  "530154": {
+   "titulo": "2025 Volkswagen Caravelle Batalla Corta 2.0 TDI 81 kW (110 CV)",
+   "concesion": "QUADIS Motorsol VW",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Caravelle_Batalla%20Corta%202.0%20TDI%2081%20kW%20%28110%20CV%29_530154/volkswagen-caravelle-1.png",
+   "foto_hash": "c9ac39529e1e",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "c01d38551a17"
+  },
+  "530171": {
+   "titulo": "2010 Land Rover Defender 130 Doble Cabina-Caja E 90 kW (122 CV)",
+   "concesion": "QUADIS Landmotors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Land%20Rover_Defender_130%20Doble%20Cabina-Caja%20E%2090%20kW%20%28122%20CV%29_530171/land-rover-defender-1.jpg",
+   "foto_hash": "4cc7fb70cb19",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "2ef60a01bce2"
+  },
+  "530220": {
+   "titulo": "2025 Mercedes-Benz Clase V 250 d Avantgarde Compacto",
+   "concesion": "QUADIS Autolica - Autolica Industriales",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20V_250%20d%20Avantgarde%20Compacto_530220/3316MZT_1.jpg",
+   "foto_hash": "92056011ed99",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "acfcfedeb34a"
+  },
+  "523171": {
+   "titulo": "2026 Honda HR-V 1.5 i-MMD Elegance 4x2 96 kW (131 CV)",
+   "concesion": "QUADIS Ibertecno - Center Auto",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_HR-V_1.5%20i-MMD%20Elegance%204x2%2096%20kW%20%28131%20CV%29_523171/honda-hr-v-1.jpg",
+   "foto_hash": "1476729bc1d7",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "5b923511366d"
+  },
+  "530107": {
+   "titulo": "2022 KIA Niro 1.6 GDi HEV Drive 104 kW (141 CV)",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20Drive%20104%20kW%20%28141%20CV%29_530107/e01jpg-1.jpg",
+   "foto_hash": "7752acb9ee8d",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "66bb01a0f0da"
+  },
+  "530249": {
+   "titulo": "2026 Land Rover Range Rover Sport 3.0 I6 PHEV SE AWD Auto 338 kW (460 CV)",
+   "concesion": "QUADIS Landmotors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Land%20Rover_Range%20Rover%20Sport_3.0%20I6%20PHEV%20SE%20AWD%20Auto%20338%20kW%20%28460%20CV%29_530249/land-rover-range-rover-sport-1.jpg",
+   "foto_hash": "5e495c4c539a",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "3d4d91aabe14"
+  },
+  "530253": {
+   "titulo": "2025 Audi A3 Sportback TFSIe Advanced 40 TFSI e 150 kW (204 CV) S tronic",
+   "concesion": "QUADIS Motorsol Audi",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3%20Sportback%20TFSIe_Advanced%2040%20TFSI%20e%20150%20kW%20%28204%20CV%29%20S%20tronic_530253/e01jpg-1.jpg",
+   "foto_hash": "c72dc7905583",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "01c028d9775e"
+  },
+  "526733": {
+   "titulo": "2022 Mercedes-Benz Clase C 200 d 120 kW (163 CV)",
+   "concesion": "QUADIS Autolica - MB Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_200%20d%20120%20kW%20%28163%20CV%29_526733/e01jpg-1.jpg",
+   "foto_hash": "60204c389b31",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "21999ab66750"
+  },
+  "529749": {
+   "titulo": "2022 Mercedes-Benz Clase C C Estate 200 d 120 kW (163 CV)",
+   "concesion": "QUADIS British",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_C%20Estate%20200%20d%20120%20kW%20%28163%20CV%29_529749/e01jpg-1.jpg",
+   "foto_hash": "2b1457fda5b2",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "d54b619fce7e"
+  },
+  "530223": {
+   "titulo": "2026 Volkswagen T-Roc R-Line 1.5 eTSI 110 kW (150 CV) DSG",
+   "concesion": "QUADIS Motorsol VW",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_R-Line%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_530223/volkswagen-t-roc-1.jpg",
+   "foto_hash": "3c45c7694749",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "1f626c381b0b"
+  },
+  "530237": {
+   "titulo": "2026 Volkswagen Comerciales Transporter Furgon Batalla Corta TN 2.0 TDI 81 kW (110 CV)",
+   "concesion": "QUADIS Marzá",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen%20Comerciales_Transporter_Furgon%20Batalla%20Corta%20TN%202.0%20TDI%2081%20kW%20%28110%20CV%29_530237/e01jpg-1.jpg",
+   "foto_hash": "67b259ca843f",
+   "estado": "pendiente",
+   "alta": "2026-12-19",
+   "contenido": "50aac4eaba17"
+  },
+  "524199": {
+   "titulo": "2022 Mercedes-Benz CLA Shooting Brake 180 100 kW (136 CV)",
+   "concesion": "QUADIS Autolica - Autolica",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLA%20Shooting%20Brake_180%20100%20kW%20%28136%20CV%29_524199/e01jpg-1.jpg",
+   "foto_hash": "9be1dbe5a6a5",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "6be1777e16cb"
+  },
+  "529351": {
+   "titulo": "2022 Fiat 500X 1.3 Firefly S&S Yacht Club Capri DCT 110 kW (150 CV)",
+   "concesion": "QUADIS British",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Fiat_500X_1.3%20Firefly%20S%26S%20Yacht%20Club%20Capri%20DCT%20110%20kW%20%28150%20CV%29_529351/e01jpg-1.jpg",
+   "foto_hash": "4d70b117fd6d",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "33be5b2d51b5"
+  },
+  "530255": {
+   "titulo": "2026 Opel Corsa 1.2 T XHL GS 74 kW (100 CV)",
+   "concesion": "QUADIS Auto95",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Opel_Corsa_1.2%20T%20XHL%20GS%2074%20kW%20%28100%20CV%29_530255/e01jpg-1.jpg",
+   "foto_hash": "9f5e6591d4ac",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "12c564571f99"
+  },
+  "530112": {
+   "titulo": "2022 Mercedes-Benz GLE 400 d 4Matic 243 kW (330 CV)",
+   "concesion": "QUADIS Autolica - Autolica Tarragona",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLE_400%20d%204Matic%20243%20kW%20%28330%20CV%29_530112/e01jpg-1.jpg",
+   "foto_hash": "2aeda8957d71",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "20dabd81daf7"
+  },
+  "530170": {
+   "titulo": "2026 Mercedes-Benz GLB 200 d 110 kW (150 CV)",
+   "concesion": "QUADIS Autolica - Autolica",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLB_200%20d%20110%20kW%20%28150%20CV%29_530170/e01jpg-1.jpg",
+   "foto_hash": "f770312ba2c3",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "924793b0b7f0"
+  },
+  "527986": {
+   "titulo": "2022 Honda CR-V 2.0 i-MMD Elegance Navi Auto 135 kW (184 CV)",
+   "concesion": "QUADIS Ibertecno - Ibertecno",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_CR-V_2.0%20i-MMD%20Elegance%20Navi%20Auto%20135%20kW%20%28184%20CV%29_527986/e01jpg-1.jpg",
+   "foto_hash": "b0a2a87b2c34",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "8881f9daa3c9"
+  },
+  "526734": {
+   "titulo": "2026 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
+   "concesion": "QUADIS Autolica - MB Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_250%20e%20160%20kW%20%28218%20CV%29_526734/e01jpg-1.jpg",
+   "foto_hash": "a8eb38586d89",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "8bbe84fb9e5b"
+  },
+  "530189": {
+   "titulo": "2026 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
+   "concesion": "QUADIS Autolica - Autolica",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_250%20e%20160%20kW%20%28218%20CV%29_530189/e01jpg-1.jpg",
+   "foto_hash": "3a7543605c7c",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "baffedb6e5fd"
+  },
+  "530194": {
+   "titulo": "2026 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
+   "concesion": "QUADIS Autolica - Autolica",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_250%20e%20160%20kW%20%28218%20CV%29_530194/e01jpg-1.jpg",
+   "foto_hash": "b3fc9213fc89",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "a6e57f6bbf93"
+  },
+  "530199": {
+   "titulo": "2026 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
+   "concesion": "QUADIS Autolica - Autolica",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_250%20e%20160%20kW%20%28218%20CV%29_530199/e01jpg-1.jpg",
+   "foto_hash": "7db433c6cb27",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "461d82fa2875"
+  },
+  "527404": {
+   "titulo": "2026 Mercedes-Benz CLA 180 con tecnología híbrida 100 kW (136 CV)",
+   "concesion": "QUADIS Autolica - MB Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLA_180%20con%20tecnolog%C3%ADa%20h%C3%ADbrida%20100%20kW%20%28136%20CV%29_527404/e01jpg-1.jpg",
+   "foto_hash": "173e4fec3c4a",
+   "estado": "pendiente",
+   "alta": "2026-12-20",
+   "contenido": "06ee5c65a874"
   }
  },
  "historial": [
@@ -55783,7 +56285,21 @@
    "altas": 46,
    "cambios_foto": 3,
    "bajas": 42
+  },
+  {
+   "fecha": "2026-12-19",
+   "en_feed": 2979,
+   "altas": 30,
+   "cambios_foto": 2,
+   "bajas": 41
+  },
+  {
+   "fecha": "2026-12-20",
+   "en_feed": 2972,
+   "altas": 14,
+   "cambios_foto": 0,
+   "bajas": 21
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-18.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-20.csv"
 }
