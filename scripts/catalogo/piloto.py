@@ -130,7 +130,7 @@ def precio_texto(valor):
 # «Clase» solo en modelos de una letra («GLA», no «Clase GLA»); «4MATIC», «200d» y «Paquete Night».
 # Se aplica al escribir el CSV, en las filas de Mercedes, sobre title, make, model, trim y description.
 MARCAS_MB = ('Mercedes-Benz', 'Mercedes-Benz Industriales', 'AMG')
-SEP_MOTOR = ' '  # «200 d», «350 de», «250 e»: separados (decisión del 4-12)
+SEP_MOTOR = ''  # «200d», «350de», «250e»: juntos (agencia de marca, 22-12; del 4-12 al 21-12 iban separados)
 MODELOS_MB = (r'(?:Clase [A-Z]|GL[ABCES]|CLA|CLE|CLS|EQ[ABCEST]|SL|GT|Sprinter|Vito|Citan|eVito|eSprinter)'
               r'(?: (?:Coupé|SUV|Shooting Brake|Berlina|Estate|Cabrio|Compacto|Largo))?')
 NOMBRE_OFICIAL = {'CITAN': 'Citan', 'VITO': 'Vito', 'CLE COUPÉ': 'CLE Coupé', 'AMG GT': 'GT'}

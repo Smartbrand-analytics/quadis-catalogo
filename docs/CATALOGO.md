@@ -36,10 +36,10 @@ No se tocan `vehicle_id` ni la estructura de columnas, y la URL no puede fallar 
 - **4-12: nomenclatura de Mercedes-Benz** (criterio del cliente). `piloto.py` (`nomenclatura_mb`, dentro de
   `escribir_csv`) corrige en el CSV las filas de Mercedes-Benz, Mercedes-Benz Industriales y AMG: sin la marca delante del
   modelo y con el año al final («GLA 250 4MATIC 2026», no «2026 Mercedes-Benz GLA GLA 250 4Matic»); «Clase» solo con modelos de una letra
-  («Clase A», pero «GLA», «GT»); AMG como «Mercedes-AMG GLE Coupé 53 Hybrid 4MATIC+»; «4MATIC», «200 d» y «Paquete
+  («Clase A», pero «GLA», «GT»); AMG como «Mercedes-AMG GLE Coupé 53 Hybrid 4MATIC+»; «4MATIC», «200d» y «Paquete
   Night». La versión se conserva entera (solo se quita la marca y el modelo repetido). En la descripción, «el GLE Coupé de
   Mercedes-Benz». No toca imagen ni precio ni otras marcas. Se aplica cada día al publicar. Decidido por Josu el 4-12: letra
-  del motor separada («200 d», «350 de», «250 e») y año al final del título (solo en Mercedes).
+  del motor separada y año al final del título (solo en Mercedes). **22-12: la letra del motor va pegada a la cifra («200d», «350de», «250e»)**, por indicación de la agencia de marca de Mercedes (Josu); del 4-12 al 21-12 iba separada.
 - Piloto Autolica (20-11 → 30-11): 888 coches. **Meta (catálogo de Mercedes/Autolica) sigue leyendo su CSV**
   (`…/piloto/autolica/meta-vehiculos-autolica.csv`): Marc vio el 7-12 títulos sin corregir y un SL vendido. Desde el 10-12
   `publicar` lo regenera cada día desde el feed de mercedesocasion.com (sus enlaces) con nuestras imágenes, los nombres de
