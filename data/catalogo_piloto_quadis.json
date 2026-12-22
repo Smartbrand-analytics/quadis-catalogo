@@ -2826,7 +2826,7 @@
    "titulo": "2022 Mercedes-Benz GLB 200 d 110 kW (150 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLB_200%20d%20110%20kW%20%28150%20CV%29_525795/e01jpg-1.jpg",
    "foto_hash": "d0899bb19110",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "703da0b90ffe",
    "magnific": {
@@ -2835,7 +2835,8 @@
     "generada": "yiEsI0TPW9"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/525795.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-22"
   },
   "526057": {
    "titulo": "2025 Mercedes-Benz Clase A 200 d 110 kW (150 CV)",
@@ -3401,7 +3402,7 @@
    "titulo": "2022 Mercedes-Benz GLC 300 e 4Matic 235 kW (320 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLC_300%20e%204Matic%20235%20kW%20%28320%20CV%29_507192/e01jpg-1.jpg",
    "foto_hash": "451a40e13610",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "3fbb82f2a1bd",
    "magnific": {
@@ -3410,7 +3411,8 @@
     "generada": "CqzodTwEEy"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/507192.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-22"
   },
   "513611": {
    "titulo": "2022 Mercedes-Benz Clase A 250 e 160 kW (218 CV)",
@@ -3582,7 +3584,7 @@
    "titulo": "2025 Mercedes-Benz CLA 250 e 160 kW (218 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLA_250%20e%20160%20kW%20%28218%20CV%29_512167/e01jpg-1.jpg",
    "foto_hash": "e3187f45f435",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "2e28be14f5b6",
    "magnific": {
@@ -3591,7 +3593,8 @@
     "generada": "9ZFSlxuNYZ"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/512167.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-22"
   },
   "513103": {
    "titulo": "2025 Mercedes-Benz Clase B 250 e 160 kW (218 CV)",
@@ -4224,7 +4227,7 @@
    "titulo": "2025 Mercedes-Benz CLA 200 120 kW (163 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLA_200%20120%20kW%20%28163%20CV%29_513114/e01jpg-1.jpg",
    "foto_hash": "9e68a213569b",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "42ded0ce96ba",
    "magnific": {
@@ -4233,14 +4236,15 @@
     "generada": "tC3e1wYmZJ"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/513114.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-22"
   },
   "520644": {
    "titulo": "2025 Mercedes-Benz CLE 220 d Coupe 145 kW (197 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLE_220%20d%20Coupe%20145%20kW%20%28197%20CV%29_520644/e01jpg-1.jpg",
    "foto_hash": "67a0385280e9",
-   "estado": "baja",
-   "alta": "2026-11-18",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "d41d901edba4",
    "magnific": {
     "original": "s785Uwxl8e",
@@ -4617,7 +4621,7 @@
    "titulo": "2025 Mercedes-Benz GLA 200 120 kW (163 CV)",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLA_200%20120%20kW%20%28163%20CV%29_524730/e01jpg-1.jpg",
    "foto_hash": "1a61eb63efe8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-18",
    "contenido": "17fa8c37d122",
    "magnific": {
@@ -4626,7 +4630,8 @@
     "generada": "TdUGLxXVNR"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/524730.jpg",
-   "concesion": "QUADIS Autolica - Autolica"
+   "concesion": "QUADIS Autolica - Autolica",
+   "baja": "2026-12-22"
   },
   "525080": {
    "titulo": "2022 Mercedes-Benz AMG GT GT 53 Mercedes-AMG 4Matic+ 320 kW (435 CV)",
@@ -5542,7 +5547,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLB_GLB%20200%20d%204MATIC_499122/iris-2025-07-22T131214981.jpg",
    "foto_hash": "b8baea22cead",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "999f4818ac25",
    "magnific": {
@@ -5550,7 +5555,8 @@
     "recorte": "Lw8oeyBswO",
     "generada": "kseppTX16B"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/499122.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/499122.jpg",
+   "baja": "2026-12-22"
   },
   "513645": {
    "titulo": "2026 Mercedes-Benz CLA CLA 220 con tecnología híbrida",
@@ -7064,8 +7070,8 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLB_GLB%20250%2B_525390/Editing_text_from_car_image_244a0722.jpg",
    "foto_hash": "eb1f2224f30b",
-   "estado": "baja",
-   "alta": "2026-11-20",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "45735a5c0615",
    "magnific": {
     "original": "lJtIKhcgv9",
@@ -7677,7 +7683,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/AMG_GLC%20Coup%C3%A9_Mercedes-AMG%20GLC%2043%204MATIC_510509/8371NKJ_1.jpg",
    "foto_hash": "d0d32b08b3e1",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "1885cfd370d2",
    "magnific": {
@@ -7685,7 +7691,8 @@
     "recorte": "3zKKoCIREY",
     "generada": "Lw88Y38swO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/510509.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/510509.jpg",
+   "baja": "2026-12-22"
   },
   "490958": {
    "titulo": "2025 Mercedes-Benz GLA GLA 200 d",
@@ -7986,7 +7993,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20B_200%20d%20110%20kW%20%28150%20CV%29_513768/e01jpg-1.jpg",
    "foto_hash": "feeb5b0cf6c3",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "3e5dd7fea244",
    "magnific": {
@@ -7994,7 +8001,8 @@
     "recorte": "SyhhYSNUb8",
     "generada": "lJtt0Yogv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/513768.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/513768.jpg",
+   "baja": "2026-12-22"
   },
   "513771": {
    "titulo": "2025 Mercedes-Benz Clase C Estate 220 d 147 kW (200 CV)",
@@ -8187,7 +8195,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_200%20d%20110%20kW%20%28150%20CV%29_514120/e01jpg-1.jpg",
    "foto_hash": "5826341c9cd1",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "ce0756db9e5c",
    "magnific": {
@@ -8195,7 +8203,8 @@
     "recorte": "TdwwLIjVNR",
     "generada": "O6EEaHrynm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/514120.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/514120.jpg",
+   "baja": "2026-12-22"
   },
   "514325": {
    "titulo": "2023 Mercedes-Benz Clase V 220 d Avantgarde Largo 120 kW (163 CV)",
@@ -10008,8 +10017,8 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_180%20100%20kW%20%28136%20CV%29_523648/e01jpg-1.jpg",
    "foto_hash": "8b42da4ab2f6",
-   "estado": "baja",
-   "alta": "2026-11-20",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "2761b4702319",
    "magnific": {
     "original": "6Abb7SviJO",
@@ -10523,7 +10532,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLA_250%20e%20160%20kW%20%28218%20CV%29_524538/e01jpg-1.jpg",
    "foto_hash": "d2c5e0084326",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "b4b1c48589c0",
    "magnific": {
@@ -10531,7 +10540,8 @@
     "recorte": "s7It7jXl8e",
     "generada": "Lw8IPTZswO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/524538.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/524538.jpg",
+   "baja": "2026-12-22"
   },
   "524540": {
    "titulo": "2021 Mercedes-Benz Clase A 180 d 85 kW (116 CV)",
@@ -14171,7 +14181,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/AMG_Clase%20A_Mercedes-AMG%20A%2045%20S%204MATIC%2B_524200/N354050_1.jpg",
    "foto_hash": "3d8720161955",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-05",
    "contenido": "54fadcf4d598",
    "magnific": {
@@ -14180,7 +14190,7 @@
     "generada": "0ew6XpsTfW"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/524200.jpg",
-   "baja": "2026-12-02"
+   "baja": "2026-12-22"
   },
   "487281": {
    "titulo": "2026 AMG Clase A Mercedes-AMG A 35 4MATIC",
@@ -14971,19 +14981,20 @@
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/526210.jpg"
   },
   "526706": {
-   "titulo": "2023 Mercedes-Benz CITAN Combi 110 CDI Tourer Base Largo 70 kW (95 CV)",
+   "titulo": "2023 Mercedes-Benz Industriales CITAN Combi 110 CDI Tourer Base Largo 70 kW (95 CV)",
    "concesion": "QUADIS Autolica - MB Motors",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CITAN_Combi%20110%20CDI%20Tourer%20Base%20Largo%2070%20kW%20%2895%20CV%29_526706/e01jpg-1.jpg",
-   "foto_hash": "2bfa40141a9b",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz%20Industriales_CITAN_Combi%20110%20CDI%20Tourer%20Base%20Largo%2070%20kW%20%2895%20CV%29_526706/e01jpg-1.jpg",
+   "foto_hash": "18114f92e7a8",
    "estado": "lista",
    "alta": "2026-11-28",
    "contenido": "cd15454fc79a",
    "magnific": {
-    "original": "gOaFP0cSXO",
-    "recorte": "ksBhU6k16B",
-    "generada": "fHWDxX5CDY"
+    "original": "Td35IwYVNR",
+    "recorte": "5jhZwOAKxe",
+    "generada": "UP5M283wny"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/526706.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526706.jpg",
+   "fondo": "madera"
   },
   "528419": {
    "titulo": "2022 Mercedes-Benz Clase V 220 d Avantgarde Largo 120 kW (163 CV)",
@@ -15628,7 +15639,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20TFSI%20quattro%20200%20kW%20%28272%20CV%20S%20Line_513880/1.jpg",
    "foto_hash": "1055693193ce",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "a6bf1e76268b",
    "magnific": {
@@ -15636,7 +15647,8 @@
     "recorte": "JNQ7M4wOq4",
     "generada": "ksBKnrp16B"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/513880.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/513880.jpg",
+   "baja": "2026-12-22"
   },
   "515009": {
    "titulo": "2026 Audi A6 TFSI quattro 200kW S tronic S Line",
@@ -15719,7 +15731,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_DBX_4.0%20V8%20707%20Auto_509763/WhatsAppImage2026-01-20at182821.jpeg",
    "foto_hash": "fafa83875369",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "2f240627529a",
    "magnific": {
@@ -15727,14 +15739,15 @@
     "recorte": "XmidrQTBfo",
     "generada": "XmidgbcBfo"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/509763.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/509763.jpg",
+   "baja": "2026-12-22"
   },
   "509788": {
    "titulo": "2026 Aston Martin Vanquish 5.2 V12 Volante Auto",
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_Vanquish_5.2%20V12%20Volante%20Auto_509788/WhatsAppImage2026-01-20at182955.jpeg",
    "foto_hash": "cc55053051ee",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "d8f6fecbd8b5",
    "magnific": {
@@ -15742,7 +15755,8 @@
     "recorte": "Syfgc2FUb8",
     "generada": "O6FJoVsynm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/509788.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/509788.jpg",
+   "baja": "2026-12-22"
   },
   "516214": {
    "titulo": "2026 Land Rover Defender 4.4 V8 635 Octa 110 Auto 4WD",
@@ -15795,7 +15809,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q8_Black%20limited%20TFSI%20quattro%20250kW%20tiptron_521698/1.jpg",
    "foto_hash": "402bbd97b688",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "2c8095917b0a",
    "magnific": {
@@ -15803,7 +15817,8 @@
     "recorte": "u5TEP0jQLD",
     "generada": "cp7WKxA0eP"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/521698.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/521698.jpg",
+   "baja": "2026-12-22"
   },
   "522230": {
    "titulo": "2026 Volkswagen Polo \"Más\" 1.0 TSI 70kW (95CV) DSG",
@@ -16200,7 +16215,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_DB12_4.0%20V8%20S%20Auto_522959/DB12-1749449.jpg",
    "foto_hash": "2aa928c6a4b3",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "a1866bb598b5",
    "magnific": {
@@ -16208,7 +16223,8 @@
     "recorte": "tCAIAOUmZJ",
     "generada": "nVSzOyGYQD"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522959.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522959.jpg",
+   "baja": "2026-12-22"
   },
   "522981": {
    "titulo": "2026 KIA Seltos 1.6 T-GDi 132kW (180CV) Drive 4x2",
@@ -16415,7 +16431,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_Vantage_4.0%20V8%20S%20Auto_524225/Vantage-1257225.jpg",
    "foto_hash": "dd47509cb61b",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "2c911a7ca790",
    "magnific": {
@@ -16423,7 +16439,8 @@
     "recorte": "cp7W7AM0eP",
     "generada": "gOalFY3SXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524225.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524225.jpg",
+   "baja": "2026-12-22"
   },
   "524370": {
    "titulo": "2026 Volkswagen Golf Style 1.5 eTSI 110kW (150CV)DSG",
@@ -16814,7 +16831,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_S%20line%20TFSI%20quattro%20150%20kW%20S%20tronic_524874/1.jpg",
    "foto_hash": "70f6a4b7136d",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "b239b550617e",
    "magnific": {
@@ -16822,7 +16839,8 @@
     "recorte": "rg815sextc",
     "generada": "jUtxjjNLD0"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524874.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524874.jpg",
+   "baja": "2026-12-22"
   },
   "524880": {
    "titulo": "2026 Audi Q3 S line TFSI quattro 150 kW S tronic",
@@ -16922,7 +16940,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_Vantage_4.0%20V8%20S%20Roadster%20Auto_525714/Vantage-1250619.jpg",
    "foto_hash": "bb0d8af23a28",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "e17e602db724",
    "magnific": {
@@ -16930,14 +16948,15 @@
     "recorte": "iG164c53uK",
     "generada": "nVSnWXDYQD"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525714.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525714.jpg",
+   "baja": "2026-12-22"
   },
   "525749": {
    "titulo": "2026 Aston Martin DB12 4.0 V8 S Auto",
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_DB12_4.0%20V8%20S%20Auto_525749/DB12-S-1800514.jpg",
    "foto_hash": "c5cdbca62438",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "8a9a5f05309b",
    "magnific": {
@@ -16945,7 +16964,8 @@
     "recorte": "TdO0YmkVNR",
     "generada": "gOagU3KSXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525749.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525749.jpg",
+   "baja": "2026-12-22"
   },
   "525901": {
    "titulo": "2026 Volkswagen T-Roc Style 1.5 eTSI 85kW (116CV) DSG",
@@ -17028,7 +17048,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Black%20line%20TFSI%20qua%20150kW%20S%20tr_525992/1.jpg",
    "foto_hash": "e841eee12aa8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "ccfe55b87065",
    "magnific": {
@@ -17036,7 +17056,8 @@
     "recorte": "3zri9o9REY",
     "generada": "9Z596vYNYZ"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525992.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525992.jpg",
+   "baja": "2026-12-22"
   },
   "526004": {
    "titulo": "2026 Audi A3 allstreet Genuine TFSI 110kW S tronic",
@@ -17134,7 +17155,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_Vanquish_5.2%20V12%20Volante%20Auto_526366/VANQUISH-6087927.jpg",
    "foto_hash": "2a642bfc276d",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "ce85f26d26dc",
    "magnific": {
@@ -17142,7 +17163,8 @@
     "recorte": "WDwYz4kcXe",
     "generada": "rg8rjQ1xtc"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526366.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526366.jpg",
+   "baja": "2026-12-22"
   },
   "526367": {
    "titulo": "2026 Volkswagen T-Roc Style 1.5 eTSI 85kW (116CV) DSG",
@@ -17164,7 +17186,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_TFSI%20110%20kW%20%28150%20CV%29%20Business_526374/1.jpg",
    "foto_hash": "a88ad9a44abb",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "c97211bf5318",
    "magnific": {
@@ -17172,7 +17194,8 @@
     "recorte": "Bh3Xec6oQR",
     "generada": "bxebKFh5Y2"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526374.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526374.jpg",
+   "baja": "2026-12-22"
   },
   "526392": {
    "titulo": "2026 Audi Q5 SQ5 TFSI 270kW (367cv) S tronic",
@@ -17195,7 +17218,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TFSI%20quattro%20150kW%20S%20tronic_526397/1.jpg",
    "foto_hash": "40dab70d4d37",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "1b5417c90dd1",
    "magnific": {
@@ -17203,7 +17226,8 @@
     "recorte": "p8ROz2Vehw",
     "generada": "1lheutKr4r"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526397.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526397.jpg",
+   "baja": "2026-12-22"
   },
   "526507": {
    "titulo": "2027 Citroën C3 Aircross Hybrid 145 ë-DCS6 MAX",
@@ -17604,7 +17628,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20TFSI%20quattro%20200%20kW%20%28272%20CV%20S%20Line_527426/1.jpg",
    "foto_hash": "930b0713d977",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "522c8e59ecef",
    "magnific": {
@@ -17612,7 +17636,8 @@
     "recorte": "1lheEElr4r",
     "generada": "gOQtKq4SXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527426.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527426.jpg",
+   "baja": "2026-12-22"
   },
   "527491": {
    "titulo": "2026 KIA XCeed 1.6 T-GDi Drive 110kW (150CV) DCT",
@@ -17850,7 +17875,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Black%20line%20TFSI%20110%20kW%20S%20tronic_527942/1.jpg",
    "foto_hash": "be4f67c934d6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "40514f6fa91c",
    "magnific": {
@@ -17858,14 +17883,15 @@
     "recorte": "vQnvxQLa47",
     "generada": "gOagzB1SXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527942.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527942.jpg",
+   "baja": "2026-12-22"
   },
   "527943": {
    "titulo": "2026 Audi Q3 Sportback Black line TFSI 110 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Black%20line%20TFSI%20110%20kW%20S%20tronic_527943/1.jpg",
    "foto_hash": "e10e152fac1b",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "12d730dd4d80",
    "magnific": {
@@ -17873,14 +17899,15 @@
     "recorte": "CqcCsJnEEy",
     "generada": "O6FOMx8ynm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527943.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527943.jpg",
+   "baja": "2026-12-22"
   },
   "527945": {
    "titulo": "2026 Audi Q3 Sportback S line TFSI quattro 150 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_S%20line%20TFSI%20quattro%20150%20kW%20S%20tronic_527945/1.jpg",
    "foto_hash": "68ca85c8941f",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "76e36ca63dc3",
    "magnific": {
@@ -17888,7 +17915,8 @@
     "recorte": "ksBkP2616B",
     "generada": "0eJ0Q2CTfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527945.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527945.jpg",
+   "baja": "2026-12-22"
   },
   "528028": {
    "titulo": "2026 KIA Seltos 1.6 T-GDi 132kW (180CV) Concept 4x2",
@@ -18893,7 +18921,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20TDI%20quattro%20220kW%20%28299cv%29%20S%20t_521717/1.jpg",
    "foto_hash": "412b7b0da727",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "9db928340dad",
    "magnific": {
@@ -18901,7 +18929,8 @@
     "recorte": "WDwWlXtcXe",
     "generada": "fHWfYO6CDY"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/521717.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/521717.jpg",
+   "baja": "2026-12-22"
   },
   "521948": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line TDI quattro 220kW (299cv) S t",
@@ -18970,7 +18999,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20TDI%20150%20kW%20%28204%20CV%29%20Black%20Line_523487/1.jpg",
    "foto_hash": "52b978273e7e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "5fea18cd871f",
    "magnific": {
@@ -18978,7 +19007,8 @@
     "recorte": "UPCUhA2wny",
     "generada": "fHWfc4iCDY"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523487.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523487.jpg",
+   "baja": "2026-12-22"
   },
   "523607": {
    "titulo": "2026 Audi A5 Avant TDI 150 kW (204 CV) Black Line",
@@ -19122,7 +19152,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TDI%20quattro%20220kW%20%28299cv%29%20S%20t_526393/1.jpg",
    "foto_hash": "f43d84225f8b",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "a9ceb1c31c03",
    "magnific": {
@@ -19130,14 +19160,15 @@
     "recorte": "w4Ewvlt7EI",
     "generada": "ksBkotl16B"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526393.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526393.jpg",
+   "baja": "2026-12-22"
   },
   "526395": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line TDI quattro 220kW (299cv) S t",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TDI%20quattro%20220kW%20%28299cv%29%20S%20t_526395/1.jpg",
    "foto_hash": "ace2aba694f6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "58b26b150f61",
    "magnific": {
@@ -19145,14 +19176,15 @@
     "recorte": "vQnv2tMa47",
     "generada": "8aZ82YUIrU"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526395.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526395.jpg",
+   "baja": "2026-12-22"
   },
   "526396": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line TDI quattro 220kW (299cv) S t",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TDI%20quattro%20220kW%20%28299cv%29%20S%20t_526396/1.jpg",
    "foto_hash": "ad3ce9788047",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "ab6ec5428e9e",
    "magnific": {
@@ -19160,7 +19192,8 @@
     "recorte": "jUtjTzOLD0",
     "generada": "lJvld2pgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526396.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526396.jpg",
+   "baja": "2026-12-22"
   },
   "526401": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line TDI quattro 220kW (299cv) S t",
@@ -19303,7 +19336,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20TDI%20quattro%20150kW%20S%20tronic_527399/1.jpg",
    "foto_hash": "7f9a8af4f48a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "689c54aec616",
    "magnific": {
@@ -19311,14 +19344,15 @@
     "recorte": "jUtjoyuLD0",
     "generada": "xSIxhK9jfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527399.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527399.jpg",
+   "baja": "2026-12-22"
   },
   "527407": {
    "titulo": "2026 Audi Q3 Black line TDI quattro 142 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20TDI%20quattro%20142%20kW%20S%20tronic_527407/1.jpg",
    "foto_hash": "b0d56d6de0c8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "cace797a119f",
    "magnific": {
@@ -19326,14 +19360,15 @@
     "recorte": "WDwWg8hcXe",
     "generada": "lJvlCLsgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527407.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527407.jpg",
+   "baja": "2026-12-22"
   },
   "527512": {
    "titulo": "2026 Audi A5 TDI 150 kW (204 CV) Quattro S Line",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_TDI%20150%20kW%20%28204%20CV%29%20Quattro%20S%20Line_527512/1.jpg",
    "foto_hash": "cc782a8d9925",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "c97c21eb80a5",
    "magnific": {
@@ -19341,14 +19376,15 @@
     "recorte": "N2jHSwM6D9",
     "generada": "lJuI55Zgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527512.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527512.jpg",
+   "baja": "2026-12-22"
   },
   "527515": {
    "titulo": "2026 Audi A3 Sportback Black line TFSI 110kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Black%20line%20TFSI%20110kW%20S%20tronic_527515/1.jpg",
    "foto_hash": "c6c9ff51f42c",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "e2c968b2e67b",
    "magnific": {
@@ -19356,7 +19392,8 @@
     "recorte": "s7E8qkol8e",
     "generada": "Do3Jzcwpcl"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527515.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527515.jpg",
+   "baja": "2026-12-22"
   },
   "527524": {
    "titulo": "2026 Audi Q5 Advanced TDI quattro 150kW S tronic",
@@ -19426,7 +19463,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Genuine%20edition%20TDI%20110kW%20S%20tr_527939/1.jpg",
    "foto_hash": "0bbf3845f647",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "55e4a1a2730d",
    "magnific": {
@@ -19434,7 +19471,8 @@
     "recorte": "aFYaGX0fSh",
     "generada": "MBPM6XgDCm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527939.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527939.jpg",
+   "baja": "2026-12-22"
   },
   "528348": {
    "titulo": "2026 BMW Serie 2 218d Active Tourer 110 kW (150 CV)",
@@ -20377,7 +20415,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_e-tron%20GT_S%20quattro_514301/1.jpg",
    "foto_hash": "b64292b420dd",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "44ee729b8506",
    "magnific": {
@@ -20385,7 +20423,8 @@
     "recorte": "JNQJsnuOq4",
     "generada": "s7hsxCNl8e"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/514301.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/514301.jpg",
+   "baja": "2026-12-22"
   },
   "516033": {
    "titulo": "2026 BYD Atto 2 Comfort",
@@ -20439,7 +20478,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_Launch%20Edition%20e-tron%20performance%20210kW_521719/1.jpg",
    "foto_hash": "abea561b9dfb",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "5dd2eeff1db2",
    "magnific": {
@@ -20447,7 +20486,8 @@
     "recorte": "eIZynV3dqL",
     "generada": "eIZyYDRdqL"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/521719.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/521719.jpg",
+   "baja": "2026-12-22"
   },
   "522127": {
    "titulo": "2026 Nissan Micra Standard Range 4x2 N-Connecta",
@@ -20546,7 +20586,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4_Launch%20Edition%20e-tron%20performance%20210%2C00%20kW_522703/1.jpg",
    "foto_hash": "838504d79279",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "5f46366a24f4",
    "magnific": {
@@ -20554,14 +20594,15 @@
     "recorte": "LwvQ1IQswO",
     "generada": "ov2Wdhu829"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522703.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522703.jpg",
+   "baja": "2026-12-22"
   },
   "522704": {
    "titulo": "2026 Audi Audi Q4 SUV Launch E Audi Q4 SUV Launch Edition e-tron performance 210,",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Audi%20Q4%20SUV%20Launch%20E_Audi%20Q4%20SUV%20Launch%20Edition%20e-tron%20performance%20210%2C_522704/1.jpg",
    "foto_hash": "c57a3766c571",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "99d5109927f3",
    "magnific": {
@@ -20569,7 +20610,8 @@
     "recorte": "rg8rTwfxtc",
     "generada": "WDwWJLjcXe"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522704.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522704.jpg",
+   "baja": "2026-12-22"
   },
   "522927": {
    "titulo": "2026 Audi Q4 E-Tron Advanced e-tron performance 210kW 84kWh",
@@ -20670,7 +20712,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20E-Tron_Black%20line%20e-tron%20quattro%20220kW%2082kWh_524872/1.jpg",
    "foto_hash": "4a3001a2c93c",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "14255ee2f30b",
    "magnific": {
@@ -20678,14 +20720,15 @@
     "recorte": "tCAtP5LmZJ",
     "generada": "WDwWJJ7cXe"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524872.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524872.jpg",
+   "baja": "2026-12-22"
   },
   "524875": {
    "titulo": "2026 Audi Q4 Sportback e-tron Black line e-tron perform 210kW 82kWh",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_Black%20line%20e-tron%20perform%20210kW%2082kWh_524875/1.jpg",
    "foto_hash": "7dceb4f88484",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "b60f9c1e5abc",
    "magnific": {
@@ -20693,7 +20736,8 @@
     "recorte": "N2jHS9o6D9",
     "generada": "rgvdFjQxtc"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524875.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524875.jpg",
+   "baja": "2026-12-22"
   },
   "525033": {
    "titulo": "2026 MG MGS6 EV Luxury",
@@ -20805,7 +20849,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_Advanced%20e-tron%20150kW%2063kWh_526375/1.jpg",
    "foto_hash": "dbdce95c4f07",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "859b2d89a8ff",
    "magnific": {
@@ -20813,14 +20857,15 @@
     "recorte": "KLXKQSTkqp",
     "generada": "JNFyyx6Oq4"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526375.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526375.jpg",
+   "baja": "2026-12-22"
   },
   "526376": {
    "titulo": "2026 Audi Q4 E-Tron Black line e-tron quattro 220kW 82kWh",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20E-Tron_Black%20line%20e-tron%20quattro%20220kW%2082kWh_526376/1.jpg",
    "foto_hash": "c7bb4e697ca8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "b7766a0fbf68",
    "magnific": {
@@ -20828,14 +20873,15 @@
     "recorte": "rg8rVShxtc",
     "generada": "VXyV42WMMU"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526376.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526376.jpg",
+   "baja": "2026-12-22"
   },
   "526377": {
    "titulo": "2026 Audi Q4 Sportback e-tron Black line e-tron perform 210kW 82kWh",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_Black%20line%20e-tron%20perform%20210kW%2082kWh_526377/1.jpg",
    "foto_hash": "8ba866dfa723",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "bd47f3745468",
    "magnific": {
@@ -20843,7 +20889,8 @@
     "recorte": "KLXKFrAkqp",
     "generada": "cpJTTZO0eP"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526377.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526377.jpg",
+   "baja": "2026-12-22"
   },
   "526780": {
    "titulo": "2026 BYD Atto 3 EVO Design RWD",
@@ -20970,7 +21017,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_S%20line%20e-tron%20quattro%20220kW%2082kWh_527406/1.jpg",
    "foto_hash": "1fd1733ef169",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "8c466c5b050f",
    "magnific": {
@@ -20978,7 +21025,8 @@
     "recorte": "YMUY4YVWeC",
     "generada": "ksBkCfU16B"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527406.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527406.jpg",
+   "baja": "2026-12-22"
   },
   "527513": {
    "titulo": "2026 Audi Q4 E-Tron S line e-tron performance 210kW 82kWh",
@@ -21001,7 +21049,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A2%20e-tron_Attraction%20launch%20ed%20e-tron%20125kW%2050kWh_527938/1.jpg",
    "foto_hash": "8f81f77ba5d4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "bec345304409",
    "magnific": {
@@ -21009,7 +21057,8 @@
     "recorte": "rg8rCjAxtc",
     "generada": "fHWfXBDCDY"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527938.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527938.jpg",
+   "baja": "2026-12-22"
   },
   "528022": {
    "titulo": "2026 Citroën ë-C3 ë-C3 Eléctrico Plus",
@@ -22519,8 +22568,8 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Drive_522979/5376267_1.jpg",
    "foto_hash": "a8689a393769",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "a6dc2a3786a0",
    "magnific": {
     "original": "Xm3orM4Bfo",
@@ -22941,7 +22990,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_HR-V_1.5%20i-MMD%20Advance%20Sport%204x2_524803/208455_01.jpg",
    "foto_hash": "844933110f51",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "a927ac43d424",
    "magnific": {
@@ -22949,7 +22998,8 @@
     "recorte": "8a2tlT0IrU",
     "generada": "MB4pr4xDCm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524803.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524803.jpg",
+   "baja": "2026-12-22"
   },
   "526409": {
    "titulo": "2026 Volkswagen Golf R-Line 1.5 Hybrid 125kW (170CV) Auto",
@@ -24821,7 +24871,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_527413/1.jpg",
    "foto_hash": "3b7c3868e85c",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "7778d7e87a1e",
    "magnific": {
@@ -24829,7 +24879,8 @@
     "recorte": "79QRUlXJAL",
     "generada": "MB4hetLDCm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527413.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527413.jpg",
+   "baja": "2026-12-22"
   },
   "527417": {
    "titulo": "2026 Audi Q5 S line e-hybrid quattro 220kW S tronic",
@@ -24883,7 +24934,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20e-hybrid%20quattro%20220kW%20Black%20Line_527510/1.jpg",
    "foto_hash": "b421b3b18469",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "25d8cd581fbb",
    "magnific": {
@@ -24891,7 +24942,8 @@
     "recorte": "SyCwnKVUb8",
     "generada": "Xm3ojt2Bfo"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527510.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527510.jpg",
+   "baja": "2026-12-22"
   },
   "527511": {
    "titulo": "2026 Audi A5 Avant e-hybrid quattro 220kW Black Line",
@@ -24914,7 +24966,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Black%20compet%20TFSI%20e%20200kW%20S%20tr_527519/1.jpg",
    "foto_hash": "64abcd58c676",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "663df6fd28c5",
    "magnific": {
@@ -24922,7 +24974,8 @@
     "recorte": "eI6apo5dqL",
     "generada": "ovZQtxz829"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527519.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527519.jpg",
+   "baja": "2026-12-22"
   },
   "527520": {
    "titulo": "2026 Audi A3 Sportback Black compet TFSI e 200kW S tr",
@@ -25007,7 +25060,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Black%20line%20e-hybrid%20200%20kW%20S%20tronic_527903/1.jpg",
    "foto_hash": "244025c5eed6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "c1a61e99d879",
    "magnific": {
@@ -25015,7 +25068,8 @@
     "recorte": "UPEiS3gwny",
     "generada": "9ZKYRtVNYZ"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527903.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527903.jpg",
+   "baja": "2026-12-22"
   },
   "527976": {
    "titulo": "2026 Audi Q3 Black line e-hybrid 200 kW",
@@ -25038,7 +25092,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Progressive%20e-hybrid%20200%20kW_527977/1.jpg",
    "foto_hash": "26d6485fee66",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "4f8dbbb6ca60",
    "magnific": {
@@ -25046,14 +25100,15 @@
     "recorte": "p8NvDR1ehw",
     "generada": "jUmPSTrLD0"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527977.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527977.jpg",
+   "baja": "2026-12-22"
   },
   "527980": {
    "titulo": "2026 Audi Q3 S line e-hybrid 200 kW",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_S%20line%20e-hybrid%20200%20kW_527980/1.jpg",
    "foto_hash": "365d2c885751",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "6720f5d38aec",
    "magnific": {
@@ -25061,7 +25116,8 @@
     "recorte": "79QOcsSJAL",
     "generada": "YMwcQowWeC"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527980.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527980.jpg",
+   "baja": "2026-12-22"
   },
   "527981": {
    "titulo": "2026 Audi Q3 Progressive e-hybrid 200 kW",
@@ -25159,7 +25215,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Black%20compet%20TFSI%20e%20200kW%20S%20tr_528403/1.jpg",
    "foto_hash": "67830b8dbae3",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "19ab8a2cf55e",
    "magnific": {
@@ -25167,7 +25223,8 @@
     "recorte": "tCGhjpqmZJ",
     "generada": "rgIjGUPxtc"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527520.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527520.jpg",
+   "baja": "2026-12-22"
   },
   "528428": {
    "titulo": "2026 Volkswagen Tiguan Tiguan Special Edition 1.5 TSI eHybrid 110 kW (150",
@@ -26304,7 +26361,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_DBX707_DBX707_495991/V13127_1.jpg",
    "foto_hash": "7ae70ea78335",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "905183324b25",
    "magnific": {
@@ -26312,7 +26369,8 @@
     "recorte": "ovZQbbS829",
     "generada": "TdytQjsVNR"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/495991.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/495991.jpg",
+   "baja": "2026-12-22"
   },
   "506006": {
    "titulo": "2025 KIA Ceed 1.0 T-GDI Drive 74 kW (100 CV)",
@@ -26501,7 +26559,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q2_Adrenalin%20Edition%2035%20TFSI%20110kW%20S%20tronic_524719/1.png",
    "foto_hash": "5a848865673a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "e664208e7dc0",
    "magnific": {
@@ -26509,7 +26567,8 @@
     "recorte": "nVUXIRPYQD",
     "generada": "Lwh4AHCswO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524719.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524719.jpg",
+   "baja": "2026-12-22"
   },
   "526501": {
    "titulo": "2025 Volkswagen T-Cross Life 1.0 TSI 85 kW (115 CV)",
@@ -27583,7 +27642,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20e-hybrid%20quattro%20220kW%20Advanced_522969/1.png",
    "foto_hash": "cc5712ff1089",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "fb9f50720364",
    "magnific": {
@@ -27591,7 +27650,8 @@
     "recorte": "vQYKNzVa47",
     "generada": "SyCiI4mUb8"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522969.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522969.jpg",
+   "baja": "2026-12-22"
   },
   "522975": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line e-hybrid quattro 220kW S tron",
@@ -28121,7 +28181,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.0%20T-GDi%20MHEV%20Drive%2074%20kW%20%28100%20CV%29_524492/3072ncl01jpg-1.jpg",
    "foto_hash": "80304b5b5a93",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "e23481466b60",
    "magnific": {
@@ -28129,7 +28189,8 @@
     "recorte": "ovZQfCU829",
     "generada": "JNF23UYOq4"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524492.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524492.jpg",
+   "baja": "2026-12-22"
   },
   "525311": {
    "titulo": "2026 KIA Stonic 1.0 T-GDi MHEV Drive 85 kW (115 CV)",
@@ -28213,7 +28274,7 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_XCeed_1.0%20MHEV%20Style%20Edition%2085%20kW%20%28115%20CV%29_526052/1369nly01jpg-1.jpg",
    "foto_hash": "d410b250c874",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-20",
    "contenido": "43fe8b280d39",
    "magnific": {
@@ -28222,7 +28283,7 @@
     "generada": "Lwh4OL7swO"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526052.jpg",
-   "baja": "2026-12-13"
+   "baja": "2026-12-22"
   },
   "526578": {
    "titulo": "2026 Volkswagen Tiguan R-Line 1.5 eTSI 110 kW (150 CV) DSG",
@@ -28614,7 +28675,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Aston%20Martin_DB12_Volante_504572/DB12-1688523.jpg",
    "foto_hash": "1b83971eff9a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "f0eb16164681",
    "magnific": {
@@ -28622,7 +28683,8 @@
     "recorte": "iGr00oL3uK",
     "generada": "Lwh4NR2swO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/504572.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/504572.jpg",
+   "baja": "2026-12-22"
   },
   "505423": {
    "titulo": "2021 Fiat Tipo 1.0 City Cross 74 kW (101 CV)",
@@ -29024,7 +29086,7 @@
    "concesion": "QUADIS Andreu",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Opel_Corsa_1.2%20T%20XHL%20GS%2074%20kW%20%28100%20CV%29_515793/e01jpg-1.jpg",
    "foto_hash": "04d8c99b0416",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "3e036d441fd2",
    "magnific": {
@@ -29032,7 +29094,8 @@
     "recorte": "79QZjHMJAL",
     "generada": "VXPmnpoMMU"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/515793.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/515793.jpg",
+   "baja": "2026-12-22"
   },
   "515901": {
    "titulo": "2025 KIA Ceed 1.0 T-GDi Style Edition 74 kW (100 CV)",
@@ -29159,14 +29222,15 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Ceed_1.0%20T-GDi%20Tech%2074%20kW%20%28100%20CV%29_509317/e01jpg-1.jpg",
    "foto_hash": "09d2d0704602",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "e338edab572e",
    "magnific": {
     "recorte": "VXPmnIaMMU",
     "generada": "KLBwHxDkqp"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/509317.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/509317.jpg",
+   "baja": "2026-12-22"
   },
   "515927": {
    "titulo": "2021 Skoda Kamiq 1.0 TSI Ambition DSG 81 kW (110 CV)",
@@ -29341,7 +29405,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Sportage_1.6%20T-GDi%20Concept%204X2%20110%20kW%20%28150%20CV%29_520366/e01jpg-1.jpg",
    "foto_hash": "73d83c4d080a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "74933d04d63e",
    "magnific": {
@@ -29349,7 +29413,8 @@
     "recorte": "bxdS6TP5Y2",
     "generada": "lJaNcD6gv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520366.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520366.jpg",
+   "baja": "2026-12-22"
   },
   "510585": {
    "titulo": "2023 Opel Crossland 1.2 GS 81 kW (110 CV)",
@@ -30026,7 +30091,7 @@
    "concesion": "QUADIS Gallery - Cars Gallery",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Ferrari_Purosangue_6.5%20V12%204WD_513124/5218NFT_01.jpg",
    "foto_hash": "fbf1018d4058",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "7fe7597b97e7",
    "magnific": {
@@ -30034,7 +30099,8 @@
     "recorte": "tCGqJB1mZJ",
     "generada": "0eOIrSpTfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/513124.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/513124.jpg",
+   "baja": "2026-12-22"
   },
   "521804": {
    "titulo": "2025 Audi A1 Sportback Adrenalin 30 TFSI 85kW S tron",
@@ -30649,8 +30715,8 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.2%20DPi%20Drive%2062%20kW%20%2884%20CV%29_523418/e01jpg-1.jpg",
    "foto_hash": "ca5f8dd3b622",
-   "estado": "baja",
-   "alta": "2026-12-12",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "9107e5fd42eb",
    "magnific": {
     "original": "WD7ojDFcXe",
@@ -31060,7 +31126,7 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Rio_1.2%20DPi%20Concept%2062%20kW%20%2884%20CV%29_523890/e01jpg-1.jpg",
    "foto_hash": "4da9d9f8b7ac",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-10",
    "contenido": "656fb49aa044",
    "magnific": {
@@ -31069,7 +31135,7 @@
     "generada": "aFWkMxbfSh"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523890.jpg",
-   "baja": "2026-12-03"
+   "baja": "2026-12-22"
   },
   "523891": {
    "titulo": "2022 KIA Sportage 1.6 T-GDi Drive 4x2 110 kW (150 CV)",
@@ -31522,7 +31588,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Polo_Life%201.0%20TSI%2070%20kW%20%2895%20CV%29_524343/e06jpg-1.jpg",
    "foto_hash": "75adb6f614c4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "5972d9fc3abd",
    "magnific": {
@@ -31530,7 +31596,8 @@
     "recorte": "4R5YEsy9Aa",
     "generada": "aFW1Al7fSh"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524343.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524343.jpg",
+   "baja": "2026-12-22"
   },
   "524344": {
    "titulo": "2025 Volkswagen T-Cross R-Line 1.0 TSI 85 kW (116 CV)",
@@ -31718,7 +31785,7 @@
    "concesion": "QUADIS Marzá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Cross_Advance%201.0%20TSI%2081%20kW%20%28110%20CV%29%20DSG_524716/e01jpg-1.jpg",
    "foto_hash": "f093402114a8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "1a882c692b93",
    "magnific": {
@@ -31726,7 +31793,8 @@
     "recorte": "SyCi5siUb8",
     "generada": "aFWkXgbfSh"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524716.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524716.jpg",
+   "baja": "2026-12-22"
   },
   "524718": {
    "titulo": "2022 Audi Q2 S line 35 TFSI 110 kW (150 CV) S tronic",
@@ -32886,7 +32954,7 @@
    "concesion": "QUADIS British",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Cross_1.0%20TSI%2070%20kW%20%2895%20CV%29_526556/e01jpg-1.jpg",
    "foto_hash": "a5821f1a97f2",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "855264d1d49d",
    "magnific": {
@@ -32894,14 +32962,15 @@
     "recorte": "ksoJUO616B",
     "generada": "YMwoXxqWeC"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526556.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526556.jpg",
+   "baja": "2026-12-22"
   },
   "526572": {
    "titulo": "2017 Toyota Aygo 1.0 70 x-clusiv 51 kW (69 CV)",
    "concesion": "QUADIS British",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Toyota_Aygo_1.0%2070%20x-clusiv%2051%20kW%20%2869%20CV%29_526572/e01jpg-1.jpg",
    "foto_hash": "83e0a82b3d71",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-18",
    "contenido": "b4d13b1990ce",
    "magnific": {
@@ -32910,7 +32979,7 @@
     "generada": "0eOt8SbTfW"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526572.jpg",
-   "baja": "2026-12-16"
+   "baja": "2026-12-22"
   },
   "526585": {
    "titulo": "2022 Audi A1 SPORTBACK Black line 35 TFSI 110 kW (150 CV) S tronic",
@@ -33053,8 +33122,8 @@
    "concesion": "QUADIS Marzá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_R-Line%201.5%20TSI%20110%20kW%20%28150%20CV%29%20DSG_527096/e01jpg-1.jpg",
    "foto_hash": "402420e9a751",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "05a5042e837d",
    "magnific": {
     "original": "Do9atOPpcl",
@@ -33069,7 +33138,7 @@
    "concesion": "QUADIS Andreu",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Hyundai_i20_1.0%20TGDI%20Klass%2074%20kW%20%28100%20CV%29_527302/e01jpg-1.jpg",
    "foto_hash": "76b1ca68f8b8",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "fe8ae053b106",
    "magnific": {
@@ -33077,7 +33146,8 @@
     "recorte": "lJa64c9gv9",
     "generada": "6A10WwriJO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527302.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527302.jpg",
+   "baja": "2026-12-22"
   },
   "527329": {
    "titulo": "2025 Hyundai i20 1.0 TGDI Klass 74 kW (100 CV)",
@@ -33562,7 +33632,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q2_Adrenalin%20Edition%2035%20TFSI%20110kW%20S%20tronic_528519/1.png",
    "foto_hash": "fe561d1416ab",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "43697f19acda",
    "magnific": {
@@ -33570,7 +33640,8 @@
     "recorte": "cpJteAR0eP",
     "generada": "6A1Tn97iJO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528519.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528519.jpg",
+   "baja": "2026-12-22"
   },
   "528520": {
    "titulo": "2025 Audi Q2 Adrenalin Edition 35 TFSI 110kW S tronic",
@@ -33593,7 +33664,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q2_Adrenalin%20Edition%2035%20TFSI%20110kW%20S%20tronic_528521/1.png",
    "foto_hash": "17d39bda4994",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "3eb6a97cd4b8",
    "magnific": {
@@ -33601,7 +33672,8 @@
     "recorte": "ksoOlbl16B",
     "generada": "Xm3QfIfBfo"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528521.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528521.jpg",
+   "baja": "2026-12-22"
   },
   "528524": {
    "titulo": "2025 KIA Ceed 1.0 T-GDI Drive 74 kW (100 CV)",
@@ -34216,8 +34288,8 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Tiguan_R-Line%201.5%20TSI%20110%20kW%20%28150%20CV%29%20DSG_529279/vw-tiguan-15-tsi-r-line-dsg-110-kw-1.png",
    "foto_hash": "b3ad18dea020",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "06743be5b737",
    "magnific": {
     "original": "mEzKEkThJQ",
@@ -34585,7 +34657,7 @@
    "concesion": "QUADIS Motorsol VW",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Caddy_Maxi%20Origin%202.0%20TDI%2090%20kW%20%28122%20CV%29%20DSG_513737/e06jpg-1.jpg",
    "foto_hash": "0335f8d74a59",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "7b934491ec3e",
    "magnific": {
@@ -34593,7 +34665,8 @@
     "recorte": "aFWrOJWfSh",
     "generada": "0eOm525TfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/513737.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/513737.jpg",
+   "baja": "2026-12-22"
   },
   "510179": {
    "titulo": "2025 CUPRA Formentor 2.0 TDI DSG 110 kW (150 CV)",
@@ -35456,7 +35529,7 @@
    "concesion": "QUADIS Leonauto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Citro%C3%ABn_Berlingo_BlueHDi%20100%20S%26S%20Plus%20Talla%20M%2075%20kW%20%28102%20CV%29_524081/e01jpg-1.jpg",
    "foto_hash": "186b7fc9ef5e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "329eb995846d",
    "magnific": {
@@ -35464,7 +35537,8 @@
     "recorte": "ksoO0aT16B",
     "generada": "yiqnaoHPW9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524081.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524081.jpg",
+   "baja": "2026-12-22"
   },
   "524100": {
    "titulo": "2022 Audi Q2 S line 30 TDI 85 kW (116 CV) S tronic",
@@ -36092,19 +36166,20 @@
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526518.jpg"
   },
   "526551": {
-   "titulo": "2022 Mercedes-Benz CITAN Combi 110 CDI Tourer Base Largo 70 kW (95 CV)",
+   "titulo": "2022 Mercedes-Benz Industriales CITAN Combi 110 CDI Tourer Base Largo 70 kW (95 CV)",
    "concesion": "QUADIS Autolica - Autolica Industriales",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CITAN_Combi%20110%20CDI%20Tourer%20Base%20Largo%2070%20kW%20%2895%20CV%29_526551/e01jpg-1.jpg",
-   "foto_hash": "182d7c2ef115",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz%20Industriales_CITAN_Combi%20110%20CDI%20Tourer%20Base%20Largo%2070%20kW%20%2895%20CV%29_526551/e01jpg-1.jpg",
+   "foto_hash": "19b080a6a14e",
    "estado": "lista",
    "alta": "2026-11-30",
    "contenido": "7c691b10f4a9",
    "magnific": {
-    "original": "BhRFGlioQR",
-    "recorte": "ksoOazr16B",
-    "generada": "lJaiqlzgv9"
+    "original": "9Zs8nbvNYZ",
+    "recorte": "dtzjEqSXSL",
+    "generada": "dtzjQyAXSL"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526551.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526551.jpg",
+   "fondo": "madera"
   },
   "526557": {
    "titulo": "2024 Audi Q3 Advanced 35 TDI 110 kW (150 CV)",
@@ -37237,7 +37312,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_e-Niro_Emotion%20%28Long%20Range%29%20150%20kW%20%28204%20CV%29_524012/e01jpg-1.jpg",
    "foto_hash": "88bc46bd6c53",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-11",
    "contenido": "70c9a02b1eae",
    "magnific": {
@@ -37246,7 +37321,7 @@
     "generada": "ovZHHm1829"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524012.jpg",
-   "baja": "2026-12-04"
+   "baja": "2026-12-22"
   },
   "524021": {
    "titulo": "2025 KIA EV3 Air Standard Range 150 kW (204 CV)",
@@ -38199,7 +38274,7 @@
    "concesion": "QUADIS Llansá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Lexus_UX_UX%20250h%20F%20Sport%20135%20kW%20%28184%20CV%29_520552/e01jpg-1.jpg",
    "foto_hash": "1f1db09e64ad",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "540f9910342e",
    "magnific": {
@@ -38207,7 +38282,8 @@
     "recorte": "EbTL3mSuuO",
     "generada": "rgIPVG4xtc"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520552.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520552.jpg",
+   "baja": "2026-12-22"
   },
   "520650": {
    "titulo": "2024 KIA Sportage 1.6 T-GDi HEV GT Line Auto 158 kW (215 CV)",
@@ -40019,7 +40095,7 @@
    "concesion": "QUADIS Landmotors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Land%20Rover_Range%20Rover%20Sport_3.0%20I6%20PHEV%20SE%20AWD%20Auto%20338%20kW%20%28460%20CV%29_500811/e01jpg-1.jpg",
    "foto_hash": "0d776067a3e4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "f6c2157ead3f",
    "magnific": {
@@ -40027,7 +40103,8 @@
     "recorte": "jUmNmp0LD0",
     "generada": "SyCZuVQUb8"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/500811.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/500811.jpg",
+   "baja": "2026-12-22"
   },
   "504730": {
    "titulo": "2024 Jeep Grand Cherokee 2.0 PHEV Summit Reserve 4xe 280 kW (381 CV)",
@@ -40490,7 +40567,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20PHEV%20Drive%20104%20kW%20%28141%20CV%29_522142/e01jpg-1.jpg",
    "foto_hash": "3ef609154cdf",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "f521e64fc2a9",
    "magnific": {
@@ -40498,7 +40575,8 @@
     "recorte": "1l8PgnSr4r",
     "generada": "Do9CmTDpcl"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522142.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522142.jpg",
+   "baja": "2026-12-22"
   },
   "522175": {
    "titulo": "2026 BYD Seal U DM-i Comfort 160 kW (218 CV)",
@@ -43084,8 +43162,8 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Ceed_1.5%20MHEV%20Drive%20DCT%20103%20kW%20%28140%20CV%29_515905/e01jpg-1.jpg",
    "foto_hash": "d42980df6591",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-22",
    "contenido": "9b1ed51084ed",
    "magnific": {
     "original": "lJaRNDZgv9",
@@ -43308,19 +43386,20 @@
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520671.jpg"
   },
   "520680": {
-   "titulo": "2026 Volkswagen T-Roc ``Más`` 1.5 eTSI 110 kW (150 CV) DSG",
+   "titulo": "2026 Volkswagen T-Roc \"Más\" 1.5 eTSI 110 kW (150 CV) DSG",
    "concesion": "QUADIS Motorsol VW",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%60%60M%C3%A1s%60%60%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_520680/volkswagen-t-roc-1.png",
-   "foto_hash": "99f248ad45dc",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%22M%C3%A1s%22%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_520680/volkswagen-t-roc-1.png",
+   "foto_hash": "1842a75fdffa",
    "estado": "lista",
    "alta": "2026-11-30",
    "contenido": "f4a9187a6397",
    "magnific": {
-    "original": "3zxDxQ5REY",
-    "recorte": "9ZK0kXFNYZ",
-    "generada": "tCGKYbjmZJ"
+    "original": "iGSmcxV3uK",
+    "recorte": "SybV3nRUb8",
+    "generada": "w4KDACg7EI"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520680.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520680.jpg",
+   "fondo": "madera"
   },
   "520696": {
    "titulo": "2025 Fiat 600 1.2 MHEV 74 kW (100 CV) DDCT",
@@ -43464,7 +43543,7 @@
    "concesion": "QUADIS Llansá",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Nissan_Qashqai_DIG-T%20140%20mHEV%20Tekna%204x2%20103%20kW%20%28140%20CV%29_520880/e01jpg-1.jpg",
    "foto_hash": "dbdd976c4b4b",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "4b92585c5da2",
    "magnific": {
@@ -43472,7 +43551,8 @@
     "recorte": "s7viQGul8e",
     "generada": "w4uAKJu7EI"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520880.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/520880.jpg",
+   "baja": "2026-12-22"
   },
   "520904": {
    "titulo": "2026 Volkswagen T-Roc R-Line 1.5 eTSI 110 kW (150 CV) DSG",
@@ -43719,10 +43799,10 @@
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522108.jpg"
   },
   "522119": {
-   "titulo": "2026 Volkswagen T-Roc ``Más`` 1.5 eTSI 110 kW (150 CV) DSG",
+   "titulo": "2026 Volkswagen T-Roc \"Más\" 1.5 eTSI 110 kW (150 CV) DSG",
    "concesion": "QUADIS Motorsol VW",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%60%60M%C3%A1s%60%60%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_522119/volkswagen-t-roc-1.png",
-   "foto_hash": "ac7dcf9041c2",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%22M%C3%A1s%22%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_522119/volkswagen-t-roc-1.png",
+   "foto_hash": "7050da75eda5",
    "estado": "lista",
    "alta": "2026-11-30",
    "contenido": "6099b08c35be",
@@ -43731,7 +43811,8 @@
     "recorte": "SyC2Dr8Ub8",
     "generada": "9ZKThEiNYZ"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522119.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522119.jpg",
+   "fondo": "madera"
   },
   "522139": {
    "titulo": "2022 Hyundai i30 1.0 TGDI 48V Klass 88 kW (120 CV)",
@@ -43754,7 +43835,7 @@
    "concesion": "QUADIS Andreu",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Fiat_600_1.2%20MHEV%20La%20prima%20DDCT%2074%20kW%20%28100%20CV%29_522176/e01jpg-1.jpg",
    "foto_hash": "8485b1ea13a6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "6f30fc49d47f",
    "magnific": {
@@ -43762,7 +43843,8 @@
     "recorte": "Lwh6koLswO",
     "generada": "SyCZsKLUb8"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522176.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522176.jpg",
+   "baja": "2026-12-22"
   },
   "522178": {
    "titulo": "2024 Fiat 600 1.2 MHEV La prima DDCT 74 kW (100 CV)",
@@ -48698,7 +48780,7 @@
    "concesion": "QUADIS Autolica - Autolica Industriales",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20V_220%20d%20Avantgarde%20Largo%20120%20kW%20%28163%20CV%29_529424/e01jpg-1.jpg",
    "foto_hash": "7d3ea1428c0d",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-02",
    "contenido": "ab0596b95ed6",
    "magnific": {
@@ -48706,7 +48788,8 @@
     "recorte": "6A1KK03iJO",
     "generada": "cpJw4hc0eP"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529424.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529424.jpg",
+   "baja": "2026-12-22"
   },
   "528814": {
    "titulo": "2026 BYD Seal Design RWD 230 kW (313 CV)",
@@ -48744,7 +48827,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Dolphin%20Surf_Comfort%20115%20kW%20%28156%20CV%29_529434/byd-dolphin-surf-1.jpg",
    "foto_hash": "364c686ae739",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-02",
    "contenido": "be16aabf2180",
    "magnific": {
@@ -48752,7 +48835,8 @@
     "recorte": "ksoXEwS16B",
     "generada": "w4uCxHq7EI"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529434.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529434.jpg",
+   "baja": "2026-12-22"
   },
   "529054": {
    "titulo": "2022 KIA Niro 1.6 GDi HEV Drive 104 kW (141 CV)",
@@ -49109,7 +49193,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sedan%20Business%20TDI%20110kW%20S%20tronic_529465/01-WAUZZZGY7VA038420-3dxfront34.jpg",
    "foto_hash": "728e90e57ed5",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "383d87ec05e3",
    "magnific": {
@@ -49117,14 +49201,15 @@
     "recorte": "CqTqCBPEEy",
     "generada": "s7aJwssl8e"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529465.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529465.jpg",
+   "baja": "2026-12-22"
   },
   "529462": {
    "titulo": "2026 Audi Q4 Sportback e-tron Advanced e-tron performance 210kW 82kWh",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_Advanced%20e-tron%20performance%20210kW%2082kWh_529462/WAUZZZFZ0VP039500-3dxfront34.jpg",
    "foto_hash": "e9e8dcc861fd",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "a7d431966ada",
    "magnific": {
@@ -49132,7 +49217,8 @@
     "recorte": "s7E8bhzl8e",
     "generada": "5jIMEgQKxe"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529462.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529462.jpg",
+   "baja": "2026-12-22"
   },
   "529443": {
    "titulo": "2026 AMG Clase GLE Coupé Mercedes-AMG GLE 53 Hybrid 4MATIC+",
@@ -49170,7 +49256,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Advanced%20e-hybrid%20200%20kW_529466/01-WAUZZZFJ6V1037425-3dxfront34.jpg",
    "foto_hash": "2d1c74ac6e45",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "099df6fa09b7",
    "magnific": {
@@ -49178,14 +49264,15 @@
     "recorte": "s7aJguil8e",
     "generada": "TdPXBoCVNR"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529466.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529466.jpg",
+   "baja": "2026-12-22"
   },
   "529467": {
    "titulo": "2026 Audi Q3 Advanced e-hybrid 200 kW",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Advanced%20e-hybrid%20200%20kW_529467/01-WAUZZZFJ8V1035577-3dxfront34.jpg",
    "foto_hash": "24e7e79e1930",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "723ba91422e3",
    "magnific": {
@@ -49193,14 +49280,15 @@
     "recorte": "1lIgxfcr4r",
     "generada": "BhZvauDoQR"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529467.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529467.jpg",
+   "baja": "2026-12-22"
   },
   "529468": {
    "titulo": "2026 Audi Q3 Sportback Business e-hybrid 200 kW",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Business%20e-hybrid%20200%20kW_529468/01-WAUZZZFJ1V1041589-3dxfront34.jpg",
    "foto_hash": "fffe9ba4e8b0",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "4b9b38a36a0f",
    "magnific": {
@@ -49208,14 +49296,15 @@
     "recorte": "8aAftT5IrU",
     "generada": "XmRhvHHBfo"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529468.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529468.jpg",
+   "baja": "2026-12-22"
   },
   "529469": {
    "titulo": "2026 Audi Q3 Sportback Advanced e-hybrid 200 kW",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Advanced%20e-hybrid%20200%20kW_529469/01-WAUZZZFJXV1035516-3dxfront34.jpg",
    "foto_hash": "6b2f549ce12e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "0f1298cc4214",
    "magnific": {
@@ -49223,14 +49312,15 @@
     "recorte": "KLos1EJkqp",
     "generada": "gOCyPGxSXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529469.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529469.jpg",
+   "baja": "2026-12-22"
   },
   "529470": {
    "titulo": "2026 Audi Q5 SPORTBACK S line e-hybrid quattro 220kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_S%20line%20e-hybrid%20quattro%20220kW%20S%20tronic_529470/01-WAUZZZGUXV2014684-3dxfront34.jpg",
    "foto_hash": "bd15c8dd6cd5",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "ce67e45ddd50",
    "magnific": {
@@ -49238,7 +49328,8 @@
     "recorte": "1lIgxH0r4r",
     "generada": "EbV5KJCuuO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529470.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529470.jpg",
+   "baja": "2026-12-22"
   },
   "529432": {
    "titulo": "2026 Mercedes-Benz Clase C C 400 4MATIC eléctrico",
@@ -49320,7 +49411,7 @@
    "concesion": "QUADIS Leonauto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Opel_Crossland_1.2%20GS%20Line%2096%20kW%20%28130%20CV%29_529027/e01jpg-1.jpg",
    "foto_hash": "6a34d2dc0df4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-03",
    "contenido": "2733eb47c10a",
    "magnific": {
@@ -49328,7 +49419,8 @@
     "recorte": "ks8lxgi16B",
     "generada": "tCzEunxmZJ"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529027.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529027.jpg",
+   "baja": "2026-12-22"
   },
   "529444": {
    "titulo": "2025 Volkswagen T-Roc ``Más`` 1.5 TSI 110 kW (150 CV) DSG",
@@ -49529,19 +49621,20 @@
    "baja": "2026-12-04"
   },
   "522110": {
-   "titulo": "2026 Volkswagen T-Roc ``Más`` 1.5 eTSI 110 kW (150 CV) DSG",
+   "titulo": "2026 Volkswagen T-Roc \"Más\" 1.5 eTSI 110 kW (150 CV) DSG",
    "concesion": "QUADIS Motorsol VW",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%60%60M%C3%A1s%60%60%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_522110/volkswagen-t-roc-1.png",
-   "foto_hash": "47ddc891a720",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Roc_%22M%C3%A1s%22%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_522110/volkswagen-t-roc-1.png",
+   "foto_hash": "02afb1454ea8",
    "estado": "lista",
    "alta": "2026-12-03",
    "contenido": "636298a7ac45",
    "magnific": {
-    "original": "mEnu5rihJQ",
-    "recorte": "ov2aFnp829",
-    "generada": "eIitEy7dqL"
+    "original": "BhYsEANoQR",
+    "recorte": "ksaAJiD16B",
+    "generada": "gOqTREVSXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522110.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522110.jpg",
+   "fondo": "madera"
   },
   "529448": {
    "titulo": "2025 Fiat Tipo 1.5 Hybrid DCT 96 kW (130 CV)",
@@ -49594,7 +49687,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20TFSI%20quattro%20150%20kW%20S%20tronic_529476/01-WAUZZZFJ3V1039908-3dxfront34.jpg",
    "foto_hash": "e144906beea0",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "41a4ac5cd5ba",
    "magnific": {
@@ -49602,14 +49695,15 @@
     "recorte": "N21fY2A6D9",
     "generada": "ov2JQlB829"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529476.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529476.jpg",
+   "baja": "2026-12-22"
   },
   "529477": {
    "titulo": "2026 Audi Q3 Black line edition TFSI 110 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20TFSI%20110%20kW%20S%20tronic_529477/01-WAUZZZFJ4V1030702-3dxfront34.jpg",
    "foto_hash": "7686a7b47e8e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "40c4abb20eab",
    "magnific": {
@@ -49617,14 +49711,15 @@
     "recorte": "SyEXNL9Ub8",
     "generada": "XmRwEaSBfo"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529477.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529477.jpg",
+   "baja": "2026-12-22"
   },
   "529478": {
    "titulo": "2026 Audi Q3 Black line edition TFSI 110 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20TFSI%20110%20kW%20S%20tronic_529478/01-WAUZZZFJ5V1035598-3dxfront34.jpg",
    "foto_hash": "79c8e3dd9bbb",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "babf90c195ed",
    "magnific": {
@@ -49632,14 +49727,15 @@
     "recorte": "O6qt2iXynm",
     "generada": "rgtTO0Nxtc"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529478.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529478.jpg",
+   "baja": "2026-12-22"
   },
   "529479": {
    "titulo": "2026 Audi Q3 Black line edition TFSI 110 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20TFSI%20110%20kW%20S%20tronic_529479/01-WAUZZZFJ5V1036721-3dxfront34.jpg",
    "foto_hash": "feab62e9bd4a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "0e15d1746e7e",
    "magnific": {
@@ -49647,14 +49743,15 @@
     "recorte": "gOCd9smSXO",
     "generada": "xSmVyPMjfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529479.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529479.jpg",
+   "baja": "2026-12-22"
   },
   "529480": {
    "titulo": "2026 Audi Q3 Sportback Black line edition TFSI 110 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3%20Sportback_Black%20line%20edition%20TFSI%20110%20kW%20S%20tronic_529480/01-WAUZZZFJ4V1035205-3dxfront34.jpg",
    "foto_hash": "3a4f23e9f34f",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "279544c667f7",
    "magnific": {
@@ -49662,7 +49759,8 @@
     "recorte": "iGxEcnw3uK",
     "generada": "lJfeNdBgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529480.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529480.jpg",
+   "baja": "2026-12-22"
   },
   "529493": {
    "titulo": "2026 Volkswagen Tiguan Style 1.5 eTSI 110kW (150CV) DSG",
@@ -49699,7 +49797,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20TFSI%20quattro%20200%20kW%20%28272%20CV%20S%20Line_529608/01-WAUZZZFU8TN002711-3dxfront34.jpg",
    "foto_hash": "b0f4c6c93e29",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "9a27cb46e45a",
    "magnific": {
@@ -49707,7 +49805,8 @@
     "recorte": "jUfBHg7LD0",
     "generada": "0e9S2eLTfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529608.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529608.jpg",
+   "baja": "2026-12-22"
   },
   "529712": {
    "titulo": "2026 Skoda Fabia 1.0 TSI 70KW (95CV) Go (sólo particular)",
@@ -49804,7 +49903,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sedan%20Black%20line%20TDI%20110kW%20S%20tronic_529471/01-WAUZZZGY4VA034342-3dxfront34.jpg",
    "foto_hash": "0bc0f793a453",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "10c4826a92a4",
    "magnific": {
@@ -49812,14 +49911,15 @@
     "recorte": "jUhMylBLD0",
     "generada": "CqT3rU5EEy"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529471.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529471.jpg",
+   "baja": "2026-12-22"
   },
   "529474": {
    "titulo": "2026 Audi Q3 Black line edition TDI 110 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20TDI%20110%20kW%20S%20tronic_529474/01-WAUZZZFJ5V1030210-3dxfront34.jpg",
    "foto_hash": "a01c82aa84cf",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "d9a7dd172ca0",
    "magnific": {
@@ -49827,14 +49927,15 @@
     "recorte": "EbVRrUSuuO",
     "generada": "SyEXiuxUb8"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529474.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529474.jpg",
+   "baja": "2026-12-22"
   },
   "529475": {
    "titulo": "2026 Audi Q3 Black line edition TDI 110 kW S tronic",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20TDI%20110%20kW%20S%20tronic_529475/01-WAUZZZFJ5V1038355-3dxfront34.jpg",
    "foto_hash": "a628e7c50a1e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "0667cc8c9419",
    "magnific": {
@@ -49842,14 +49943,15 @@
     "recorte": "iGxEcAg3uK",
     "generada": "N21fWBB6D9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529475.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529475.jpg",
+   "baja": "2026-12-22"
   },
   "529486": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line TDI quattro 220kW (299cv) S t",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TDI%20quattro%20220kW%20%28299cv%29%20S%20t_529486/01-WAUZZZGU9T2072119-3dxfront34.jpg",
    "foto_hash": "a1234b580aee",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "dd2b30191ffb",
    "magnific": {
@@ -49857,7 +49959,8 @@
     "recorte": "gOCdNzsSXO",
     "generada": "xSmVyCUjfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529486.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529486.jpg",
+   "baja": "2026-12-22"
   },
   "529487": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line TDI quattro 220kW (299cv) S t",
@@ -49880,7 +49983,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TDI%20quattro%20150kW%20%28204cv%29%20S%20t_529488/01-WAUZZZGU6T2093042-3dxfront34.jpg",
    "foto_hash": "dad668aed337",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "61860b073681",
    "magnific": {
@@ -49888,14 +49991,15 @@
     "recorte": "lJfe9nIgv9",
     "generada": "yibmGLbPW9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529488.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529488.jpg",
+   "baja": "2026-12-22"
   },
   "529490": {
    "titulo": "2026 Audi Q7 Advanced TDI quattro 180kW (245CV) tiptr",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q7_Advanced%20TDI%20quattro%20180kW%20%28245CV%29%20tiptr_529490/01-WAUZZZG88VD019146-3dxfront34.jpg",
    "foto_hash": "99aa9bd8077d",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "b1f3eb3b81bc",
    "magnific": {
@@ -49903,7 +50007,8 @@
     "recorte": "4RKvzXW9Aa",
     "generada": "tCzPqeTmZJ"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529490.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529490.jpg",
+   "baja": "2026-12-22"
   },
   "529495": {
    "titulo": "2026 Volkswagen Tiguan Style 2.0 TDI 110kW (150CV) DSG",
@@ -49925,7 +50030,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q6%20e-tron_Black%20Line%20Quattro_529492/01-WAUZZZGF6VA030694-3dxfront34.jpg",
    "foto_hash": "ca6036b5f71f",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "c31057038392",
    "magnific": {
@@ -49933,7 +50038,8 @@
     "recorte": "gOCdNTcSXO",
     "generada": "jUhMPkTLD0"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529492.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529492.jpg",
+   "baja": "2026-12-22"
   },
   "529511": {
    "titulo": "2026 Nissan Micra Standard Range 4x2 N-Connecta",
@@ -50045,7 +50151,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Black%20compet%20TFSI%20e%20200kW%20S%20tr_529472/01-WAUZZZGY2VA029673-3dxfront34.jpg",
    "foto_hash": "2f95d24d01b6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "fbeabe8fbe97",
    "magnific": {
@@ -50053,14 +50159,15 @@
     "recorte": "79F8GtiJAL",
     "generada": "P35hcL042C"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529472.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529472.jpg",
+   "baja": "2026-12-22"
   },
   "529473": {
    "titulo": "2026 Audi A3 Sportback Black compet TFSI e 200kW S tr",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A3_Sportback%20Black%20compet%20TFSI%20e%20200kW%20S%20tr_529473/01-WAUZZZGY0VA029784-3dxfront34.jpg",
    "foto_hash": "fcb6cede3dd7",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "46e8983f00eb",
    "magnific": {
@@ -50068,14 +50175,15 @@
     "recorte": "xSmV4X0jfW",
     "generada": "w4QoA1W7EI"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529473.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529473.jpg",
+   "baja": "2026-12-22"
   },
   "529481": {
    "titulo": "2026 Audi Q5 Black line e-hybrid quattro 220kW S tr",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_529481/01-WAUZZZGU8V2021939-3dxfront34.jpg",
    "foto_hash": "1bfd2d464197",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "c55da849f352",
    "magnific": {
@@ -50083,14 +50191,15 @@
     "recorte": "p86gCPKehw",
     "generada": "O6qtn7zynm"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529481.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529481.jpg",
+   "baja": "2026-12-22"
   },
   "529482": {
    "titulo": "2026 Audi Q5 Black line e-hybrid quattro 220kW S tr",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_529482/01-WAUZZZGU0V2022082-3dxfront34.jpg",
    "foto_hash": "6324ca848c27",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "72ace3163532",
    "magnific": {
@@ -50098,7 +50207,8 @@
     "recorte": "nVwK8ryYQD",
     "generada": "1lI04Qmr4r"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529482.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529482.jpg",
+   "baja": "2026-12-22"
   },
   "529483": {
    "titulo": "2026 Audi Q5 Black line e-hybrid quattro 220kW S tr",
@@ -50121,7 +50231,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tron_529484/01-WAUZZZGU2V2004120-3dxfront34.jpg",
    "foto_hash": "ebaf70d59f9e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "9cb519877cf2",
    "magnific": {
@@ -50129,14 +50239,15 @@
     "recorte": "gOCdRIeSXO",
     "generada": "iGxEDPQ3uK"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529484.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529484.jpg",
+   "baja": "2026-12-22"
   },
   "529485": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line e-hybrid quattro 220kW S tron",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tron_529485/01-WAUZZZGU0V2013883-3dxfront34.jpg",
    "foto_hash": "0589f3a4e1fb",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "6991bb96ff3a",
    "magnific": {
@@ -50144,14 +50255,15 @@
     "recorte": "6ArCT1liJO",
     "generada": "lJfeR7Rgv9"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529485.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529485.jpg",
+   "baja": "2026-12-22"
   },
   "529489": {
    "titulo": "2026 Audi Q3 Black line edition e-hybrid 200 kW",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20e-hybrid%20200%20kW_529489/01-WAUZZZFJ6V1039613-3dxfront34.jpg",
    "foto_hash": "6c2335705540",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "fd99153e3f9c",
    "magnific": {
@@ -50159,14 +50271,15 @@
     "recorte": "KLoWJ84kqp",
     "generada": "xSmVNwGjfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529489.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529489.jpg",
+   "baja": "2026-12-22"
   },
   "529491": {
    "titulo": "2026 Audi Q5 Black line e-hybrid quattro 220kW S tr",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_529491/01-WAUZZZGU2V2001041-3dxfront34.jpg",
    "foto_hash": "6d4be19a773c",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "8981036604d9",
    "magnific": {
@@ -50174,14 +50287,15 @@
     "recorte": "0eyxm46TfW",
     "generada": "TdPjaISVNR"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529491.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529491.jpg",
+   "baja": "2026-12-22"
   },
   "529607": {
    "titulo": "2026 Audi Q3 Black line edition e-hybrid 200 kW",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20e-hybrid%20200%20kW_529607/01-WAUZZZFJ0V1021852-3dxfront34.jpg",
    "foto_hash": "611042a891b5",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "cb246e4cddc3",
    "magnific": {
@@ -50189,7 +50303,8 @@
     "recorte": "lJfeiqSgv9",
     "generada": "1lI04Pxr4r"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529607.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529607.jpg",
+   "baja": "2026-12-22"
   },
   "529718": {
    "titulo": "2026 Audi Q3 Sportback Black line e-hybrid 200 kW S tronic",
@@ -50424,7 +50539,7 @@
    "concesion": "QUADIS Autolica - Autolica Tarragona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20A_200%20d%20Sed%C3%A1n%20110%20kW%20%28150%20CV%29_525759/e01jpg-1.jpg",
    "foto_hash": "2103f7d6aca1",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-04",
    "contenido": "b618753d6f0b",
    "magnific": {
@@ -50432,7 +50547,8 @@
     "recorte": "gOCdAG9SXO",
     "generada": "gOCdGVLSXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525759.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525759.jpg",
+   "baja": "2026-12-22"
   },
   "526220": {
    "titulo": "2026 Mercedes-Benz Clase A 200 d 110 kW (150 CV)",
@@ -51007,7 +51123,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_Advanced%20e-tron%20150kW%2063kWh_523429/1.jpg",
    "foto_hash": "7e3984c66690",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-05",
    "contenido": "e25c3fad919b",
    "magnific": {
@@ -51015,7 +51131,8 @@
     "recorte": "cpO6z7Q0eP",
     "generada": "s7aFxJzl8e"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523429.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523429.jpg",
+   "baja": "2026-12-22"
   },
   "529734": {
    "titulo": "2026 Audi A2 e-tron Attraction e-tron 125kW 50kW",
@@ -53083,32 +53200,34 @@
   "528869": {
    "titulo": "2025 KIA Picanto 1.0 GDi Business 50 kW (68 CV)",
    "concesion": "QUADIS ARmotors - AR Motors",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Picanto_1.0%20GDi%20Business%2050%20kW%20%2868%20CV%29_528869/7654ngx01jpg-1.jpg",
-   "foto_hash": "86120f3a2c26",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Picanto_1.0%20GDi%20Business%2050%20kW%20%2868%20CV%29_528869/e01jpg-1.jpg",
+   "foto_hash": "c9b7d0433bd6",
    "estado": "lista",
    "alta": "2026-12-11",
-   "contenido": "b19ef01f1feb",
+   "contenido": "7da6e1043660",
    "magnific": {
-    "original": "tCYep2KmZJ",
-    "recorte": "6AjJOpRiJO",
-    "generada": "Lwf5kbwswO"
+    "original": "jUuYyE3LD0",
+    "recorte": "6Agt0opiJO",
+    "generada": "cp6qm970eP"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528869.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528869.jpg",
+   "fondo": "madera"
   },
   "528870": {
    "titulo": "2025 KIA Picanto 1.0 GDi Business 50 kW (68 CV)",
    "concesion": "QUADIS ARmotors - AR Motors",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Picanto_1.0%20GDi%20Business%2050%20kW%20%2868%20CV%29_528870/7654ngx01jpg-1.jpg",
-   "foto_hash": "49edcb953bea",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Picanto_1.0%20GDi%20Business%2050%20kW%20%2868%20CV%29_528870/e01jpg-1.jpg",
+   "foto_hash": "51a5ea72cc4d",
    "estado": "lista",
    "alta": "2026-12-11",
-   "contenido": "b19ef01f1feb",
+   "contenido": "1f700cf02114",
    "magnific": {
-    "original": "tCYep2KmZJ",
-    "recorte": "6AjJOpRiJO",
-    "generada": "Lwf5kbwswO"
+    "original": "UP5MiKowny",
+    "recorte": "LwQW9nuswO",
+    "generada": "ovWlq0E829"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528869.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528870.jpg",
+   "fondo": "madera"
   },
   "529035": {
    "titulo": "2025 KIA Picanto 1.0 GDi Business 50 kW (68 CV)",
@@ -53864,7 +53983,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A6%20Avant%20e-hybrid_Black%20line%20quattro%20220%20kW%20%28299%20CV%29%20S%20tronic_530075/e01jpg-1.jpg",
    "foto_hash": "42f6fe3942f6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-15",
    "contenido": "22407759bd23",
    "magnific": {
@@ -53873,7 +53992,8 @@
     "generada": "5jtrllxKxe"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530075.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-22"
   },
   "530076": {
    "titulo": "2026 Audi Q3 SUV e-hybrid S line 200 kW (272 CV)",
@@ -54333,7 +54453,7 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20Line%20TDI%20Quattro%20150%20kW%20%28204%20CV%29%20S%20tronic_530073/e01jpg-1.jpg",
    "foto_hash": "fed3a1fc7e89",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-15",
    "contenido": "284f4a1b7f07",
    "magnific": {
@@ -54342,7 +54462,8 @@
     "generada": "s7uU4L9l8e"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530073.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-22"
   },
   "530111": {
    "titulo": "2026 KIA Stonic 1.0 T-GDi 85kW (115CV) MHEV Concept",
@@ -54829,15 +54950,15 @@
   "530032": {
    "titulo": "2026 KIA Stonic 1.0 T-GDi MHEV Concept 85 kW (115 CV)",
    "concesion": "QUADIS ARmotors - AR Motors",
-   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.0%20T-GDi%20MHEV%20Concept%2085%20kW%20%28115%20CV%29_530032/4230-0jpg-1.jpg",
-   "foto_hash": "388eda7e1f17",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.0%20T-GDi%20MHEV%20Concept%2085%20kW%20%28115%20CV%29_530032/e01jpg-1.jpg",
+   "foto_hash": "26f05f16c9a1",
    "estado": "lista",
    "alta": "2026-12-16",
-   "contenido": "b4fa38b38dea",
+   "contenido": "06090b0f4880",
    "magnific": {
-    "original": "SyHeYsrUb8",
-    "recorte": "N2LvhPQ6D9",
-    "generada": "cp9kx8A0eP"
+    "original": "jUuYyH9LD0",
+    "recorte": "KLv272vkqp",
+    "generada": "Do21CYcpcl"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530032.jpg",
    "fondo": "madera"
@@ -55659,7 +55780,7 @@
    "concesion": "QUADIS Dream",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U%20DM-i_Comfort%20160%20kW%20%28218%20CV%29_530175/byd-seal-u-dm-i-1.jpg",
    "foto_hash": "77c3927d6a69",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-18",
    "contenido": "c9bf655314ed",
    "magnific": {
@@ -55668,7 +55789,8 @@
     "generada": "nVUoquMYQD"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527996.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-22"
   },
   "530176": {
    "titulo": "2026 BYD Seal U DM-i Comfort 160 kW (218 CV)",
@@ -55963,7 +56085,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Sportage_1.6%20T-GDi%20HEV%20176kW%20%28239CV%29%20Drive%204x2_530229/L381861_01.jpg",
    "foto_hash": "b6f5206593db",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-19",
    "contenido": "746d518b8222",
    "magnific": {
@@ -55972,7 +56094,8 @@
     "generada": "YM4YPYnWeC"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530229.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-22"
   },
   "530245": {
    "titulo": "2026 KIA Niro 1.6 GDi HEV 102kW (139CV) Concept",
@@ -56239,7 +56362,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_HR-V_1.5%20i-MMD%20Elegance%204x2%2096%20kW%20%28131%20CV%29_523171/honda-hr-v-1.jpg",
    "foto_hash": "1476729bc1d7",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-19",
    "contenido": "5b923511366d",
    "magnific": {
@@ -56248,7 +56371,8 @@
     "generada": "MBRMRUnDCm"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/523171.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-22"
   },
   "530107": {
    "titulo": "2022 KIA Niro 1.6 GDi HEV Drive 104 kW (141 CV)",
@@ -56537,6 +56661,278 @@
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527404.jpg",
    "fondo": "madera"
+  },
+  "530302": {
+   "titulo": "2026 KIA Stonic 1.0 T-GDi 85kW (115CV) MHEV Drive",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Stonic_1.0%20T-GDi%2085kW%20%28115CV%29%20MHEV%20Drive_530302/081783_1.jpg",
+   "foto_hash": "8d04a1644d10",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "c90cbe80605b",
+   "magnific": {
+    "original": "YMUnaG5WeC",
+    "recorte": "LwmjzJSswO",
+    "generada": "UPCSe92wny"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/507604.jpg",
+   "fondo": "madera"
+  },
+  "524763": {
+   "titulo": "2026 Volkswagen T-Cross ``Más`` 1.0 TSI 85 kW (115 CV) DSG",
+   "concesion": "QUADIS Motorsol VW",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_T-Cross_%60%60M%C3%A1s%60%60%201.0%20TSI%2085%20kW%20%28115%20CV%29%20DSG_524763/volkswagen-t-cross-1.png",
+   "foto_hash": "ead53e868bfc",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "4e3bd9253bbf",
+   "magnific": {
+    "original": "rgCzJH7xtc",
+    "recorte": "79kp2dLJAL",
+    "generada": "0eibhnNTfW"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/524763.jpg",
+   "fondo": "madera"
+  },
+  "530024": {
+   "titulo": "2026 Skoda Fabia 1.0 TSI Selection 70 kW (95 CV)",
+   "concesion": "QUADIS Marzá",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Skoda_Fabia_1.0%20TSI%20Selection%2070%20kW%20%2895%20CV%29_530024/skoda-fabia-1.jpg",
+   "foto_hash": "32a0b8983990",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "97f2b088a299",
+   "magnific": {
+    "original": "s7Fc41Tl8e",
+    "recorte": "XmnLuS4Bfo",
+    "generada": "79kpG7DJAL"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530024.jpg",
+   "fondo": "madera"
+  },
+  "530025": {
+   "titulo": "2026 Skoda Fabia 1.0 TSI Selection 70 kW (95 CV)",
+   "concesion": "QUADIS Marzá",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Skoda_Fabia_1.0%20TSI%20Selection%2070%20kW%20%2895%20CV%29_530025/e01jpg-1.jpg",
+   "foto_hash": "ef4d15b49fd0",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "2f245b6fe689",
+   "magnific": {
+    "original": "P3jBGJT42C",
+    "recorte": "yixXzmAPW9",
+    "generada": "fHeyLQBCDY"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530025.jpg",
+   "fondo": "madera"
+  },
+  "530226": {
+   "titulo": "2022 Volkswagen Taigo Life 1.0 TSI 81 kW (110 CV) DSG",
+   "concesion": "QUADIS Motorsol VW",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Taigo_Life%201.0%20TSI%2081%20kW%20%28110%20CV%29%20DSG_530226/volkswagen-taigo-1.png",
+   "foto_hash": "8922bda02c92",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "ac246c4e21a9",
+   "magnific": {
+    "original": "0eib8cATfW",
+    "recorte": "ksaAJ0B16B",
+    "generada": "0eibvdnTfW"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530226.jpg",
+   "fondo": "madera"
+  },
+  "530301": {
+   "titulo": "2024 Audi A4 RS4 25 years Edition Avant TFSI 346kW",
+   "concesion": "QUADIS Motorsol Audi",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A4_RS4%2025%20years%20Edition%20Avant%20TFSI%20346kW_530301/2281MVK_1.jpg",
+   "foto_hash": "221a2f44f2ad",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "3c4f27282c2e",
+   "magnific": {
+    "original": "P3jBzXK42C",
+    "recorte": "1lfGOMNr4r",
+    "generada": "Do21Ehvpcl"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530301.jpg",
+   "fondo": "madera"
+  },
+  "530403": {
+   "titulo": "2025 DS DS4 PureTech 130 Antoine de Saint Exupéry Auto 96 kW (130 CV)",
+   "concesion": "QUADIS Andreu",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/DS_DS4_PureTech%20130%20Antoine%20de%20Saint%20Exup%C3%A9ry%20Auto%2096%20kW%20%28130%20CV%29_530403/e01jpg-1.jpg",
+   "foto_hash": "d3997ca2d602",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "bd03ce3665a8",
+   "magnific": {
+    "original": "w4KDRpb7EI",
+    "recorte": "w4KDAeH7EI",
+    "generada": "SybVAenUb8"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530403.jpg",
+   "fondo": "madera"
+  },
+  "530406": {
+   "titulo": "2022 Peugeot 208 PureTech 100 Allure Pack 75 kW (100 CV)",
+   "concesion": "QUADIS Andreu",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Peugeot_208_PureTech%20100%20Allure%20Pack%2075%20kW%20%28100%20CV%29_530406/e01jpg-1.jpg",
+   "foto_hash": "3b14740d799c",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "00b444758b84",
+   "magnific": {
+    "original": "MBZkhx3DCm",
+    "recorte": "CqdPxzxEEy",
+    "generada": "If0SKbgtvE"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530406.jpg",
+   "fondo": "madera"
+  },
+  "529779": {
+   "titulo": "2023 Mercedes-Benz GLA 200 d 110 kW (150 CV)",
+   "concesion": "QUADIS Autolica - MB Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLA_200%20d%20110%20kW%20%28150%20CV%29_529779/e01jpg-1.jpg",
+   "foto_hash": "43562c06e688",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "a73dbca7b227",
+   "magnific": {
+    "original": "P3jBzmL42C",
+    "recorte": "rgCzyXFxtc",
+    "generada": "xSEnN65jfW"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529779.jpg",
+   "fondo": "madera"
+  },
+  "525769": {
+   "titulo": "2026 Honda HR-V 1.5 i-MMD Elegance 4x2 96 kW (131 CV)",
+   "concesion": "QUADIS Ibertecno - Ibertecno",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_HR-V_1.5%20i-MMD%20Elegance%204x2%2096%20kW%20%28131%20CV%29_525769/e01jpg-1.jpg",
+   "foto_hash": "ef813d3b5065",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "5c1f597458c6",
+   "magnific": {
+    "original": "iGSm0QZ3uK",
+    "recorte": "8acgHRfIrU",
+    "generada": "SybV2YiUb8"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/525769.jpg",
+   "fondo": "madera"
+  },
+  "522765": {
+   "titulo": "2025 BYD Seal U DM-i Comfort 160 kW (218 CV)",
+   "concesion": "QUADIS Dream",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U%20DM-i_Comfort%20160%20kW%20%28218%20CV%29_522765/byd-seal-u-dm-i-1.jpg",
+   "foto_hash": "0c3237844b85",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "c9bf655314ed",
+   "magnific": {
+    "original": "rgIPR4Nxtc",
+    "recorte": "EbTL9oSuuO",
+    "generada": "nVUoquMYQD"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/527996.jpg",
+   "fondo": "madera"
+  },
+  "525371": {
+   "titulo": "2025 BYD Seal U DM-i Comfort 160 kW (218 CV)",
+   "concesion": "QUADIS Dream",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/BYD_Seal%20U%20DM-i_Comfort%20160%20kW%20%28218%20CV%29_525371/byd-seal-u-dm-i-1.png",
+   "foto_hash": "f585bc853c22",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "7e0b16e684d8",
+   "magnific": {
+    "original": "lJa3GpPgv9",
+    "recorte": "VXPaFsvMMU",
+    "generada": "UPE2cq2wny"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/526030.jpg",
+   "fondo": "madera"
+  },
+  "530407": {
+   "titulo": "2023 KIA XCeed 1.6 GDi PHEV eDrive 104 kW (141 CV)",
+   "concesion": "QUADIS ARmotors - Garancar",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_XCeed_1.6%20GDi%20PHEV%20eDrive%20104%20kW%20%28141%20CV%29_530407/e01jpg-1.jpg",
+   "foto_hash": "c5f01d174f8e",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "1e5fd8fe4ae2",
+   "magnific": {
+    "original": "8acgF9mIrU",
+    "recorte": "Do21a4ipcl",
+    "generada": "ovWlbLZ829"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530407.jpg",
+   "fondo": "madera"
+  },
+  "529804": {
+   "titulo": "2026 Volkswagen Golf R-Line 1.5 eTSI 110 kW (150 CV) DSG",
+   "concesion": "QUADIS Motorsol VW",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Volkswagen_Golf_R-Line%201.5%20eTSI%20110%20kW%20%28150%20CV%29%20DSG_529804/volkswagen-golf-1.png",
+   "foto_hash": "cb945a093e92",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "613d5009bf32",
+   "magnific": {
+    "original": "LwQW48gswO",
+    "recorte": "fHeyr0RCDY",
+    "generada": "xSEnNYTjfW"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529804.jpg",
+   "fondo": "madera"
+  },
+  "530040": {
+   "titulo": "2026 Mercedes-Benz GLC 220 d 4Matic 145 kW (197 CV)",
+   "concesion": "QUADIS Autolica - Autolica Tarragona",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLC_220%20d%204Matic%20145%20kW%20%28197%20CV%29_530040/e01jpg-1.jpg",
+   "foto_hash": "c071c413ee43",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "1dfd11cd33ff",
+   "magnific": {
+    "original": "vQDJKzka47",
+    "recorte": "xSEnPvYjfW",
+    "generada": "P3jBctk42C"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530040.jpg",
+   "fondo": "madera"
+  },
+  "530402": {
+   "titulo": "2025 Peugeot 2008 Allure Hybrid eDCS6 107 kW (145 CV)",
+   "concesion": "QUADIS Andreu",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Peugeot_2008_Allure%20Hybrid%20eDCS6%20107%20kW%20%28145%20CV%29_530402/e01jpg-1.jpg",
+   "foto_hash": "b93d733810ac",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "53d01f6c0937",
+   "magnific": {
+    "original": "0eibIOlTfW",
+    "recorte": "xSEnPaHjfW",
+    "generada": "9Zs8VYONYZ"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530402.jpg",
+   "fondo": "madera"
+  },
+  "530405": {
+   "titulo": "2026 Peugeot 3008 Allure Exclusive Hybrid eDCS6 107 kW (145 CV)",
+   "concesion": "QUADIS Andreu",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Peugeot_3008_Allure%20Exclusive%20Hybrid%20eDCS6%20107%20kW%20%28145%20CV%29_530405/e01jpg-1.jpg",
+   "foto_hash": "b31ddea8eb83",
+   "estado": "lista",
+   "alta": "2026-12-22",
+   "contenido": "ce17a13ab9c2",
+   "magnific": {
+    "original": "WDNHoyrcXe",
+    "recorte": "O6rdn8hynm",
+    "generada": "xSEn6MJjfW"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530405.jpg",
+   "fondo": "madera"
   }
  },
  "historial": [
@@ -56693,7 +57089,14 @@
    "altas": 0,
    "cambios_foto": 0,
    "bajas": 0
+  },
+  {
+   "fecha": "2026-12-22",
+   "en_feed": 2875,
+   "altas": 25,
+   "cambios_foto": 8,
+   "bajas": 122
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-21.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-22.csv"
 }
