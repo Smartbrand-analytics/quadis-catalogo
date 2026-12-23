@@ -2,6 +2,9 @@
 
 Una entrada por sesión de trabajo, la más reciente arriba. El estado consolidado está en `CATALOGO.md`. Hasta el 26-11 esta bitácora era la común con el Ads Builder (`quadis-social-ads`): las entradas anteriores hablan también del builder.
 
+## 23-12-2026 · Josu
+- Catálogo completo (tarea diaria): 2.870 coches en el feed · 0 altas, 0 cambios de foto, 5 bajas · nada que generar (403705 sigue dando 403). CSV de todo QUADIS: 2.870 filas, 2.865 con imagen (sin imagen 403705 y los 4 rechazados por foto). CSV de Mercedes/Autolica: 876 filas, todas con imagen. Los tres archivos publicados y comprobados en el CDN. 0 créditos de la tarea; saldo de Magnific 955.064 (22.495 menos que ayer, gastados por otro uso de la cuenta).
+
 ## 22-12-2026 · Josu
 - Nomenclatura de Mercedes: la letra del motor va pegada a la cifra («C 200d», «GLE 350de 4MATIC», «E 300e»), por indicación de la agencia de marca (hasta ayer iba separada porque así sale en la web oficial). Cambio de una línea en `piloto.py` (`SEP_MOTOR`); se aplica en los dos CSV desde la publicación de hoy. En la descripción solo se pega detrás de un modelo («GLE 300de»), sin tocar el «de» o el «e» del castellano.
 - Catálogo completo (tarea diaria): 2.875 coches en el feed · 25 altas y 8 cambios de foto → 21 generados, todos correctos a la primera (4 más por foto idéntica; un recorte repetido por error del servicio) · 122 bajas · 0 rechazados nuevos (403705 sigue dando 403). CSV de todo QUADIS: 2.875 filas, 2.870 con imagen (sin imagen 403705 y los 4 rechazados por foto). CSV de Mercedes/Autolica: 879 filas, todas con imagen. Los tres archivos publicados y comprobados en el CDN. Unos 2.900 créditos de la tarea; el saldo de Magnific bajó de 994.668 a 977.559 (unos 17.100: el resto lo gastó otro uso de la cuenta).

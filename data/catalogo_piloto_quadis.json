@@ -5366,7 +5366,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_CLE_CLE%20220%20d%20Coup%C3%A9_455710/001772_1.jpg",
    "foto_hash": "3ab05b2cd4d6",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "5d52d7a85f7e",
    "magnific": {
@@ -5374,7 +5374,8 @@
     "recorte": "Xm947YXBfo",
     "generada": "YMlsLZ6WeC"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/455710.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/455710.jpg",
+   "baja": "2026-12-23"
   },
   "487245": {
    "titulo": "2025 Mercedes-Benz EQE EQE 350 Edition",
@@ -6017,7 +6018,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_EQB_EQB%20250%2B_509408/158951_1.jpg",
    "foto_hash": "a22ec1d2127e",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "ae8b2bb61247",
    "magnific": {
@@ -6025,7 +6026,8 @@
     "recorte": "6AbqxDRiJO",
     "generada": "gOmtHnkSXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/509408.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/509408.jpg",
+   "baja": "2026-12-23"
   },
   "515322": {
    "titulo": "2026 Mercedes-Benz CLA CLA 250+ SB con tecnología EQ",
@@ -12495,7 +12497,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_EQB_EQB%20250%2B_490045/122591_1.jpg",
    "foto_hash": "d6e206e5d8c7",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-21",
    "contenido": "64c05edba756",
    "magnific": {
@@ -12503,7 +12505,8 @@
     "recorte": "WDS4EGMcXe",
     "generada": "DoyRxfUpcl"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/490045.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/490045.jpg",
+   "baja": "2026-12-23"
   },
   "493851": {
    "titulo": "2026 Mercedes-Benz Clase GLE Coupé GLE 350 de 4MATIC",
@@ -21688,7 +21691,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_Jazz_1.5%20i-MMD%20SPORT_491246/9883NKP_01.jpg",
    "foto_hash": "91f3a15079d0",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "832461573695",
    "magnific": {
@@ -21696,7 +21699,8 @@
     "recorte": "ksBkaQP16B",
     "generada": "fHWftXWCDY"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/491246.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/491246.jpg",
+   "baja": "2026-12-23"
   },
   "492539": {
    "titulo": "2026 Honda HR-V 1.5 i-MMD Advance 4x2",
@@ -22239,7 +22243,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_Jazz_1.5%20i-MMD%20ADVANCE_510992/201037_01.jpg",
    "foto_hash": "6458195c9f3c",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "5150cb264a7f",
    "magnific": {
@@ -22247,7 +22251,8 @@
     "recorte": "s7hsqmil8e",
     "generada": "6Ak69foiJO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/510992.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/510992.jpg",
+   "baja": "2026-12-23"
   },
   "511315": {
    "titulo": "2026 Honda Jazz 1.5 i-MMD ADVANCE",
@@ -57096,7 +57101,14 @@
    "altas": 25,
    "cambios_foto": 8,
    "bajas": 122
+  },
+  {
+   "fecha": "2026-12-23",
+   "en_feed": 2870,
+   "altas": 0,
+   "cambios_foto": 0,
+   "bajas": 5
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-22.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-23.csv"
 }
