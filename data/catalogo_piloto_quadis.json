@@ -47268,7 +47268,7 @@
    "concesion": "QUADIS ARmotors - Garancar",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_PV5_Cargo%20L2H1%20Long%20Range%20Plus_528825/5012029_1.jpg",
    "foto_hash": "0d2d455b76eb",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "cea6ab56d9b8",
    "magnific": {
@@ -47276,7 +47276,8 @@
     "recorte": "4R5T8vS9Aa",
     "generada": "gOf2pOiSXO"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528825.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/528825.jpg",
+   "baja": "2026-12-24"
   },
   "510723": {
    "titulo": "2026 Volkswagen Comerciales Caddy Origin 5-asientos 1.5 TSI Hybrid 116CV DSG 6 vel",
@@ -57108,7 +57109,14 @@
    "altas": 0,
    "cambios_foto": 0,
    "bajas": 5
+  },
+  {
+   "fecha": "2026-12-24",
+   "en_feed": 2869,
+   "altas": 0,
+   "cambios_foto": 0,
+   "bajas": 1
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-23.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-24.csv"
 }
