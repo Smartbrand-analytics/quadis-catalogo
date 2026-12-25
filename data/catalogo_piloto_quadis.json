@@ -5640,7 +5640,7 @@
    "concesion": "QUADIS Autolica - Cars Barcelona",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_GLA_GLA%20200%20d_506027/787821_1.jpg",
    "foto_hash": "dace3cf77bdc",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-20",
    "contenido": "7482ba9b5a4c",
    "magnific": {
@@ -5648,7 +5648,8 @@
     "recorte": "0eUSywHTfW",
     "generada": "SyhmHJKUb8"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/506027.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/506027.jpg",
+   "baja": "2026-12-25"
   },
   "506049": {
    "titulo": "2025 Mercedes-Benz Clase C C 300 e",
@@ -17631,8 +17632,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20TFSI%20quattro%20200%20kW%20%28272%20CV%20S%20Line_527426/1.jpg",
    "foto_hash": "930b0713d977",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-25",
    "contenido": "522c8e59ecef",
    "magnific": {
     "original": "BhG9cFRoQR",
@@ -19355,8 +19356,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20TDI%20quattro%20142%20kW%20S%20tronic_527407/1.jpg",
    "foto_hash": "b0d56d6de0c8",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-25",
    "contenido": "cace797a119f",
    "magnific": {
     "original": "lJvloLzgv9",
@@ -21020,8 +21021,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q4%20Sportback%20e-tron_S%20line%20e-tron%20quattro%20220kW%2082kWh_527406/1.jpg",
    "foto_hash": "1fd1733ef169",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-25",
    "contenido": "8c466c5b050f",
    "magnific": {
     "original": "ksBkmcf16B",
@@ -24876,8 +24877,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_527413/1.jpg",
    "foto_hash": "3b7c3868e85c",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-25",
    "contenido": "7778d7e87a1e",
    "magnific": {
     "original": "0eO8YppTfW",
@@ -53908,7 +53909,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_ZR-V_2.0%20i-MMD%204x2%20Advance%20CVT_530085/2000989_01.jpg",
    "foto_hash": "665d4d9a6b65",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-15",
    "contenido": "3d00d6839ae4",
    "magnific": {
@@ -53917,7 +53918,8 @@
     "generada": "WD4Ve4acXe"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530085.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-25"
   },
   "530083": {
    "titulo": "2025 Audi A3 allstreet Genuine 35 TDI 110 kW (150 CV) S tronic",
@@ -56172,7 +56174,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_CR-V_2.0%20i-MMD%20PHEV%204X2%20Elegance%20Tech_530250/7001056_01.jpg",
    "foto_hash": "99cf7f6fe684",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-19",
    "contenido": "e35f2c2b4d5c",
    "magnific": {
@@ -56181,7 +56183,8 @@
     "generada": "ksvkvL316B"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530250.jpg",
-   "fondo": "madera"
+   "fondo": "madera",
+   "baja": "2026-12-25"
   },
   "530254": {
    "titulo": "2026 Honda CR-V 2.0 i-MMD PHEV 4X2 Advance Tech",
@@ -56939,6 +56942,22 @@
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530405.jpg",
    "fondo": "madera"
+  },
+  "530652": {
+   "titulo": "2026 KIA PV5 Cargo L2H1 Medium Range Essential",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_PV5_Cargo%20L2H1%20Medium%20Range%20Essential_530652/5014188_1.jpg",
+   "foto_hash": "968c0dadb2ad",
+   "estado": "lista",
+   "alta": "2026-12-25",
+   "contenido": "f017a7fd209a",
+   "magnific": {
+    "original": "dtnlKU4XSL",
+    "recorte": "MB2xHU3DCm",
+    "generada": "XmYgkAzBfo"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530652.jpg",
+   "fondo": "madera"
   }
  },
  "historial": [
@@ -57116,7 +57135,14 @@
    "altas": 0,
    "cambios_foto": 0,
    "bajas": 1
+  },
+  {
+   "fecha": "2026-12-25",
+   "en_feed": 2871,
+   "altas": 5,
+   "cambios_foto": 0,
+   "bajas": 3
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-24.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-25.csv"
 }
