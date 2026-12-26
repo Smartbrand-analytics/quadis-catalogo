@@ -49804,8 +49804,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20TFSI%20quattro%20200%20kW%20%28272%20CV%20S%20Line_529608/01-WAUZZZFU8TN002711-3dxfront34.jpg",
    "foto_hash": "b0f4c6c93e29",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "9a27cb46e45a",
    "magnific": {
     "original": "ksmpCc416B",
@@ -49958,8 +49958,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TDI%20quattro%20220kW%20%28299cv%29%20S%20t_529486/01-WAUZZZGU9T2072119-3dxfront34.jpg",
    "foto_hash": "a1234b580aee",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "dd2b30191ffb",
    "magnific": {
     "original": "5jBYlRfKxe",
@@ -49990,8 +49990,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TDI%20quattro%20150kW%20%28204cv%29%20S%20t_529488/01-WAUZZZGU6T2093042-3dxfront34.jpg",
    "foto_hash": "dad668aed337",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "61860b073681",
    "magnific": {
     "original": "79F8idiJAL",
@@ -50006,8 +50006,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q7_Advanced%20TDI%20quattro%20180kW%20%28245CV%29%20tiptr_529490/01-WAUZZZG88VD019146-3dxfront34.jpg",
    "foto_hash": "99aa9bd8077d",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "b1f3eb3b81bc",
    "magnific": {
     "original": "cpOrXk70eP",
@@ -50037,8 +50037,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q6%20e-tron_Black%20Line%20Quattro_529492/01-WAUZZZGF6VA030694-3dxfront34.jpg",
    "foto_hash": "ca6036b5f71f",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "c31057038392",
    "magnific": {
     "original": "dt3UvUeXSL",
@@ -50270,8 +50270,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20e-hybrid%20200%20kW_529489/01-WAUZZZFJ6V1039613-3dxfront34.jpg",
    "foto_hash": "6c2335705540",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "fd99153e3f9c",
    "magnific": {
     "original": "SyEX9AdUb8",
@@ -50286,8 +50286,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_529491/01-WAUZZZGU2V2001041-3dxfront34.jpg",
    "foto_hash": "6d4be19a773c",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "8981036604d9",
    "magnific": {
     "original": "s7apyHPl8e",
@@ -50302,8 +50302,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q3_Black%20line%20edition%20e-hybrid%20200%20kW_529607/01-WAUZZZFJ0V1021852-3dxfront34.jpg",
    "foto_hash": "611042a891b5",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-26",
    "contenido": "cb246e4cddc3",
    "magnific": {
     "original": "SyEX9kOUb8",
@@ -56958,6 +56958,38 @@
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530652.jpg",
    "fondo": "madera"
+  },
+  "530778": {
+   "titulo": "2026 KIA EV2 Earth Pack Tech Standard Range",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_EV2_Earth%20Pack%20Tech%20Standard%20Range_530778/L007536_1.jpg",
+   "foto_hash": "def86b3a77d8",
+   "estado": "lista",
+   "alta": "2026-12-26",
+   "contenido": "4afeb2ffbb07",
+   "magnific": {
+    "original": "YMNl32QWeC",
+    "recorte": "N2gqwPM6D9",
+    "generada": "WD6gZTCcXe"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530778.jpg",
+   "fondo": "madera"
+  },
+  "530779": {
+   "titulo": "2026 KIA EV2 Earth Pack Tech Standard Range",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_EV2_Earth%20Pack%20Tech%20Standard%20Range_530779/L007536_1.jpg",
+   "foto_hash": "80753e18f427",
+   "estado": "lista",
+   "alta": "2026-12-26",
+   "contenido": "4afeb2ffbb07",
+   "magnific": {
+    "original": "YMNl32QWeC",
+    "recorte": "N2gqwPM6D9",
+    "generada": "WD6gZTCcXe"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530778.jpg",
+   "fondo": "madera"
   }
  },
  "historial": [
@@ -57142,7 +57174,14 @@
    "altas": 5,
    "cambios_foto": 0,
    "bajas": 3
+  },
+  {
+   "fecha": "2026-12-26",
+   "en_feed": 2881,
+   "altas": 10,
+   "cambios_foto": 0,
+   "bajas": 0
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-25.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-26.csv"
 }

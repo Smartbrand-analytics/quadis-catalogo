@@ -2,6 +2,9 @@
 
 Una entrada por sesión de trabajo, la más reciente arriba. El estado consolidado está en `CATALOGO.md`. Hasta el 26-11 esta bitácora era la común con el Ads Builder (`quadis-social-ads`): las entradas anteriores hablan también del builder.
 
+## 26-12-2026 · Josu
+- Catálogo completo (tarea diaria): 2.881 coches en el feed · 10 altas (8 ya con imagen por foto conocida, 1 por foto idéntica) · 0 cambios de foto · 0 bajas → 1 generado (530778, Kia EV2), correcto a la primera · 0 rechazados (403705 sigue dando 403). CSV de todo QUADIS: 2.881 filas, 2.876 con imagen (sin imagen 403705 y los 4 rechazados por foto). CSV de Mercedes/Autolica: 875 filas, todas con imagen. Los tres archivos publicados y comprobados en el CDN. 138 créditos de la tarea; saldo de Magnific 931.926.
+
 ## 25-12-2026 · Josu
 - Catálogo completo (tarea diaria): 2.871 coches en el feed · 5 altas (4 ya con imagen por foto conocida) · 0 cambios de foto · 3 bajas → 1 generado (530652, Kia PV5), correcto a la primera · 0 rechazados (403705 sigue dando 403). CSV de todo QUADIS: 2.871 filas, 2.866 con imagen (sin imagen 403705 y los 4 rechazados por foto). CSV de Mercedes/Autolica: 875 filas, todas con imagen. Los tres archivos publicados y comprobados en el CDN. 138 créditos de la tarea; saldo de Magnific 933.039.
 
