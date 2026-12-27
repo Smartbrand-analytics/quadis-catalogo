@@ -17222,8 +17222,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20TFSI%20quattro%20150kW%20S%20tronic_526397/1.jpg",
    "foto_hash": "40dab70d4d37",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-27",
    "contenido": "1b5417c90dd1",
    "magnific": {
     "original": "0e9SR87TfW",
@@ -19340,8 +19340,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20TDI%20quattro%20150kW%20S%20tronic_527399/1.jpg",
    "foto_hash": "7f9a8af4f48a",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-27",
    "contenido": "689c54aec616",
    "magnific": {
     "original": "xSIxe5kjfW",
@@ -19372,8 +19372,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_TDI%20150%20kW%20%28204%20CV%29%20Quattro%20S%20Line_527512/1.jpg",
    "foto_hash": "cc782a8d9925",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-27",
    "contenido": "c97c21eb80a5",
    "magnific": {
     "original": "Do3JGE0pcl",
@@ -21053,8 +21053,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A2%20e-tron_Attraction%20launch%20ed%20e-tron%20125kW%2050kWh_527938/1.jpg",
    "foto_hash": "8f81f77ba5d4",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-27",
    "contenido": "bec345304409",
    "magnific": {
     "original": "lJvluXEgv9",
@@ -24940,8 +24940,8 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_A5_Avant%20e-hybrid%20quattro%20220kW%20Black%20Line_527510/1.jpg",
    "foto_hash": "b421b3b18469",
-   "estado": "baja",
-   "alta": "2026-11-30",
+   "estado": "lista",
+   "alta": "2026-12-27",
    "contenido": "25d8cd581fbb",
    "magnific": {
     "original": "lJaS2Sfgv9",
@@ -57181,7 +57181,14 @@
    "altas": 10,
    "cambios_foto": 0,
    "bajas": 0
+  },
+  {
+   "fecha": "2026-12-27",
+   "en_feed": 2886,
+   "altas": 5,
+   "cambios_foto": 0,
+   "bajas": 0
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-26.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-27.csv"
 }
