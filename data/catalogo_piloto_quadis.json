@@ -56990,6 +56990,38 @@
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/530778.jpg",
    "fondo": "madera"
+  },
+  "531169": {
+   "titulo": "2026 KIA EV2 Earth Pack Tech Standard Range",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_EV2_Earth%20Pack%20Tech%20Standard%20Range_531169/L003401_1.jpg",
+   "foto_hash": "2026c2317d37",
+   "estado": "lista",
+   "alta": "2026-12-28",
+   "contenido": "474da2655631",
+   "magnific": {
+    "original": "TdZpoARVNR",
+    "recorte": "DoGXtDipcl",
+    "generada": "rgus76Txtc"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/531169.jpg",
+   "fondo": "madera"
+  },
+  "531170": {
+   "titulo": "2026 KIA EV2 Earth Pack Tech Standard Range",
+   "concesion": "QUADIS ARmotors - AR Motors",
+   "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_EV2_Earth%20Pack%20Tech%20Standard%20Range_531170/L003401_1.jpg",
+   "foto_hash": "b1fb76921cad",
+   "estado": "lista",
+   "alta": "2026-12-28",
+   "contenido": "474da2655631",
+   "magnific": {
+    "original": "TdZpoARVNR",
+    "recorte": "DoGXtDipcl",
+    "generada": "rgus76Txtc"
+   },
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/531169.jpg",
+   "fondo": "madera"
   }
  },
  "historial": [
@@ -57188,7 +57220,14 @@
    "altas": 5,
    "cambios_foto": 0,
    "bajas": 0
+  },
+  {
+   "fecha": "2026-12-28",
+   "en_feed": 2888,
+   "altas": 2,
+   "cambios_foto": 0,
+   "bajas": 0
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-27.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-28.csv"
 }
