@@ -11,7 +11,8 @@ sus resultados en <carpeta>/piloto.json y hace todo lo demás. Clave de Bunny: l
                                                     --fondo madera|concesion solo los coches que van con ese fondo
   fondo    <madera|concesion>                      referencia de Magnific y prompt exacto de ese fondo (data/fondos_catalogo.json)
   anotar   <carpeta> <campo>                       stdin {vehicle_id: id_magnific}; campo = original | recorte | generada
-  cerrar   <carpeta> <base_url>                    stdin {vehicle_id: url_png}: JPG, sube a Bunny, marca «lista» y apunta su fondo
+  cerrar   <carpeta> <base_url> [--fondo F]         stdin {vehicle_id: url_png}: JPG, sube a Bunny, marca «lista» y apunta su fondo
+                                                    (--fondo concesion: ruta <id>_concesion.jpg; para pasar coches ya hechos)
   publicar <carpeta> <base_url> --concesion "..."  copia fotos idénticas, regenera CSV y revisión, sube y purga, guarda el estado en data/
 """
 import argparse, csv, datetime, fcntl, hashlib, json, os, subprocess, sys
@@ -131,15 +132,19 @@ def cerrar(a):
     from PIL import Image
     k = clave(cargar(a.carpeta)['concesion']); m = json.load(sys.stdin); hechos = []; fallos = []
     d = os.path.join(a.carpeta, 'generadas'); os.makedirs(d, exist_ok=True)
+    # --fondo fuerza el fondo de esta tanda (28-12, paso de coches hechos con madera al fondo de concesión): el JPG va a
+    # una ruta propia (<id>_<fondo>.jpg) para que el CDN y Meta no sigan sirviendo la imagen anterior de su caché
+    sufijo = f'_{a.fondo}' if a.fondo and a.fondo != 'madera' else ''
     for v, u in m.items():                       # descargas y subidas fuera del bloqueo: pueden tardar minutos
-        png, jpg = os.path.join(d, v + '.png'), os.path.join(d, v + '.jpg')
+        png, jpg = os.path.join(d, v + sufijo + '.png'), os.path.join(d, v + sufijo + '.jpg')
         if not curl('-o', png, u): fallos.append(v); continue
         Image.open(png).convert('RGB').save(jpg, 'JPEG', quality=90)
-        if not subir(jpg, f'{ruta_bunny(k)}/{v}.jpg', 'image/jpeg'): fallos.append(v); continue
+        if not subir(jpg, f'{ruta_bunny(k)}/{v}{sufijo}.jpg', 'image/jpeg'): fallos.append(v); continue
         hechos.append(v)
     with bloqueo(a.carpeta):
         e = cargar(a.carpeta)
-        for v in hechos: x = e['coches'][v]; x['bunny'] = f'{a.base_url}/{v}.jpg'; x['estado'] = 'lista'; x['fondo'] = fondo_de(x)
+        for v in hechos:
+            x = e['coches'][v]; x['bunny'] = f'{a.base_url}/{v}{sufijo}.jpg'; x['estado'] = 'lista'; x['fondo'] = a.fondo or fondo_de(x)
         guardar(a.carpeta, e)
     print(f'{len(hechos)} listas · fallos {fallos} · estados {dict(Counter(x["estado"] for x in e["coches"].values()))}')
 
@@ -209,7 +214,9 @@ def main():
             guardar(a.carpeta, e)
         print(f'{a.vehiculo} rechazado: {a.nota}')
     p.set_defaults(f=rechazar)
-    p = s.add_parser('cerrar'); p.add_argument('carpeta'); p.add_argument('base_url'); p.set_defaults(f=cerrar)
+    p = s.add_parser('cerrar'); p.add_argument('carpeta'); p.add_argument('base_url')
+    p.add_argument('--fondo', choices=['madera', 'concesion'], help='fuerza el fondo de esta tanda (si no, el que le toca al coche)')
+    p.set_defaults(f=cerrar)
     p = s.add_parser('publicar'); p.add_argument('carpeta'); p.add_argument('base_url'); p.add_argument('--concesion', required=True); p.set_defaults(f=publicar)
     a = ap.parse_args(); a.f(a)
 

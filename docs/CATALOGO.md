@@ -147,6 +147,7 @@ y Mercedes/Autolica) ya están conectados en Meta.
   de cada coche y las fotos repetidas solo se copian entre coches del mismo fondo. Interruptor apagado: todo sigue con
   madera. Rehacer los ≈2.109 coches ya hechos costaría ≈285.000 créditos (reusando recortes): pendiente del ok de finanzas.
   Hasta entonces la tarea diaria sigue con la madera.
+  **28-12: fondo rehecho en la cuenta nueva (`vQeKNSla47`) y primer lote de 100 coches que no son Mercedes publicado con él** (`lote.py cerrar … --fondo concesion`, imagen en `quadis/<id>_concesion.jpg`). El resto (≈1.880) sigue con madera; el interruptor sigue apagado.
 
 ## Reglas
 - Meta no se toca desde aquí. Nada del feed ni del catálogo actuales de Quadis: el piloto va en paralelo.
