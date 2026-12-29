@@ -130,21 +130,22 @@ def listar_(e, n, estado, parte='0/1', fondo=None):
 
 def cerrar(a):
     from PIL import Image
-    k = clave(cargar(a.carpeta)['concesion']); m = json.load(sys.stdin); hechos = []; fallos = []
+    e0 = cargar(a.carpeta); k = clave(e0['concesion']); m = json.load(sys.stdin); hechos = {}; fallos = []
     d = os.path.join(a.carpeta, 'generadas'); os.makedirs(d, exist_ok=True)
-    # --fondo fuerza el fondo de esta tanda (28-12, paso de coches hechos con madera al fondo de concesión): el JPG va a
-    # una ruta propia (<id>_<fondo>.jpg) para que el CDN y Meta no sigan sirviendo la imagen anterior de su caché
-    sufijo = f'_{a.fondo}' if a.fondo and a.fondo != 'madera' else ''
+    # El fondo es el que le toca a cada coche (fondo_de) o el que fuerce --fondo (28-12, paso de coches hechos con madera
+    # al fondo de concesión). Con fondo de concesión el JPG va a <id>_concesion.jpg: ruta propia para que el CDN y Meta no
+    # sigan sirviendo de su caché la imagen de madera que tenía el coche (29-12: vale también para la tarea diaria)
     for v, u in m.items():                       # descargas y subidas fuera del bloqueo: pueden tardar minutos
+        f = a.fondo or fondo_de(e0['coches'][v]); sufijo = '' if f == 'madera' else f'_{f}'
         png, jpg = os.path.join(d, v + sufijo + '.png'), os.path.join(d, v + sufijo + '.jpg')
         if not curl('-o', png, u): fallos.append(v); continue
         Image.open(png).convert('RGB').save(jpg, 'JPEG', quality=90)
         if not subir(jpg, f'{ruta_bunny(k)}/{v}{sufijo}.jpg', 'image/jpeg'): fallos.append(v); continue
-        hechos.append(v)
+        hechos[v] = (f, sufijo)
     with bloqueo(a.carpeta):
         e = cargar(a.carpeta)
-        for v in hechos:
-            x = e['coches'][v]; x['bunny'] = f'{a.base_url}/{v}{sufijo}.jpg'; x['estado'] = 'lista'; x['fondo'] = a.fondo or fondo_de(x)
+        for v, (f, sufijo) in hechos.items():
+            x = e['coches'][v]; x['bunny'] = f'{a.base_url}/{v}{sufijo}.jpg'; x['estado'] = 'lista'; x['fondo'] = f
         guardar(a.carpeta, e)
     print(f'{len(hechos)} listas · fallos {fallos} · estados {dict(Counter(x["estado"] for x in e["coches"].values()))}')
 

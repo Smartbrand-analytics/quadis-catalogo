@@ -2,6 +2,9 @@
 
 Una entrada por sesión de trabajo, la más reciente arriba. El estado consolidado está en `CATALOGO.md`. Hasta el 26-11 esta bitácora era la común con el Ads Builder (`quadis-social-ads`): las entradas anteriores hablan también del builder.
 
+## 29-12-2026 · Josu
+- **Fondo de concesión activado (Josu).** Interruptor `concesion_activo` encendido: desde hoy los coches nuevos o con foto nueva que no son Mercedes salen con el fondo de concesión (L satinado `vQeKNSla47`); Mercedes-Benz, smart y Autolica siguen con madera (`dtYCffaXSL`). Hoy: 1.981 coches con fondo de concesión (100 ya hechos, 1.876 por pasar) y 907 con madera. `lote.py cerrar` elige fondo y ruta por coche (los de concesión van a `<id>_concesion.jpg`). Paso 5 de la tarea diaria cambiado en `docs/TAREA_DIARIA.md` y en la tarea programada: dos pasadas, `listar --fondo madera` y `listar --fondo concesion`, cada una con su referencia y su prompt.
+
 ## 28-12-2026 · Josu
 - Catálogo completo (tarea diaria): 2.888 coches en el feed · 2 altas · 0 cambios de foto · 0 bajas → 1 generado (531169, Kia EV2), correcto a la primera; el otro alta, por foto idéntica · 0 rechazados (403705 sigue dando 403). CSV de todo QUADIS: 2.888 filas, 2.883 con imagen (sin imagen 403705 y los 4 rechazados por foto). CSV de Mercedes/Autolica: 875 filas, todas con imagen. Los tres archivos publicados y comprobados en el CDN. 138 créditos; saldo de Magnific 928.578.
 - Cuenta nueva de Magnific conectada (ai@sb.digital, plan Pro, 1.500.000 créditos). Creada la carpeta «Catálogo QUADIS» y subido el fondo «madera D» desde Bunny; prueba con el 531169 (Kia EV2): plató y coche correctos a la primera (141 créditos). Cambiados carpeta y fondo en `data/fondos_catalogo.json`, `docs/TAREA_DIARIA.md` y `docs/CATALOGO.md`. Los recortes y el fondo de concesión (L satinado) se quedan en las cuentas anteriores: si se cambia el fondo habrá que volver a recortar (3 créditos por coche) y traer el fondo L.
