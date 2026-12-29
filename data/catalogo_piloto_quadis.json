@@ -14506,7 +14506,7 @@
    "concesion": "QUADIS Autolica - MB Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Mercedes-Benz_Clase%20C_C%20400%204MATIC%20el%C3%A9ctrico_529064/9375NTW_1.jpg",
    "foto_hash": "ee46b535c04a",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-26",
    "contenido": "a1c0f84c0c55",
    "magnific": {
@@ -14514,7 +14514,8 @@
     "recorte": "ksXeerl16B",
     "generada": "xS8Bo2GjfW"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/529064.jpg"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/piloto/autolica/529064.jpg",
+   "baja": "2026-12-29"
   },
   "520949": {
    "titulo": "2022 Mercedes-Benz Clase B 200 d 110 kW (150 CV)",
@@ -57641,7 +57642,14 @@
    "altas": 2,
    "cambios_foto": 0,
    "bajas": 0
+  },
+  {
+   "fecha": "2026-12-29",
+   "en_feed": 2887,
+   "altas": 0,
+   "cambios_foto": 0,
+   "bajas": 1
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-28.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-29.csv"
 }
