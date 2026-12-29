@@ -147,7 +147,7 @@ y Mercedes/Autolica) ya están conectados en Meta.
   de cada coche y las fotos repetidas solo se copian entre coches del mismo fondo. Interruptor apagado: todo sigue con
   madera. Rehacer los ≈2.109 coches ya hechos costaría ≈285.000 créditos (reusando recortes): pendiente del ok de finanzas.
   Hasta entonces la tarea diaria sigue con la madera.
-  **28-12: fondo rehecho en la cuenta nueva (`vQeKNSla47`) y primer lote de 100 coches que no son Mercedes publicado con él** (`lote.py cerrar … --fondo concesion`, imagen en `quadis/<id>_concesion.jpg`). **29-12: interruptor encendido (Josu)**: los coches nuevos o con foto nueva que no son Mercedes salen ya con el fondo de concesión; Mercedes/smart/Autolica con madera. La tarea diaria genera en dos pasadas (`listar --fondo madera` y `--fondo concesion`). Los ≈1.876 ya hechos con madera se pasan por lotes.
+  **28-12: fondo rehecho en la cuenta nueva (`vQeKNSla47`) y primer lote de 100 coches que no son Mercedes publicado con él** (`lote.py cerrar … --fondo concesion`, imagen en `quadis/<id>_concesion.jpg`). **29-12: interruptor encendido (Josu)**: los coches nuevos o con foto nueva que no son Mercedes salen ya con el fondo de concesión; Mercedes/smart/Autolica con madera. La tarea diaria genera en dos pasadas (`listar --fondo madera` y `--fondo concesion`). Los hechos con madera se pasan por lotes: 29-12, 440 coches más (540 en total con fondo de concesión); quedan 1.436 (1.244 fotos distintas).
 
 ## Reglas
 - Meta no se toca desde aquí. Nada del feed ni del catálogo actuales de Quadis: el piloto va en paralelo.
