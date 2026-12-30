@@ -22597,7 +22597,7 @@
    "concesion": "QUADIS Ibertecno - Center Auto",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Honda_Jazz_1.5%20i-MMD%20ADVANCE_511315/5582NHC_01.jpg",
    "foto_hash": "4f38c0f963b4",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-11-30",
    "contenido": "cccf8742694b",
    "magnific": {
@@ -22606,7 +22606,8 @@
     "generada": "5jaoQYyKxe"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/511315_concesion.jpg",
-   "fondo": "concesion"
+   "fondo": "concesion",
+   "baja": "2026-12-30"
   },
   "511316": {
    "titulo": "2026 Honda ZR-V 2.0 i-MMD 4x2 Sport CVT",
@@ -22917,7 +22918,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Drive_522979/5376267_1.jpg",
    "foto_hash": "a8689a393769",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-22",
    "contenido": "a6dc2a3786a0",
    "magnific": {
@@ -22926,7 +22927,7 @@
     "generada": "YM6JQLlWeC"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522979_concesion.jpg",
-   "baja": "2026-12-15",
+   "baja": "2026-12-30",
    "fondo": "concesion"
   },
   "523115": {
@@ -51867,32 +51868,34 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_529481/01-WAUZZZGU8V2021939-3dxfront34.jpg",
    "foto_hash": "1bfd2d464197",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-30",
    "contenido": "c55da849f352",
    "magnific": {
-    "original": "lJfeP43gv9",
-    "recorte": "p86gCPKehw",
-    "generada": "O6qtn7zynm"
+    "original": "s7qEg3Hl8e",
+    "recorte": "gO5QUdTSXO",
+    "generada": "jUFfsxkLD0"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529481.jpg",
-   "baja": "2026-12-22"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529481_concesion.jpg",
+   "baja": "2026-12-22",
+   "fondo": "concesion"
   },
   "529482": {
    "titulo": "2026 Audi Q5 Black line e-hybrid quattro 220kW S tr",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tr_529482/01-WAUZZZGU0V2022082-3dxfront34.jpg",
    "foto_hash": "6324ca848c27",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-30",
    "contenido": "72ace3163532",
    "magnific": {
-    "original": "79F8iETJAL",
-    "recorte": "nVwK8ryYQD",
-    "generada": "1lI04Qmr4r"
+    "original": "O6jKPcsynm",
+    "recorte": "SyKFwBjUb8",
+    "generada": "iGwsZAR3uK"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529482.jpg",
-   "baja": "2026-12-22"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529482_concesion.jpg",
+   "baja": "2026-12-22",
+   "fondo": "concesion"
   },
   "529483": {
    "titulo": "2026 Audi Q5 Black line e-hybrid quattro 220kW S tr",
@@ -51915,32 +51918,34 @@
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tron_529484/01-WAUZZZGU2V2004120-3dxfront34.jpg",
    "foto_hash": "ebaf70d59f9e",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-30",
    "contenido": "9cb519877cf2",
    "magnific": {
-    "original": "5jBYlXlKxe",
-    "recorte": "gOCdRIeSXO",
-    "generada": "iGxEDPQ3uK"
+    "original": "KLft167kqp",
+    "recorte": "5jaIk0JKxe",
+    "generada": "4Rlr62Y9Aa"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529484.jpg",
-   "baja": "2026-12-22"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529484_concesion.jpg",
+   "baja": "2026-12-22",
+   "fondo": "concesion"
   },
   "529485": {
    "titulo": "2026 Audi Q5 SPORTBACK Black line e-hybrid quattro 220kW S tron",
    "concesion": "QUADIS Motorsol Audi",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/Audi_Q5%20SPORTBACK_Black%20line%20e-hybrid%20quattro%20220kW%20S%20tron_529485/01-WAUZZZGU0V2013883-3dxfront34.jpg",
    "foto_hash": "0589f3a4e1fb",
-   "estado": "baja",
-   "alta": "2026-12-04",
+   "estado": "lista",
+   "alta": "2026-12-30",
    "contenido": "6991bb96ff3a",
    "magnific": {
-    "original": "UPuBN2iwny",
-    "recorte": "6ArCT1liJO",
-    "generada": "lJfeR7Rgv9"
+    "original": "tCMWhlNmZJ",
+    "recorte": "SyKFwIlUb8",
+    "generada": "iGwsZcn3uK"
    },
-   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529485.jpg",
-   "baja": "2026-12-22"
+   "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/529485_concesion.jpg",
+   "baja": "2026-12-22",
+   "fondo": "concesion"
   },
   "529489": {
    "titulo": "2026 Audi Q3 Black line edition e-hybrid 200 kW",
@@ -57888,7 +57893,7 @@
    "concesion": "QUADIS ARmotors - AR Motors",
    "foto": "https://quadis.s3.amazonaws.com/GestorQuadis/Vehiculos/KIA_Niro_1.6%20GDi%20HEV%20102kW%20%28139CV%29%20Drive_522980/5376267_1.jpg",
    "foto_hash": "610cf98ca2e0",
-   "estado": "lista",
+   "estado": "baja",
    "alta": "2026-12-19",
    "contenido": "a6dc2a3786a0",
    "magnific": {
@@ -57897,7 +57902,8 @@
     "generada": "YM6JQLlWeC"
    },
    "bunny": "https://smartbrand-validacion-html.b-cdn.net/Quadis%20Social%20Ads%20Catalogo/quadis/522980_concesion.jpg",
-   "fondo": "concesion"
+   "fondo": "concesion",
+   "baja": "2026-12-30"
   },
   "524509": {
    "titulo": "2026 KIA Sportage 1.6 T-GDi HEV 158kW (215CV) Tech 4x2",
@@ -59061,7 +59067,14 @@
    "altas": 0,
    "cambios_foto": 0,
    "bajas": 1
+  },
+  {
+   "fecha": "2026-12-30",
+   "en_feed": 2888,
+   "altas": 4,
+   "cambios_foto": 0,
+   "bajas": 3
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-29.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2026-12-30.csv"
 }
