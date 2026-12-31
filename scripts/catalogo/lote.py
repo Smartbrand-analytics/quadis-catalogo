@@ -97,13 +97,15 @@ def preparar(a):
     feed = os.path.join(c, f'feed_{datetime.date.today().isoformat()}.csv')
     if not curl('-o', feed, a.feed_url): sys.exit('no se pudo descargar el feed')
     subprocess.run([sys.executable, '-I', PILOTO, 'filtrar', feed, c, '--concesion', a.concesion], check=True)
+    # 30-12: un coche que vuelve de baja con su foto de siempre recupera su imagen; si la hizo con otro fondo
+    # (madera de antes del 29-12 y ahora le toca concesión), se vuelve a generar con el que le toca (antes de descargar)
+    e = cargar(c); hoy = datetime.date.today().isoformat()
+    for x in e['coches'].values():
+        if x['estado'] == 'lista' and x.get('alta') == hoy and fondo_de(x) != fondo_hecho(x): x['estado'] = 'pendiente'
+    guardar(c, e)
     subprocess.run([sys.executable, '-I', PILOTO, 'descargar', c], check=True)
     e = cargar(c)
-    hoy = datetime.date.today().isoformat()
     for v, x in e['coches'].items():
-        # 30-12: un coche que vuelve de baja con su foto de siempre recupera su imagen; si la hizo con otro fondo
-        # (madera de antes del 29-12 y ahora le toca concesión), se vuelve a generar con el que le toca
-        if x['estado'] == 'lista' and x.get('alta') == hoy and fondo_de(x) != fondo_hecho(x): x['estado'] = 'pendiente'
         if x['estado'] == 'pendiente':
             f = os.path.join(c, 'fotos', v + '.jpg')
             if os.path.exists(f): x['contenido'] = hashlib.sha1(open(f, 'rb').read()).hexdigest()[:12]
