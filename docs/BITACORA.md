@@ -2,6 +2,9 @@
 
 Una entrada por sesión de trabajo, la más reciente arriba. El estado consolidado está en `CATALOGO.md`. Hasta el 26-11 esta bitácora era la común con el Ads Builder (`quadis-social-ads`): las entradas anteriores hablan también del builder.
 
+## 1-01-2027 · Josu
+- Catálogo completo (tarea diaria): 2.975 coches en el feed · 79 altas (casi todas Audi, Kia y Mercedes que vuelven de baja) · 1 cambio de foto · 0 bajas → 58 generados (5 con madera: Mercedes; 53 con fondo de concesión) por 2 agentes de apoyo; el resto copia imágenes con la misma foto. Revisión en hojas original | generada: 58 de 58 bien a la primera. 4 de los 58 tenían la misma foto que otro coche de la otra mitad (≈550 créditos de más). 0 rechazados; 403705 sigue dando 403. CSV de todo QUADIS: 2.975 filas, 2.970 con imagen; CSV de Mercedes/Autolica: 880 filas, todas con imagen. Los tres archivos publicados y comprobados en el CDN. ≈8.000 créditos; saldo 1.259.055.
+
 ## 31-12-2026 · Josu
 - Catálogo completo (tarea diaria): 2.896 coches en el feed · 10 altas (todas coches que volvían de baja) · 0 cambios de foto · 2 bajas → 9 Audi regenerados con el fondo de concesión (tenían la imagen de madera de antes), bien a la primera; el Honda HR-V 494127 copia una imagen de concesión ya hecha (foto idéntica). 0 rechazados; 403705 sigue dando 403. Ajuste en `lote.py preparar`: los que vuelven de baja con otro fondo se pasan a pendiente antes de descargar fotos (ayer quedaban sin foto). CSV de todo QUADIS: 2.896 filas, 2.891 con imagen; CSV de Mercedes/Autolica: 873 filas, todas con imagen. Los tres archivos publicados y comprobados en el CDN. 1.242 créditos; saldo 1.267.059.
 
