@@ -59672,7 +59672,14 @@
    "altas": 79,
    "cambios_foto": 1,
    "bajas": 0
+  },
+  {
+   "fecha": "2027-01-02",
+   "en_feed": 2975,
+   "altas": 0,
+   "cambios_foto": 0,
+   "bajas": 0
   }
  ],
- "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2027-01-01.csv"
+ "ultimo_feed": "/home/user/trabajo_catalogo/diario_quadis/feed_2027-01-02.csv"
 }
